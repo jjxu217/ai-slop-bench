@@ -1,19 +1,20 @@
 #!/usr/bin/env python3
-"""Generate a Cost-vs-Accuracy Leaderboard (JSON + SVG + interactive HTML).
+"""Generate a clean, zero-overlap Cost-vs-Accuracy Leaderboard (JSON + SVGs + HTML).
 
 Reads archived v0.3 results from `results/<snapshot>/summary.json` and recorded
 token/cost telemetry from `jobs/` (or cached `leaderboard_inputs.json` for
-offline reproduction), computes both:
+offline reproduction), computing both:
   1. Direct-API Equivalent Cost (USD / 25 tasks): strips CLI harness prompt
-     overhead using exact UTF-8 prompt token estimates + each model's recorded
-     output (including thinking/reasoning) tokens at published API list rates.
+     overhead using prompt token estimates + each model's recorded output
+     (including thinking/reasoning) tokens at published API list rates.
   2. Observed CLI Run Cost (USD / 25 tasks): all recorded tokens in the actual
      CLI session (Claude uses CLI-reported `total_cost_usd` directly).
 
 Outputs:
   - results/<snapshot>/leaderboard.json
-  - results/<snapshot>/leaderboard.svg   (renders directly on GitHub)
-  - docs/leaderboard.html                (offline interactive view with toggle)
+  - results/<snapshot>/leaderboard.svg      (primary Direct-API Cost chart)
+  - results/<snapshot>/leaderboard_cli.svg  (Observed CLI Run Cost chart)
+  - docs/leaderboard.html                   (offline interactive view with both)
 """
 
 from __future__ import annotations
@@ -29,9 +30,36 @@ ROOT = Path(__file__).resolve().parent.parent
 # Published API list prices ($ per 1M tokens) as of Dec 2026.
 # Claude Opus 5.5 rates are derived directly from Claude CLI `costBasis="list"` telemetry.
 PRICING_USD_PER_M = {
-    "gpt": {"label": "GPT (Codex CLI, GPT-5.4 list rate)", "short": "GPT", "input": 2.50, "cached_input": 0.25, "cache_write": 2.50, "output": 15.00, "color": "#10a37f"},
-    "claude": {"label": "Claude Opus 5.5 (CLI list rate)", "short": "Claude Opus 5.5", "input": 4.00, "cached_input": 0.40, "cache_write": 5.00, "output": 20.00, "color": "#d97706"},
-    "gemini": {"label": "Gemini Neon Medium (Neon list rate)", "short": "Gemini Neon", "input": 3.00, "cached_input": 0.30, "cache_write": 3.00, "output": 15.00, "color": "#2563eb"},
+    "gpt": {
+        "label": "GPT (Codex CLI, GPT-5.4 list rate)",
+        "short": "GPT",
+        "input": 2.50,
+        "cached_input": 0.25,
+        "cache_write": 2.50,
+        "output": 15.00,
+        "color": "#059669",
+        "soft": "#ecfdf5",
+    },
+    "claude": {
+        "label": "Claude Opus 5.5 (CLI list rate)",
+        "short": "Claude Opus 5.5",
+        "input": 4.00,
+        "cached_input": 0.40,
+        "cache_write": 5.00,
+        "output": 20.00,
+        "color": "#d97706",
+        "soft": "#fffbeb",
+    },
+    "gemini": {
+        "label": "Gemini Neon Medium (Neon list rate)",
+        "short": "Gemini Neon",
+        "input": 3.00,
+        "cached_input": 0.30,
+        "cache_write": 3.00,
+        "output": 15.00,
+        "color": "#2563eb",
+        "soft": "#eff6ff",
+    },
 }
 
 JOB_MAP = {
@@ -42,7 +70,6 @@ JOB_MAP = {
 
 
 def estimate_prompt_tokens(text: str) -> int:
-    """Approximate tokenizer count for mixed Chinese/English prompt text (~1.15 tok/CJK char, ~0.25 tok/ASCII char)."""
     cjk = sum(1 for ch in text if "\u4e00" <= ch <= "\u9fff")
     other = len(text) - cjk
     return max(1, int(round(cjk * 1.15 + other * 0.28)))
@@ -87,16 +114,13 @@ def collect_metrics(snapshot_dir: Path, jobs_dir: Path) -> list[dict[str, object
             fails = Counter(f for r in sub for f in r.get("failed_claude", []))
             top_fails = ", ".join(f"{k.replace('style.', '')}({v})" for k, v in fails.most_common(3)) or "—"
 
-            # Aggregate tokens and costs (normalized to 25 tasks so GPT arm-a n=24 is apples-to-apples)
             scale = 25.0 / n if n else 1.0
             cli_cost_sum = 0.0
             api_cost_sum = 0.0
             out_tok_sum = 0
             think_tok_sum = 0
             cli_in_tok_sum = 0
-            prompt_tok_sum = 0
             elapsed_sum = 0.0
-            cost_source = "CLI reported (list)" if fam == "claude" else "Tokens x API list rate"
 
             for r in sub:
                 tkey = f"{arm}/{r['task_id']}"
@@ -106,7 +130,6 @@ def collect_metrics(snapshot_dir: Path, jobs_dir: Path) -> list[dict[str, object
 
                 p_file = snapshot_dir / "runs" / fam / arm / f"{r['task_id']}__rep{r['rep']}" / "prompt.md"
                 p_tok = estimate_prompt_tokens(p_file.read_text(encoding="utf-8")) if p_file.exists() else 650
-                prompt_tok_sum += p_tok
 
                 if fam == "gpt":
                     in_total = int(u.get("input_tokens", 0))
@@ -132,7 +155,7 @@ def collect_metrics(snapshot_dir: Path, jobs_dir: Path) -> list[dict[str, object
                     else:
                         cli_cost_sum += (in_uncached * price["input"] + in_cw * price["cache_write"] + in_cr * price["cached_input"] + out_t * price["output"]) / 1e6
                     api_cost_sum += (p_tok * price["input"] + out_t * price["output"]) / 1e6
-                else:  # gemini
+                else:
                     in_total = int(u.get("input_tokens", 0))
                     in_cached = int(u.get("cache_read_tokens", 0))
                     in_uncached = max(0, in_total - in_cached)
@@ -147,17 +170,15 @@ def collect_metrics(snapshot_dir: Path, jobs_dir: Path) -> list[dict[str, object
             api_cost_25 = round(api_cost_sum * scale, 3)
             cli_cost_25 = round(cli_cost_sum * scale, 3)
             pass_25 = passed * scale
-            cost_per_pass_api = round(api_cost_25 / pass_25, 3) if pass_25 > 0 else None
-            cost_per_pass_cli = round(cli_cost_25 / pass_25, 3) if pass_25 > 0 else None
 
             entries.append({
                 "id": f"{fam}_{arm}",
                 "family": fam,
                 "name": price["short"],
-                "full_label": f"{price['short']} ({'Arm A: 无提示' if arm == 'arm-a' else 'Arm B: 去套话提示'})",
                 "arm": arm,
                 "arm_label": "Arm A (默认)" if arm == "arm-a" else "Arm B (去套话)",
                 "color": price["color"],
+                "soft": price["soft"],
                 "scored": n,
                 "passed": passed,
                 "pass_rate": pass_rate,
@@ -165,14 +186,13 @@ def collect_metrics(snapshot_dir: Path, jobs_dir: Path) -> list[dict[str, object
                 "cli_cost_25_usd": cli_cost_25,
                 "cost_per_task_api_usd": round(api_cost_25 / 25.0, 4),
                 "cost_per_task_cli_usd": round(cli_cost_25 / 25.0, 4),
-                "cost_per_pass_api_usd": cost_per_pass_api,
-                "cost_per_pass_cli_usd": cost_per_pass_cli,
+                "cost_per_pass_api_usd": round(api_cost_25 / pass_25, 3) if pass_25 > 0 else None,
+                "cost_per_pass_cli_usd": round(cli_cost_25 / pass_25, 3) if pass_25 > 0 else None,
                 "avg_output_tokens": int(round(out_tok_sum / n)) if n else 0,
                 "avg_thinking_tokens": int(round(think_tok_sum / n)) if n else 0,
                 "avg_cli_input_tokens": int(round(cli_in_tok_sum / n)) if n else 0,
                 "avg_elapsed_sec": round(elapsed_sum / n, 1) if n else 0.0,
                 "top_fails": top_fails,
-                "cost_source": cost_source,
             })
     return entries
 
@@ -188,132 +208,180 @@ def pareto_points(entries: list[dict[str, object]], cost_key: str) -> list[dict[
     return frontier
 
 
-def render_svg(entries: list[dict[str, object]]) -> str:
-    """Two-panel crisp vector scatter plot:
-    Left: Direct-API Equivalent Cost (apples-to-apples) vs Pass Rate
-    Right: Observed CLI Run Cost (incl. harness) vs Pass Rate
-    """
-    W, H = 1160, 520
-    panels = [
-        ("api_cost_25_usd", "纯 API 等效花费 vs. 正确率（剥离 CLI 框架开销，推荐主视图）", 3.2, 65, 555),
-        ("cli_cost_25_usd", "本次 CLI 实测总花费 vs. 正确率（含 Codex/agy 框架系统开销）", 4.4, 645, 1135),
-    ]
-    y_top, y_bot = 92, 415
+def draw_callout(
+    svg: list[str],
+    *,
+    cx: float,
+    cy: float,
+    bx: float,
+    by: float,
+    bw: float,
+    bh: float,
+    line1: str,
+    line2: str,
+    color: str,
+    soft: str,
+    is_b: bool,
+) -> None:
+    """Draw a rounded callout card with a clean leader line to (cx, cy)."""
+    # Anchor leader line to the edge of the box closest to (cx, cy)
+    ax = max(bx, min(cx, bx + bw))
+    ay = max(by, min(cy, by + bh))
+    dx, dy = cx - ax, cy - ay
+    dist = (dx * dx + dy * dy) ** 0.5
+    if dist > 11:
+        ux, uy = dx / dist, dy / dist
+        lx2, ly2 = cx - ux * 10, cy - uy * 10
+        svg.append(
+            f'<line x1="{ax:.1f}" y1="{ay:.1f}" x2="{lx2:.1f}" y2="{ly2:.1f}" '
+            f'stroke="{color}" stroke-width="1.3" stroke-opacity="0.55"/>'
+        )
+
+    bg = soft if is_b else "#ffffff"
+    stroke_w = "1.6" if is_b else "1.1"
+    svg.append(
+        f'<rect x="{bx:.1f}" y="{by:.1f}" width="{bw:.1f}" height="{bh:.1f}" '
+        f'rx="8" fill="{bg}" stroke="{color}" stroke-opacity="{"0.65" if is_b else "0.4"}" stroke-width="{stroke_w}"/>'
+    )
+    svg.append(
+        f'<text x="{bx + 10:.1f}" y="{by + 17:.1f}" font-size="12" font-weight="700" fill="#0f172a">{html.escape(line1)}</text>'
+    )
+    svg.append(
+        f'<text x="{bx + 10:.1f}" y="{by + 34:.1f}" font-size="11.5" font-weight="500" fill="#334155">{html.escape(line2)}</text>'
+    )
+
+
+def render_single_chart_svg(
+    entries: list[dict[str, object]],
+    *,
+    cost_key: str,
+    cpp_key: str,
+    title: str,
+    subtitle: str,
+    x_max: float,
+    x_step: float,
+    callouts: dict[str, tuple[float, float, float]],
+    footer_note: str,
+) -> str:
+    W, H = 980, 580
+    x0, x1 = 84, 944
+    y_top, y_bot = 112, 476
+    y_max = 75.0
+
+    def sx(val: float) -> float:
+        return x0 + (min(val, x_max) / x_max) * (x1 - x0)
 
     def sy(rate: float) -> float:
-        return y_bot - (rate / 75.0) * (y_bot - y_top)
+        return y_bot - (rate / y_max) * (y_bot - y_top)
 
     svg: list[str] = [
-        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', \'PingFang SC\', \'Noto Sans CJK SC\', sans-serif">',
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" '
+        'font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', \'Noto Sans CJK SC\', \'PingFang SC\', sans-serif">',
         '<defs>',
-        '  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">',
-        '    <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#94a3b8"/>',
+        '  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">',
+        '    <path d="M 0 1.2 L 8.5 5 L 0 8.8 z" fill="#64748b"/>',
         '  </marker>',
         '</defs>',
-        f'<rect width="{W}" height="{H}" fill="#ffffff" rx="12"/>',
-        '<text x="32" y="34" font-size="19" font-weight="700" fill="#0f172a">AI Slop Bench Leaderboard — 花费（USD / 25 题）vs. 严格通过率（strict-v1）</text>',
-        '<text x="32" y="55" font-size="12" fill="#64748b">v0.3 25 题 · 统一盲评裁判 Claude Opus 5.5 · ○ = Arm A（默认无提示） · ● = Arm B（加去套话提示） · 虚线 = Pareto 前沿（越左上角越优）</text>',
+        f'<rect width="{W}" height="{H}" fill="#ffffff" rx="14"/>',
+        f'<text x="34" y="38" font-size="20" font-weight="700" fill="#0f172a">{html.escape(title)}</text>',
+        f'<text x="34" y="60" font-size="12.5" fill="#64748b">{html.escape(subtitle)}</text>',
+        # Clean legend strip
+        '<rect x="34" y="72" width="910" height="28" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>',
+        '<circle cx="52" cy="86" r="5" fill="#ffffff" stroke="#475569" stroke-width="2"/>',
+        '<text x="64" y="90" font-size="11.5" fill="#334155">Arm A（默认无提示）</text>',
+        '<circle cx="206" cy="86" r="5.5" fill="#475569"/>',
+        '<text x="218" y="90" font-size="11.5" fill="#334155">Arm B（加去套话提示）</text>',
+        '<line x1="366" y1="86" x2="394" y2="86" stroke="#64748b" stroke-width="1.6" marker-end="url(#arr)"/>',
+        '<text x="402" y="90" font-size="11.5" fill="#334155">A → B 变化</text>',
+        '<line x1="484" y1="86" x2="512" y2="86" stroke="#059669" stroke-width="2" stroke-dasharray="5,4"/>',
+        '<text x="520" y="90" font-size="11.5" fill="#334155">Pareto 前沿</text>',
+        '<circle cx="622" cy="86" r="5" fill="#059669"/><text x="633" y="90" font-size="11.5" font-weight="600" fill="#059669">GPT</text>',
+        '<circle cx="688" cy="86" r="5" fill="#d97706"/><text x="699" y="90" font-size="11.5" font-weight="600" fill="#d97706">Claude Opus 5.5</text>',
+        '<circle cx="826" cy="86" r="5" fill="#2563eb"/><text x="837" y="90" font-size="11.5" font-weight="600" fill="#2563eb">Gemini Neon</text>',
+        # Plot area
+        f'<rect x="{x0}" y="{y_top}" width="{x1-x0}" height="{y_bot-y_top}" fill="#f8fafc" stroke="#cbd5e1" rx="8"/>',
+        f'<rect x="{x0+12}" y="{y_top+12}" width="136" height="24" rx="12" fill="#ecfdf5" stroke="#a7f3d0"/>',
+        f'<text x="{x0+80}" y="{y_top+28}" text-anchor="middle" font-size="11.5" font-weight="600" fill="#047857">↖ 更便宜 + 更准确</text>',
     ]
 
-    for cost_key, title, x_max, x0, x1 in panels:
-        def sx(val: float) -> float:
-            return x0 + (min(val, x_max) / x_max) * (x1 - x0)
+    # Gridlines Y
+    for pct in (0, 15, 30, 45, 60, 75):
+        yy = sy(pct)
+        svg.append(f'<line x1="{x0}" y1="{yy:.1f}" x2="{x1}" y2="{yy:.1f}" stroke="#e2e8f0" stroke-width="1"/>')
+        svg.append(f'<text x="{x0-10}" y="{yy+4:.1f}" text-anchor="end" font-size="12" fill="#64748b">{pct}%</text>')
 
-        svg.append(f'<rect x="{x0}" y="{y_top}" width="{x1-x0}" height="{y_bot-y_top}" fill="#f8fafc" stroke="#e2e8f0" rx="6"/>')
-        svg.append(f'<text x="{(x0+x1)/2:.1f}" y="{y_top-14}" text-anchor="middle" font-size="13" font-weight="600" fill="#1e293b">{html.escape(title)}</text>')
+    # Gridlines X
+    v = 0.0
+    while v <= x_max + 1e-6:
+        xx = sx(v)
+        svg.append(f'<line x1="{xx:.1f}" y1="{y_top}" x2="{xx:.1f}" y2="{y_bot}" stroke="#e2e8f0" stroke-width="1"/>')
+        svg.append(f'<text x="{xx:.1f}" y="{y_bot+20}" text-anchor="middle" font-size="12" fill="#64748b">${v:.1f}</text>')
+        v += x_step
 
-        # Sweet-spot hint in top-left corner
-        svg.append(f'<text x="{x0+10}" y="{y_top+18}" font-size="11" font-weight="600" fill="#059669">↖ 更便宜 + 更准确</text>')
+    # Axis titles
+    svg.append(f'<text x="{(x0+x1)/2:.1f}" y="{y_bot+44}" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">花费（USD / 25 题，按 2026-12 公开 API 标价估算）</text>')
+    svg.append(f'<text x="26" y="{(y_top+y_bot)/2:.1f}" text-anchor="middle" font-size="13" font-weight="600" fill="#334155" transform="rotate(-90 26 {(y_top+y_bot)/2:.1f})">strict-v1 通过率（%）</text>')
 
-        # Horizontal gridlines (0% to 75%)
-        for pct in (0, 15, 30, 45, 60, 75):
-            yy = sy(pct)
-            svg.append(f'<line x1="{x0}" y1="{yy:.1f}" x2="{x1}" y2="{yy:.1f}" stroke="#e2e8f0" stroke-width="1"/>')
-            svg.append(f'<text x="{x0-8}" y="{yy+4:.1f}" text-anchor="end" font-size="11" fill="#64748b">{pct}%</text>')
+    # Pareto frontier
+    pf = pareto_points(entries, cost_key)
+    if len(pf) >= 2:
+        pts_str = " ".join(f"{sx(p[cost_key]):.1f},{sy(p['pass_rate']):.1f}" for p in pf)
+        svg.append(f'<polyline points="{pts_str}" fill="none" stroke="#059669" stroke-width="2.2" stroke-dasharray="6,4" opacity="0.85"/>')
 
-        # Vertical gridlines
-        step = 0.5 if x_max <= 3.5 else 1.0
-        v = 0.0
-        while v <= x_max + 1e-6:
-            xx = sx(v)
-            svg.append(f'<line x1="{xx:.1f}" y1="{y_top}" x2="{xx:.1f}" y2="{y_bot}" stroke="#e2e8f0" stroke-width="1"/>')
-            svg.append(f'<text x="{xx:.1f}" y="{y_bot+18}" text-anchor="middle" font-size="11" fill="#64748b">${v:.1f}</text>')
-            v += step
+    # Arrows Arm A -> Arm B
+    by_fam: dict[str, dict[str, dict[str, object]]] = {}
+    for e in entries:
+        by_fam.setdefault(str(e["family"]), {})[str(e["arm"])] = e
+    for fam, arms in by_fam.items():
+        if "arm-a" in arms and "arm-b" in arms:
+            a, b = arms["arm-a"], arms["arm-b"]
+            ax, ay = sx(a[cost_key]), sy(a["pass_rate"])
+            bx, by = sx(b[cost_key]), sy(b["pass_rate"])
+            dx, dy = bx - ax, by - ay
+            dist = (dx * dx + dy * dy) ** 0.5
+            if dist > 18:
+                ux, uy = dx / dist, dy / dist
+                svg.append(
+                    f'<line x1="{ax + ux*10:.1f}" y1="{ay + uy*10:.1f}" '
+                    f'x2="{bx - ux*12:.1f}" y2="{by - uy*12:.1f}" '
+                    f'stroke="#64748b" stroke-width="1.8" marker-end="url(#arr)"/>'
+                )
 
-        # Axis labels
-        svg.append(f'<text x="{(x0+x1)/2:.1f}" y="{y_bot+38}" text-anchor="middle" font-size="12" font-weight="600" fill="#334155">花费（USD / 25 题，按 API 公开标价估算）</text>')
-        svg.append(f'<text x="{x0-42}" y="{(y_top+y_bot)/2:.1f}" text-anchor="middle" font-size="12" font-weight="600" fill="#334155" transform="rotate(-90 {x0-42} {(y_top+y_bot)/2:.1f})">strict-v1 通过率</text>')
+    # Callout boxes (drawn BEFORE dots so dots remain crisp on top of leader endpoints)
+    for e in entries:
+        cx, cy = sx(e[cost_key]), sy(e["pass_rate"])
+        bx, by, bw = callouts[str(e["id"])]
+        is_b = e["arm"] == "arm-b"
+        tag = "Arm B · 去套话" if is_b else "Arm A · 默认"
+        cpp = e[cpp_key]
+        cpp_str = f" · ${cpp:.2f}/过" if cpp is not None else ""
+        line1 = f"{e['name']} ({tag})"
+        line2 = f"通过率 {e['pass_rate']}% ({e['passed']}/{e['scored']}) · ${e[cost_key]:.2f}{cpp_str}"
+        draw_callout(
+            svg,
+            cx=cx, cy=cy, bx=bx, by=by, bw=bw, bh=44,
+            line1=line1, line2=line2,
+            color=str(e["color"]), soft=str(e["soft"]), is_b=is_b,
+        )
 
-        # Pareto frontier polyline
-        pf = pareto_points(entries, cost_key)
-        if len(pf) >= 1:
-            pts_str = " ".join(f"{sx(p[cost_key]):.1f},{sy(p['pass_rate']):.1f}" for p in pf)
-            if len(pf) >= 2:
-                svg.append(f'<polyline points="{pts_str}" fill="none" stroke="#10b981" stroke-width="2" stroke-dasharray="5,4"/>')
+    # Dots on top
+    for e in entries:
+        cx, cy = sx(e[cost_key]), sy(e["pass_rate"])
+        col = str(e["color"])
+        if e["arm"] == "arm-b":
+            svg.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="8" fill="{col}" stroke="#ffffff" stroke-width="2.5"/>')
+        else:
+            svg.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="7.5" fill="#ffffff" stroke="{col}" stroke-width="3"/>')
 
-        # Arrows from Arm A -> Arm B per family
-        by_fam: dict[str, dict[str, dict[str, object]]] = {}
-        for e in entries:
-            by_fam.setdefault(str(e["family"]), {})[str(e["arm"])] = e
-        for fam, arms in by_fam.items():
-            if "arm-a" in arms and "arm-b" in arms:
-                a, b = arms["arm-a"], arms["arm-b"]
-                ax, ay = sx(a[cost_key]), sy(a["pass_rate"])
-                bx, by = sx(b[cost_key]), sy(b["pass_rate"])
-                dx, dy = bx - ax, by - ay
-                dist = (dx * dx + dy * dy) ** 0.5
-                if dist > 16:
-                    ux, uy = dx / dist, dy / dist
-                    svg.append(
-                        f'<line x1="{ax + ux*9:.1f}" y1="{ay + uy*9:.1f}" '
-                        f'x2="{bx - ux*11:.1f}" y2="{by - uy*11:.1f}" '
-                        f'stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)"/>'
-                    )
-
-        # Custom label offsets to guarantee zero overlap and zero border clipping
-        offsets_api = {
-            "gpt_arm-b": (12, 4, "start"),
-            "gpt_arm-a": (-4, -34, "start"),
-            "claude_arm-b": (12, -14, "start"),
-            "claude_arm-a": (10, 8, "start"),
-            "gemini_arm-b": (8, -16, "end"),
-            "gemini_arm-a": (11, 4, "start"),
-        }
-        offsets_cli = {
-            "gpt_arm-b": (12, 4, "start"),
-            "gpt_arm-a": (0, -24, "middle"),
-            "claude_arm-b": (-11, -12, "end"),
-            "claude_arm-a": (-11, 5, "end"),
-            "gemini_arm-b": (10, -20, "end"),
-            "gemini_arm-a": (11, 4, "start"),
-        }
-        offsets = offsets_api if cost_key == "api_cost_25_usd" else offsets_cli
-        short_tag = {"gpt": "GPT", "claude": "Claude 5.5", "gemini": "Gemini Neon"}
-
-        # Plot points
-        for e in entries:
-            cx, cy = sx(e[cost_key]), sy(e["pass_rate"])
-            col = e["color"]
-            is_b = e["arm"] == "arm-b"
-            if is_b:
-                svg.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="7.5" fill="{col}" stroke="#ffffff" stroke-width="2"/>')
-            else:
-                svg.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="7" fill="#ffffff" stroke="{col}" stroke-width="2.5"/>')
-
-            ox, oy, anchor = offsets.get(str(e["id"]), (10, -6, "start"))
-            tag = "B" if is_b else "A"
-            lbl = f"{short_tag[str(e['family'])]} ({tag}): {e['pass_rate']}% · ${e[cost_key]:.2f}"
-            svg.append(f'<text x="{cx+ox:.1f}" y="{cy+oy:.1f}" text-anchor="{anchor}" font-size="11" font-weight="{"700" if is_b else "500"}" fill="#0f172a">{html.escape(lbl)}</text>')
-
-    # Footer legend & transparent pricing note
-    svg.append('<line x1="32" y1="472" x2="1128" y2="472" stroke="#e2e8f0"/>')
-    svg.append('<text x="32" y="492" font-size="11" fill="#475569">定价依据（2026-12 公开标价，每百万 tokens）：GPT-5.4 $2.50/$0.25/$15.00（输入/缓存/输出） · Claude Opus 5.5 $4.00/$5.00/$20.00（CLI costBasis=list 实报） · Gemini Neon $3.00/$15.00（含 thinking tokens）。</text>')
-    svg.append('<text x="32" y="509" font-size="11" fill="#64748b">注：GPT Arm A 有效 24 题（1 题策略分类器 infra_err），花费已按 25/24 归一化以便同口径对比。复现：python3 scripts/build_leaderboard.py</text>')
+    # Footer
+    svg.append(f'<line x1="34" y1="538" x2="946" y2="538" stroke="#e2e8f0"/>')
+    svg.append(f'<text x="34" y="556" font-size="11" fill="#475569">{html.escape(footer_note)}</text>')
+    svg.append('<text x="34" y="572" font-size="11" fill="#64748b">标价（$/1M tokens）：GPT-5.4 $2.50/$0.25/$15 · Claude Opus 5.5 $4/$5/$20（CLI 实报）· Gemini Neon $3/$15（含思考）｜复现：scripts/build_leaderboard.py</text>')
     svg.append("</svg>")
     return "\n".join(svg) + "\n"
 
 
-def render_html(entries: list[dict[str, object]], svg_markup: str) -> str:
+def render_html(entries: list[dict[str, object]], svg_api: str, svg_cli: str) -> str:
     sorted_entries = sorted(entries, key=lambda e: (-e["pass_rate"], e["api_cost_25_usd"]))
     rows_html = []
     for rank, e in enumerate(sorted_entries, 1):
@@ -340,13 +408,16 @@ def render_html(entries: list[dict[str, object]], svg_markup: str) -> str:
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>AI Slop Bench Leaderboard — Cost vs. Accuracy</title>
 <style>
-  body {{ margin: 0; padding: 28px 20px 56px; background: #f1f5f9; color: #0f172a; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif; }}
-  .wrap {{ max-width: 1180px; margin: 0 auto; }}
+  body {{ margin: 0; padding: 28px 20px 56px; background: #f1f5f9; color: #0f172a; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", "PingFang SC", sans-serif; }}
+  .wrap {{ max-width: 1020px; margin: 0 auto; }}
   .card {{ background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 20px 24px; margin-bottom: 20px; box-shadow: 0 1px 3px rgba(15,23,42,.04); }}
   h1 {{ margin: 0 0 6px; font-size: 24px; }}
   .sub {{ margin: 0; color: #64748b; font-size: 14px; }}
-  .chart-wrap {{ overflow-x: auto; }}
+  .tabs {{ display: flex; gap: 10px; margin-bottom: 14px; }}
+  .tab {{ padding: 8px 14px; border-radius: 8px; border: 1px solid #cbd5e1; background: #f8fafc; cursor: pointer; font-weight: 600; font-size: 13px; color: #334155; }}
+  .tab.active {{ background: #0f172a; color: #fff; border-color: #0f172a; }}
   .chart-wrap svg {{ width: 100%; height: auto; display: block; }}
+  .hidden {{ display: none; }}
   table {{ width: 100%; border-collapse: collapse; font-size: 13.5px; }}
   th, td {{ padding: 10px 10px; border-bottom: 1px solid #e2e8f0; text-align: left; }}
   th {{ color: #475569; font-weight: 600; background: #f8fafc; }}
@@ -356,17 +427,21 @@ def render_html(entries: list[dict[str, object]], svg_markup: str) -> str:
   .pill {{ display: inline-block; padding: 2px 7px; border-radius: 999px; font-size: 11.5px; margin-left: 6px; }}
   .pill-a {{ background: #f1f5f9; color: #475569; }}
   .pill-b {{ background: #ecfdf5; color: #047857; }}
-  .note {{ font-size: 12.5px; color: #475569; line-height: 1.65; }}
 </style>
 </head>
 <body>
 <div class="wrap">
   <div class="card">
     <h1>AI Slop Bench Leaderboard（花费 vs. 正确率）</h1>
-    <p class="sub">v0.3 25 道中文自然写作诱发题 · 统一盲评裁判 Claude Opus 5.5 · 严格门禁 <code>strict-v1</code>（任意一处套话或保真错误即 0 分）</p>
+    <p class="sub">v0.3 25 道中文自然写作诱发题 · 统一盲评裁判 Claude Opus 5.5 · 严格门禁 <code>strict-v1</code></p>
   </div>
-  <div class="card chart-wrap">
-    {svg_markup}
+  <div class="card">
+    <div class="tabs">
+      <button class="tab active" id="btn-api" onclick="showView('api')">纯 API 等效花费（推荐主视图）</button>
+      <button class="tab" id="btn-cli" onclick="showView('cli')">本次 CLI 实测总花费（含框架开销）</button>
+    </div>
+    <div id="view-api" class="chart-wrap">{svg_api}</div>
+    <div id="view-cli" class="chart-wrap hidden">{svg_cli}</div>
   </div>
   <div class="card">
     <table>
@@ -375,30 +450,33 @@ def render_html(entries: list[dict[str, object]], svg_markup: str) -> str:
           <th>排名</th>
           <th>模型与条件</th>
           <th class="num">通过率</th>
-          <th class="num">纯 API 等效花费 / 25 题</th>
-          <th class="num">每通过 1 题 (API)</th>
-          <th class="num">CLI 实测花费 / 25 题</th>
-          <th class="num">每通过 1 题 (CLI)</th>
+          <th class="num">纯 API 等效花费</th>
+          <th class="num">每通过1题(API)</th>
+          <th class="num">CLI 实测花费</th>
+          <th class="num">每通过1题(CLI)</th>
           <th class="num">平均输出 Tokens</th>
           <th>主要失败项</th>
         </tr>
       </thead>
-      <tbody>
-        {"".join(rows_html)}
-      </tbody>
+      <tbody>{"".join(rows_html)}</tbody>
     </table>
-    <p class="note" style="margin-top:14px;">
-      <strong>口径说明：</strong>左图（纯 API 等效花费）只计实际题面输入 tokens + 各模型实测输出与 thinking/reasoning tokens，剥离了 Codex CLI（约 66k 输入 tokens/题）与 agy CLI（约 15k 输入 tokens/题）的代理系统提示词开销，适合做模型本身性价比对比；右图保留本次 CLI 真实消耗。数据与逐字文章归档在 <code>results/pilot-2026-12/</code>，运行 <code>python3 scripts/reproduce_scores.py results/pilot-2026-12</code> 可离线复核。
-    </p>
   </div>
 </div>
+<script>
+function showView(v) {{
+  document.getElementById('view-api').classList.toggle('hidden', v !== 'api');
+  document.getElementById('view-cli').classList.toggle('hidden', v !== 'cli');
+  document.getElementById('btn-api').classList.toggle('active', v === 'api');
+  document.getElementById('btn-cli').classList.toggle('active', v === 'cli');
+}}
+</script>
 </body>
 </html>
 """
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Build Cost-vs-Accuracy leaderboard SVG, HTML, and JSON.")
+    parser = argparse.ArgumentParser(description="Build Cost-vs-Accuracy leaderboard SVGs, HTML, and JSON.")
     parser.add_argument("--snapshot-dir", type=Path, default=ROOT / "results" / "pilot-2026-12")
     parser.add_argument("--jobs-dir", type=Path, default=ROOT / "jobs")
     parser.add_argument("--html-out", type=Path, default=ROOT / "docs" / "leaderboard.html")
@@ -409,22 +487,52 @@ def main() -> int:
         json.dumps({"pricing_usd_per_m": PRICING_USD_PER_M, "entries": entries}, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
-    svg = render_svg(entries)
-    (args.snapshot_dir / "leaderboard.svg").write_text(svg, encoding="utf-8")
-    args.html_out.write_text(render_html(entries, svg), encoding="utf-8")
 
-    print(f"Wrote {args.snapshot_dir / 'leaderboard.json'}")
-    print(f"Wrote {args.snapshot_dir / 'leaderboard.svg'}")
-    print(f"Wrote {args.html_out}")
-    print("\nRanked by Pass Rate (v0.3, 25 tasks, Unified Blinded Claude Judge):")
-    print(f"{'Rank':<5} {'Model + Arm':<28} {'PassRate':>9} {'API$/25':>9} {'$/Pass(API)':>12} {'CLI$/25':>9} {'OutTok':>8} {'ThinkTok':>9}")
-    for i, e in enumerate(sorted(entries, key=lambda x: (-x["pass_rate"], x["api_cost_25_usd"])), 1):
-        cpp = f"${e['cost_per_pass_api_usd']:.3f}" if e["cost_per_pass_api_usd"] is not None else "—"
-        print(
-            f"#{i:<4} {e['name'] + ' (' + e['arm'] + ')':<28} "
-            f"{e['pass_rate']:>8.1f}% ${e['api_cost_25_usd']:>7.2f} {cpp:>12} "
-            f"${e['cli_cost_25_usd']:>7.2f} {e['avg_output_tokens']:>8} {e['avg_thinking_tokens']:>9}"
-        )
+    # Carefully placed non-overlapping callout cards (bx, by, bw) inside plot [84..944, 112..476]
+    callouts_api = {
+        "gpt_arm-b": (222, 162, 248),      # dot ~(181, 185) -> right of dot, wide open
+        "gpt_arm-a": (212, 290, 232),      # dot ~(176, 415) -> upper-right, clear of vertical arrow
+        "claude_arm-b": (476, 260, 242),   # dot ~(302, 418) -> upper-right
+        "claude_arm-a": (318, 424, 224),   # dot ~(282, 457) -> right of dot, clear of Gemini A
+        "gemini_arm-a": (520, 344, 232),   # dot ~(566, 457) -> cleanly ABOVE A->B arrow
+        "gemini_arm-b": (684, 194, 242),   # dot ~(852, 418) -> cleanly above dot
+    }
+    svg_api = render_single_chart_svg(
+        entries,
+        cost_key="api_cost_25_usd",
+        cpp_key="cost_per_pass_api_usd",
+        title="AI Slop Bench Leaderboard — 纯 API 等效花费 vs. 严格通过率",
+        subtitle="v0.3 25 道中文自然写作诱发题 · 统一盲评裁判 Claude Opus 5.5 · 剥离 CLI 代理系统提示词开销，同口径比较模型本身性价比",
+        x_max=3.0,
+        x_step=0.5,
+        callouts=callouts_api,
+        footer_note="说明：横轴仅计实际题面输入 tokens + 实测输出与 thinking/reasoning tokens（GPT Arm A 有效 24 题，花费已按 25/24 归一化）。",
+    )
+
+    callouts_cli = {
+        "gpt_arm-b": (548, 162, 248),      # dot ~(520, 185) -> right of dot
+        "claude_arm-b": (106, 250, 238),   # dot ~(352, 418) -> upper-left wide open
+        "claude_arm-a": (106, 396, 220),   # dot ~(340, 457) -> directly left of dot
+        "gpt_arm-a": (546, 274, 232),      # dot ~(498, 415) -> cleanly right of vertical arrow
+        "gemini_arm-a": (546, 344, 238),   # dot ~(651, 457) -> cleanly above-left of A->B arrow
+        "gemini_arm-b": (690, 214, 240),   # dot ~(856, 418) -> cleanly above dot
+    }
+    svg_cli = render_single_chart_svg(
+        entries,
+        cost_key="cli_cost_25_usd",
+        cpp_key="cost_per_pass_cli_usd",
+        title="AI Slop Bench Leaderboard — 实测 CLI 总花费 vs. 严格通过率",
+        subtitle="v0.3 25 道中文自然写作诱发题 · 含本次 Codex / Claude / agy CLI 实际记录的全部输入与输出 tokens（按公开标价估算）",
+        x_max=4.2,
+        x_step=0.7,
+        callouts=callouts_cli,
+        footer_note="说明：Codex CLI 含编码代理工具循环（约 66k 输入 tokens/题），agy CLI 含约 15k 代理上下文，Claude CLI 使用 --tools '' 无工具直出。",
+    )
+
+    (args.snapshot_dir / "leaderboard.svg").write_text(svg_api, encoding="utf-8")
+    (args.snapshot_dir / "leaderboard_cli.svg").write_text(svg_cli, encoding="utf-8")
+    args.html_out.write_text(render_html(entries, svg_api, svg_cli), encoding="utf-8")
+    print("Generated leaderboard.svg, leaderboard_cli.svg, leaderboard.json, and docs/leaderboard.html")
     return 0
 
 

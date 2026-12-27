@@ -7,7 +7,9 @@
 
 ## 0. Cost vs. Accuracy Leaderboard
 
-![AI Slop Bench Leaderboard](leaderboard.svg)
+![AI Slop Bench Leaderboard (Direct-API Equivalent Cost)](leaderboard.svg)
+
+![AI Slop Bench Leaderboard (Observed CLI Run Cost)](leaderboard_cli.svg)
 
 Full machine-readable cost/token metrics: [leaderboard.json](leaderboard.json).
 

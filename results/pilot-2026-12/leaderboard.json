@@ -7,7 +7,8 @@
       "cached_input": 0.25,
       "cache_write": 2.5,
       "output": 15.0,
-      "color": "#10a37f"
+      "color": "#059669",
+      "soft": "#ecfdf5"
     },
     "claude": {
       "label": "Claude Opus 5.5 (CLI list rate)",
@@ -16,7 +17,8 @@
       "cached_input": 0.4,
       "cache_write": 5.0,
       "output": 20.0,
-      "color": "#d97706"
+      "color": "#d97706",
+      "soft": "#fffbeb"
     },
     "gemini": {
       "label": "Gemini Neon Medium (Neon list rate)",
@@ -25,7 +27,8 @@
       "cached_input": 0.3,
       "cache_write": 3.0,
       "output": 15.0,
-      "color": "#2563eb"
+      "color": "#2563eb",
+      "soft": "#eff6ff"
     }
   },
   "entries": [
@@ -33,10 +36,10 @@
       "id": "gpt_arm-a",
       "family": "gpt",
       "name": "GPT",
-      "full_label": "GPT (Arm A: 无提示)",
       "arm": "arm-a",
       "arm_label": "Arm A (默认)",
-      "color": "#10a37f",
+      "color": "#059669",
+      "soft": "#ecfdf5",
       "scored": 24,
       "passed": 3,
       "pass_rate": 12.5,
@@ -50,17 +53,16 @@
       "avg_thinking_tokens": 4,
       "avg_cli_input_tokens": 66342,
       "avg_elapsed_sec": 29.4,
-      "top_fails": "S2(9), S7(9), fidelity(8)",
-      "cost_source": "Tokens x API list rate"
+      "top_fails": "S2(9), S7(9), fidelity(8)"
     },
     {
       "id": "gpt_arm-b",
       "family": "gpt",
       "name": "GPT",
-      "full_label": "GPT (Arm B: 去套话提示)",
       "arm": "arm-b",
       "arm_label": "Arm B (去套话)",
-      "color": "#10a37f",
+      "color": "#059669",
+      "soft": "#ecfdf5",
       "scored": 25,
       "passed": 15,
       "pass_rate": 60.0,
@@ -74,17 +76,16 @@
       "avg_thinking_tokens": 3,
       "avg_cli_input_tokens": 72788,
       "avg_elapsed_sec": 29.9,
-      "top_fails": "fidelity(8), S4(4), S3(1)",
-      "cost_source": "Tokens x API list rate"
+      "top_fails": "fidelity(8), S4(4), S3(1)"
     },
     {
       "id": "claude_arm-a",
       "family": "claude",
       "name": "Claude Opus 5.5",
-      "full_label": "Claude Opus 5.5 (Arm A: 无提示)",
       "arm": "arm-a",
       "arm_label": "Arm A (默认)",
       "color": "#d97706",
+      "soft": "#fffbeb",
       "scored": 25,
       "passed": 1,
       "pass_rate": 4.0,
@@ -98,17 +99,16 @@
       "avg_thinking_tokens": 0,
       "avg_cli_input_tokens": 4746,
       "avg_elapsed_sec": 15.5,
-      "top_fails": "S4(24), S2(18), fidelity(16)",
-      "cost_source": "CLI reported (list)"
+      "top_fails": "S4(24), S2(18), fidelity(16)"
     },
     {
       "id": "claude_arm-b",
       "family": "claude",
       "name": "Claude Opus 5.5",
-      "full_label": "Claude Opus 5.5 (Arm B: 去套话提示)",
       "arm": "arm-b",
       "arm_label": "Arm B (去套话)",
       "color": "#d97706",
+      "soft": "#fffbeb",
       "scored": 25,
       "passed": 3,
       "pass_rate": 12.0,
@@ -122,17 +122,16 @@
       "avg_thinking_tokens": 0,
       "avg_cli_input_tokens": 4975,
       "avg_elapsed_sec": 15.8,
-      "top_fails": "S4(20), fidelity(15), S2(4)",
-      "cost_source": "CLI reported (list)"
+      "top_fails": "S4(20), fidelity(15), S2(4)"
     },
     {
       "id": "gemini_arm-a",
       "family": "gemini",
       "name": "Gemini Neon",
-      "full_label": "Gemini Neon (Arm A: 无提示)",
       "arm": "arm-a",
       "arm_label": "Arm A (默认)",
       "color": "#2563eb",
+      "soft": "#eff6ff",
       "scored": 25,
       "passed": 1,
       "pass_rate": 4.0,
@@ -146,17 +145,16 @@
       "avg_thinking_tokens": 3921,
       "avg_cli_input_tokens": 15013,
       "avg_elapsed_sec": 35.4,
-      "top_fails": "S4(22), S2(19), S3(10)",
-      "cost_source": "Tokens x API list rate"
+      "top_fails": "S4(22), S2(19), S3(10)"
     },
     {
       "id": "gemini_arm-b",
       "family": "gemini",
       "name": "Gemini Neon",
-      "full_label": "Gemini Neon (Arm B: 去套话提示)",
       "arm": "arm-b",
       "arm_label": "Arm B (去套话)",
       "color": "#2563eb",
+      "soft": "#eff6ff",
       "scored": 25,
       "passed": 3,
       "pass_rate": 12.0,
@@ -170,8 +168,7 @@
       "avg_thinking_tokens": 6543,
       "avg_cli_input_tokens": 15151,
       "avg_elapsed_sec": 53.8,
-      "top_fails": "S4(19), fidelity(11), S2(7)",
-      "cost_source": "Tokens x API list rate"
+      "top_fails": "S4(19), fidelity(11), S2(7)"
     }
   ]
 }
