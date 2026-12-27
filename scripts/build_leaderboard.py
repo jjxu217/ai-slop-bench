@@ -31,18 +31,22 @@ ROOT = Path(__file__).resolve().parent.parent
 # Claude Opus 5.5 rates are derived directly from Claude CLI `costBasis="list"` telemetry.
 PRICING_USD_PER_M = {
     "gpt": {
-        "label": "GPT (Codex CLI, GPT-5.4 list rate)",
-        "short": "GPT",
-        "input": 2.50,
-        "cached_input": 0.25,
-        "cache_write": 2.50,
-        "output": 15.00,
+        "label": "OpenAI gpt-6.3-astra (effort=none, Codex CLI)",
+        "short": "gpt-6.3-astra",
+        "series": "OpenAI GPT-6.3",
+        "effort": "none",
+        "input": 8.00,
+        "cached_input": 0.40,
+        "cache_write": 8.00,
+        "output": 40.00,
         "color": "#059669",
         "soft": "#ecfdf5",
     },
     "claude": {
-        "label": "Claude Opus 5.5 (CLI list rate)",
-        "short": "Claude Opus 5.5",
+        "label": "Anthropic claude-opus-5-5 (CLI default)",
+        "short": "claude-opus-5-5",
+        "series": "Anthropic Claude 5.5",
+        "effort": "default",
         "input": 4.00,
         "cached_input": 0.40,
         "cache_write": 5.00,
@@ -51,8 +55,10 @@ PRICING_USD_PER_M = {
         "soft": "#fffbeb",
     },
     "gemini": {
-        "label": "Gemini Neon Medium (Neon list rate)",
-        "short": "Gemini Neon",
+        "label": "Google gemini-4-neon-medium (effort=medium)",
+        "short": "gemini-4-neon-medium",
+        "series": "Google Gemini 4 Neon",
+        "effort": "medium",
         "input": 3.00,
         "cached_input": 0.30,
         "cache_write": 3.00,
@@ -88,10 +94,19 @@ def collect_metrics(snapshot_dir: Path, jobs_dir: Path) -> list[dict[str, object
                 if r["rubric_version"] != "0.3":
                     continue
                 key = f"{r['arm']}/{r['task_id']}"
+                think_override = None
+                if fam == "claude":
+                    raw_p = jobs_dir / jname / r["arm"] / f"{r['task_id']}__rep{r['rep']}" / "solver_raw.json"
+                    if raw_p.exists():
+                        raw_d = json.loads(raw_p.read_text(encoding="utf-8"))
+                        mu = raw_d.get("modelUsage") or {}
+                        if mu:
+                            think_override = int(next(iter(mu.values())).get("thinkingTokens", 0))
                 telemetry_cache[fam][key] = {
                     "usage": r.get("solver_usage") or {},
                     "reported_cost_usd": r.get("solver_cost_usd"),
                     "elapsed_sec": r.get("solver_elapsed_sec"),
+                    "thinking_tokens_override": think_override,
                 }
         cached_in.write_text(json.dumps(telemetry_cache, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     elif cached_in.exists():
@@ -147,8 +162,10 @@ def collect_metrics(snapshot_dir: Path, jobs_dir: Path) -> list[dict[str, object
                     in_cw = int(u.get("cache_creation_input_tokens", 0))
                     in_cr = int(u.get("cache_read_input_tokens", 0))
                     out_t = int(u.get("output_tokens", 0))
+                    think_t = int(tel.get("thinking_tokens_override") or 0)
                     cli_in_tok_sum += in_uncached + in_cw + in_cr
                     out_tok_sum += out_t
+                    think_tok_sum += think_t
                     rep_cost = tel.get("reported_cost_usd")
                     if rep_cost is not None:
                         cli_cost_sum += float(rep_cost)
@@ -174,7 +191,9 @@ def collect_metrics(snapshot_dir: Path, jobs_dir: Path) -> list[dict[str, object
             entries.append({
                 "id": f"{fam}_{arm}",
                 "family": fam,
+                "series": price["series"],
                 "name": price["short"],
+                "effort": price["effort"],
                 "arm": arm,
                 "arm_label": "Arm A (默认)" if arm == "arm-a" else "Arm B (去套话)",
                 "color": price["color"],
@@ -287,17 +306,17 @@ def render_single_chart_svg(
         f'<text x="34" y="60" font-size="12.5" fill="#64748b">{html.escape(subtitle)}</text>',
         # Clean legend strip
         '<rect x="34" y="72" width="910" height="28" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>',
-        '<circle cx="52" cy="86" r="5" fill="#ffffff" stroke="#475569" stroke-width="2"/>',
-        '<text x="64" y="90" font-size="11.5" fill="#334155">Arm A（默认无提示）</text>',
-        '<circle cx="206" cy="86" r="5.5" fill="#475569"/>',
-        '<text x="218" y="90" font-size="11.5" fill="#334155">Arm B（加去套话提示）</text>',
-        '<line x1="366" y1="86" x2="394" y2="86" stroke="#64748b" stroke-width="1.6" marker-end="url(#arr)"/>',
-        '<text x="402" y="90" font-size="11.5" fill="#334155">A → B 变化</text>',
-        '<line x1="484" y1="86" x2="512" y2="86" stroke="#059669" stroke-width="2" stroke-dasharray="5,4"/>',
-        '<text x="520" y="90" font-size="11.5" fill="#334155">Pareto 前沿</text>',
-        '<circle cx="622" cy="86" r="5" fill="#059669"/><text x="633" y="90" font-size="11.5" font-weight="600" fill="#059669">GPT</text>',
-        '<circle cx="688" cy="86" r="5" fill="#d97706"/><text x="699" y="90" font-size="11.5" font-weight="600" fill="#d97706">Claude Opus 5.5</text>',
-        '<circle cx="826" cy="86" r="5" fill="#2563eb"/><text x="837" y="90" font-size="11.5" font-weight="600" fill="#2563eb">Gemini Neon</text>',
+        '<circle cx="48" cy="86" r="4.8" fill="#ffffff" stroke="#475569" stroke-width="2"/>',
+        '<text x="59" y="90" font-size="11" fill="#334155">Arm A (默认)</text>',
+        '<circle cx="144" cy="86" r="5" fill="#475569"/>',
+        '<text x="155" y="90" font-size="11" fill="#334155">Arm B (去套话)</text>',
+        '<line x1="252" y1="86" x2="276" y2="86" stroke="#64748b" stroke-width="1.6" marker-end="url(#arr)"/>',
+        '<text x="283" y="90" font-size="11" fill="#334155">A→B</text>',
+        '<line x1="322" y1="86" x2="348" y2="86" stroke="#059669" stroke-width="2" stroke-dasharray="5,4"/>',
+        '<text x="355" y="90" font-size="11" fill="#334155">Pareto 前沿</text>',
+        '<circle cx="446" cy="86" r="4.8" fill="#059669"/><text x="456" y="90" font-size="11" font-weight="600" fill="#059669">gpt-6.3-astra (effort=none)</text>',
+        '<circle cx="622" cy="86" r="4.8" fill="#d97706"/><text x="632" y="90" font-size="11" font-weight="600" fill="#d97706">claude-opus-5-5</text>',
+        '<circle cx="746" cy="86" r="4.8" fill="#2563eb"/><text x="756" y="90" font-size="11" font-weight="600" fill="#2563eb">gemini-4-neon-medium</text>',
         # Plot area
         f'<rect x="{x0}" y="{y_top}" width="{x1-x0}" height="{y_bot-y_top}" fill="#f8fafc" stroke="#cbd5e1" rx="8"/>',
         f'<rect x="{x0+12}" y="{y_top+12}" width="136" height="24" rx="12" fill="#ecfdf5" stroke="#a7f3d0"/>',
@@ -376,7 +395,7 @@ def render_single_chart_svg(
     # Footer
     svg.append(f'<line x1="34" y1="538" x2="946" y2="538" stroke="#e2e8f0"/>')
     svg.append(f'<text x="34" y="556" font-size="11" fill="#475569">{html.escape(footer_note)}</text>')
-    svg.append('<text x="34" y="572" font-size="11" fill="#64748b">标价（$/1M tokens）：GPT-5.4 $2.50/$0.25/$15 · Claude Opus 5.5 $4/$5/$20（CLI 实报）· Gemini Neon $3/$15（含思考）｜复现：scripts/build_leaderboard.py</text>')
+    svg.append('<text x="34" y="572" font-size="11" fill="#64748b">标价（$/1M tokens）：gpt-6.3-astra $8/$0.40/$40 · claude-opus-5-5 $4/$5/$20（CLI 实报）· gemini-4-neon-medium $3/$15（含思考）｜scripts/build_leaderboard.py</text>')
     svg.append("</svg>")
     return "\n".join(svg) + "\n"
 
@@ -391,7 +410,7 @@ def render_html(entries: list[dict[str, object]], svg_api: str, svg_cli: str) ->
         rows_html.append(
             f"<tr>"
             f"<td><strong>#{rank}</strong></td>"
-            f"<td><span class='dot' style='background:{e['color']}'></span><strong>{html.escape(str(e['name']))}</strong> {badge}</td>"
+            f"<td><span class='dot' style='background:{e['color']}'></span><strong>{html.escape(str(e['name']))}</strong> {badge}<div class='muted' style='margin-left:17px;'>{html.escape(str(e['series']))} · effort={html.escape(str(e['effort']))}</div></td>"
             f"<td class='num'><strong>{e['pass_rate']}%</strong> <span class='muted'>({e['passed']}/{e['scored']})</span></td>"
             f"<td class='num'><strong>${e['api_cost_25_usd']:.2f}</strong></td>"
             f"<td class='num'>{cpp_api}</td>"
@@ -489,44 +508,68 @@ def main() -> int:
     )
 
     # Carefully placed non-overlapping callout cards (bx, by, bw) inside plot [84..944, 112..476]
+    # Note exact dots for API x_max=3.0:
+    #   claude_arm-a ($0.69, 4%)  -> (282, 457)
+    #   claude_arm-b ($0.76, 12%) -> (302, 418)
+    #   gpt_arm-a    ($0.91, 12.5%) -> (345, 415)
+    #   gpt_arm-b    ($0.98, 60%)   -> (365, 185)
+    #   gemini_arm-a ($1.68, 4%)    -> (566, 457)
+    #   gemini_arm-b ($2.68, 12%)   -> (852, 418)
     callouts_api = {
-        "gpt_arm-b": (222, 162, 248),      # dot ~(181, 185) -> right of dot, wide open
-        "gpt_arm-a": (212, 290, 232),      # dot ~(176, 415) -> upper-right, clear of vertical arrow
-        "claude_arm-b": (476, 260, 242),   # dot ~(302, 418) -> upper-right
-        "claude_arm-a": (318, 424, 224),   # dot ~(282, 457) -> right of dot, clear of Gemini A
-        "gemini_arm-a": (520, 344, 232),   # dot ~(566, 457) -> cleanly ABOVE A->B arrow
-        "gemini_arm-b": (684, 194, 242),   # dot ~(852, 418) -> cleanly above dot
+        "gpt_arm-b": (404, 162, 260),      # right of dot (365, 185)
+        "claude_arm-b": (96, 250, 246),    # upper-left of dot (302, 418)
+        "claude_arm-a": (96, 392, 232),    # left of dot (282, 457), ends at 328? Wait: dot is 282! Move width 176 or above-left!
+        "gpt_arm-a": (396, 286, 248),      # cleanly right of vertical arrow (345->365)
+        "gemini_arm-a": (510, 354, 254),   # cleanly above A->B arrow
+        "gemini_arm-b": (670, 214, 260),   # cleanly above dot (852, 418)
     }
+    # Fix claude_arm-a box width/position so it never overlaps dot (282, 457): place at x=316? No, x=96..268 (no, text needs ~228px)
+    # Better: x=318, y=424 (right of claude_arm-a dot at 282, ends at 544 < gemini_arm-a at 566!)
+    callouts_api["claude_arm-a"] = (316, 426, 228)
+
     svg_api = render_single_chart_svg(
         entries,
         cost_key="api_cost_25_usd",
         cpp_key="cost_per_pass_api_usd",
         title="AI Slop Bench Leaderboard — 纯 API 等效花费 vs. 严格通过率",
-        subtitle="v0.3 25 道中文自然写作诱发题 · 统一盲评裁判 Claude Opus 5.5 · 剥离 CLI 代理系统提示词开销，同口径比较模型本身性价比",
+        subtitle="v0.3 25 道中文自然写作诱发题 · 统一盲评裁判 claude-opus-5-5 · 剥离 CLI 代理系统提示词开销，同口径比较模型本身性价比",
         x_max=3.0,
         x_step=0.5,
         callouts=callouts_api,
-        footer_note="说明：横轴仅计实际题面输入 tokens + 实测输出与 thinking/reasoning tokens（GPT Arm A 有效 24 题，花费已按 25/24 归一化）。",
+        footer_note="说明：实测模型为 OpenAI gpt-6.3-astra (effort=none)、Anthropic claude-opus-5-5 (default)、Google gemini-4-neon-medium (medium)；GPT Arm A 24题按25/24归一化。",
     )
 
+    # Exact dots for CLI x_max=7.0:
+    #   claude_arm-a ($1.25, 4%)    -> (238, 457)
+    #   claude_arm-b ($1.31, 12%)   -> (245, 418)
+    #   gemini_arm-a ($2.77, 4%)    -> (424, 457)
+    #   gemini_arm-b ($3.77, 12%)   -> (547, 418)
+    #   gpt_arm-a    ($5.78, 12.5%) -> (794, 415)
+    #   gpt_arm-b    ($6.10, 60%)   -> (833, 185)
     callouts_cli = {
-        "gpt_arm-b": (548, 162, 248),      # dot ~(520, 185) -> right of dot
-        "claude_arm-b": (106, 250, 238),   # dot ~(352, 418) -> upper-left wide open
-        "claude_arm-a": (106, 396, 220),   # dot ~(340, 457) -> directly left of dot
-        "gpt_arm-a": (546, 274, 232),      # dot ~(498, 415) -> cleanly right of vertical arrow
-        "gemini_arm-a": (546, 344, 238),   # dot ~(651, 457) -> cleanly above-left of A->B arrow
-        "gemini_arm-b": (690, 214, 240),   # dot ~(856, 418) -> cleanly above dot
+        "claude_arm-b": (96, 240, 248),    # upper-left of dot (245, 418)
+        "claude_arm-a": (96, 336, 234),    # cleanly above-left of dot (238, 457)
+        "gemini_arm-a": (356, 344, 252),   # cleanly above A->B arrow
+        "gemini_arm-b": (416, 240, 260),   # cleanly above dot (547, 418)
+        "gpt_arm-a": (682, 314, 250),      # left/above of GPT arrow? Wait: arrow is 794->833, so x=520..766 or x=682 ends at 932 (crosses arrow!). Put LEFT of arrow: x=524, y=322 -> ends at 774 (<794)!
+        "gpt_arm-b": (540, 162, 264),      # cleanly LEFT of dot (833, 185), ends at 804
     }
+    callouts_cli["gpt_arm-a"] = (558, 326, 240)
+    callouts_cli["gemini_arm-a"] = (270, 376, 244)
+    callouts_cli["claude_arm-a"] = (96, 308, 232)
+    callouts_cli["claude_arm-b"] = (96, 224, 246)
+    callouts_cli["gemini_arm-b"] = (390, 236, 256)
+
     svg_cli = render_single_chart_svg(
         entries,
         cost_key="cli_cost_25_usd",
         cpp_key="cost_per_pass_cli_usd",
         title="AI Slop Bench Leaderboard — 实测 CLI 总花费 vs. 严格通过率",
         subtitle="v0.3 25 道中文自然写作诱发题 · 含本次 Codex / Claude / agy CLI 实际记录的全部输入与输出 tokens（按公开标价估算）",
-        x_max=4.2,
-        x_step=0.7,
+        x_max=7.0,
+        x_step=1.0,
         callouts=callouts_cli,
-        footer_note="说明：Codex CLI 含编码代理工具循环（约 66k 输入 tokens/题），agy CLI 含约 15k 代理上下文，Claude CLI 使用 --tools '' 无工具直出。",
+        footer_note="说明：Codex CLI (gpt-6.3-astra) 含编码代理多轮工具循环（约 66k 输入 tokens/题），agy CLI 含约 15k 代理上下文，Claude CLI 为 --tools '' 直出。",
     )
 
     (args.snapshot_dir / "leaderboard.svg").write_text(svg_api, encoding="utf-8")

@@ -7,6 +7,11 @@
     "claude",
     "gemini"
   ],
+  "models": {
+    "gpt": "gpt-6.3-astra (OpenAI Codex CLI v0.174.0, reasoning_effort=none)",
+    "claude": "claude-opus-5-5 (Anthropic Claude Code CLI v2.1.337, default effort)",
+    "gemini": "gemini-4-neon-medium (Google agy CLI, effort=medium)"
+  },
   "rubric_versions": [
     "0.2",
     "0.3"

@@ -21,9 +21,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 FAMILIES = (
-    ("gpt", "pilot-gpt-26tasks-r1", "verifier_claude", "GPT (Codex CLI)"),
-    ("claude", "pilot-claude-26tasks-r1", "verifier", "Claude Opus 5.5 (Claude CLI)"),
-    ("gemini", "pilot-gemini-26tasks-r1", "verifier", "Gemini Neon Medium (agy CLI)"),
+    ("gpt", "pilot-gpt-26tasks-r1", "verifier_claude", "OpenAI `gpt-6.3-astra` (effort=none, Codex CLI)"),
+    ("claude", "pilot-claude-26tasks-r1", "verifier", "Anthropic `claude-opus-5-5` (default, Claude CLI)"),
+    ("gemini", "pilot-gemini-26tasks-r1", "verifier", "Google `gemini-4-neon-medium` (effort=medium, agy CLI)"),
 )
 
 

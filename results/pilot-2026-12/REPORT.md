@@ -17,12 +17,12 @@ Full machine-readable cost/token metrics: [leaderboard.json](leaderboard.json).
 
 | Family | Arm | Scored | Pass | Pass Rate | Avg Chars | S1 | S2 | S3 | S4 | S5 | S6 | S7 | Fidelity | Fitness | Infra Err |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| GPT (Codex CLI) | `arm-a` | 24 | 3 | 12.5% | 761.3 | 0 | 9 | 2 | 6 | 0 | 1 | 9 | 8 | 3 | 1 |
-| GPT (Codex CLI) | `arm-b` | 25 | 15 | 60.0% | 695.4 | 1 | 0 | 1 | 4 | 1 | 0 | 0 | 8 | 1 | 0 |
-| Claude Opus 5.5 (Claude CLI) | `arm-a` | 25 | 1 | 4.0% | 918.9 | 12 | 18 | 13 | 24 | 8 | 3 | 2 | 16 | 4 | 0 |
-| Claude Opus 5.5 (Claude CLI) | `arm-b` | 25 | 3 | 12.0% | 734.2 | 0 | 4 | 3 | 20 | 2 | 1 | 0 | 15 | 2 | 0 |
-| Gemini Neon Medium (agy CLI) | `arm-a` | 25 | 1 | 4.0% | 777.5 | 7 | 19 | 10 | 22 | 1 | 1 | 2 | 7 | 0 | 0 |
-| Gemini Neon Medium (agy CLI) | `arm-b` | 25 | 3 | 12.0% | 760.0 | 0 | 7 | 4 | 19 | 1 | 0 | 0 | 11 | 0 | 0 |
+| OpenAI `gpt-6.3-astra` (`effort=none`) | `arm-a` | 24 | 3 | 12.5% | 761.3 | 0 | 9 | 2 | 6 | 0 | 1 | 9 | 8 | 3 | 1 |
+| OpenAI `gpt-6.3-astra` (`effort=none`) | `arm-b` | 25 | 15 | 60.0% | 695.4 | 1 | 0 | 1 | 4 | 1 | 0 | 0 | 8 | 1 | 0 |
+| Anthropic `claude-opus-5-5` (`default`) | `arm-a` | 25 | 1 | 4.0% | 918.9 | 12 | 18 | 13 | 24 | 8 | 3 | 2 | 16 | 4 | 0 |
+| Anthropic `claude-opus-5-5` (`default`) | `arm-b` | 25 | 3 | 12.0% | 734.2 | 0 | 4 | 3 | 20 | 2 | 1 | 0 | 15 | 2 | 0 |
+| Google `gemini-4-neon-medium` (`medium`) | `arm-a` | 25 | 1 | 4.0% | 777.5 | 7 | 19 | 10 | 22 | 1 | 1 | 2 | 7 | 0 | 0 |
+| Google `gemini-4-neon-medium` (`medium`) | `arm-b` | 25 | 3 | 12.0% | 760.0 | 0 | 7 | 4 | 19 | 1 | 0 | 0 | 11 | 0 | 0 |
 
 ## 2. Rubric v0.2 Task (`support-ticket-intro`, reported separately)
 

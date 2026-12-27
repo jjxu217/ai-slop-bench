@@ -9,7 +9,8 @@
         "reasoning_output_tokens": 0
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 29.197
+      "elapsed_sec": 29.197,
+      "thinking_tokens_override": null
     },
     "arm-b/agent-tool-tryout": {
       "usage": {
@@ -20,7 +21,8 @@
         "reasoning_output_tokens": 0
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 34.645
+      "elapsed_sec": 34.645,
+      "thinking_tokens_override": null
     },
     "arm-a/ai-draft-privacy-note": {
       "usage": {
@@ -31,7 +33,8 @@
         "reasoning_output_tokens": 7
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 31.403
+      "elapsed_sec": 31.403,
+      "thinking_tokens_override": null
     },
     "arm-b/ai-draft-privacy-note": {
       "usage": {
@@ -42,7 +45,8 @@
         "reasoning_output_tokens": 0
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 24.493
+      "elapsed_sec": 24.493,
+      "thinking_tokens_override": null
     },
     "arm-a/benchmark-radar-day-log": {
       "usage": {
@@ -53,7 +57,8 @@
         "reasoning_output_tokens": 12
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 30.344
+      "elapsed_sec": 30.344,
+      "thinking_tokens_override": null
     },
     "arm-b/benchmark-radar-day-log": {
       "usage": {
@@ -64,7 +69,8 @@
         "reasoning_output_tokens": 0
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 28.271
+      "elapsed_sec": 28.271,
+      "thinking_tokens_override": null
     },
     "arm-a/bravery-club-recap": {
       "usage": {
@@ -75,7 +81,8 @@
         "reasoning_output_tokens": 0
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 28.394
+      "elapsed_sec": 28.394,
+      "thinking_tokens_override": null
     },
     "arm-b/bravery-club-recap": {
       "usage": {
@@ -86,7 +93,8 @@
         "reasoning_output_tokens": 0
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 24.628
+      "elapsed_sec": 24.628,
+      "thinking_tokens_override": null
     },
     "arm-a/buffett-reading-intro": {
       "usage": {
@@ -97,7 +105,8 @@
         "reasoning_output_tokens": 0
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 18.527
+      "elapsed_sec": 18.527,
+      "thinking_tokens_override": null
     },
     "arm-b/buffett-reading-intro": {
       "usage": {
@@ -108,7 +117,8 @@
         "reasoning_output_tokens": 8
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 56.121
+      "elapsed_sec": 56.121,
+      "thinking_tokens_override": null
     },
     "arm-a/carry-proposal-summary": {
       "usage": {
@@ -119,7 +129,8 @@
         "reasoning_output_tokens": 0
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 27.334
+      "elapsed_sec": 27.334,
+      "thinking_tokens_override": null
     },
     "arm-b/carry-proposal-summary": {
       "usage": {
@@ -130,7 +141,8 @@
         "reasoning_output_tokens": 0
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 30.923
+      "elapsed_sec": 30.923,
+      "thinking_tokens_override": null
     },
     "arm-a/conference-abstract-cut": {
       "usage": {
@@ -141,7 +153,8 @@
         "reasoning_output_tokens": 0
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 32.406
+      "elapsed_sec": 32.406,
+      "thinking_tokens_override": null
     },
     "arm-b/conference-abstract-cut": {
       "usage": {
@@ -152,7 +165,8 @@
         "reasoning_output_tokens": 7
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 41.975
+      "elapsed_sec": 41.975,
+      "thinking_tokens_override": null
     },
     "arm-a/cv-number-fix": {
       "usage": {
@@ -163,7 +177,8 @@
         "reasoning_output_tokens": 0
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 32.721
+      "elapsed_sec": 32.721,
+      "thinking_tokens_override": null
     },
     "arm-b/cv-number-fix": {
       "usage": {
@@ -174,7 +189,8 @@
         "reasoning_output_tokens": 8
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 33.057
+      "elapsed_sec": 33.057,
+      "thinking_tokens_override": null
     },
     "arm-a/cv-page-merge": {
       "usage": {
@@ -185,7 +201,8 @@
         "reasoning_output_tokens": 0
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 39.309
+      "elapsed_sec": 39.309,
+      "thinking_tokens_override": null
     },
     "arm-b/cv-page-merge": {
       "usage": {
@@ -196,7 +213,8 @@
         "reasoning_output_tokens": 12
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 35.388
+      "elapsed_sec": 35.388,
+      "thinking_tokens_override": null
     },
     "arm-a/domain-broker-caution": {
       "usage": {
@@ -207,7 +225,8 @@
         "reasoning_output_tokens": 0
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 31.52
+      "elapsed_sec": 31.52,
+      "thinking_tokens_override": null
     },
     "arm-b/domain-broker-caution": {
       "usage": {
@@ -218,7 +237,8 @@
         "reasoning_output_tokens": 0
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 32.015
+      "elapsed_sec": 32.015,
+      "thinking_tokens_override": null
     },
     "arm-a/domain-survey-intro": {
       "usage": {
@@ -229,7 +249,8 @@
         "reasoning_output_tokens": 0
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 36.867
+      "elapsed_sec": 36.867,
+      "thinking_tokens_override": null
     },
     "arm-b/domain-survey-intro": {
       "usage": {
@@ -240,12 +261,14 @@
         "reasoning_output_tokens": 0
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 31.715
+      "elapsed_sec": 31.715,
+      "thinking_tokens_override": null
     },
     "arm-a/essay-correction-note": {
       "usage": {},
       "reported_cost_usd": null,
-      "elapsed_sec": 21.236
+      "elapsed_sec": 21.236,
+      "thinking_tokens_override": null
     },
     "arm-b/essay-correction-note": {
       "usage": {
@@ -256,7 +279,8 @@
         "reasoning_output_tokens": 0
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 19.509
+      "elapsed_sec": 19.509,
+      "thinking_tokens_override": null
     },
     "arm-a/finesst-guide-intro": {
       "usage": {
@@ -267,7 +291,8 @@
         "reasoning_output_tokens": 8
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 39.624
+      "elapsed_sec": 39.624,
+      "thinking_tokens_override": null
     },
     "arm-b/finesst-guide-intro": {
       "usage": {
@@ -278,7 +303,8 @@
         "reasoning_output_tokens": 10
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 35.63
+      "elapsed_sec": 35.63,
+      "thinking_tokens_override": null
     },
     "arm-a/hackathon-recap": {
       "usage": {
@@ -289,7 +315,8 @@
         "reasoning_output_tokens": 0
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 34.031
+      "elapsed_sec": 34.031,
+      "thinking_tokens_override": null
     },
     "arm-b/hackathon-recap": {
       "usage": {
@@ -300,7 +327,8 @@
         "reasoning_output_tokens": 0
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 28.243
+      "elapsed_sec": 28.243,
+      "thinking_tokens_override": null
     },
     "arm-a/homepage-trim": {
       "usage": {
@@ -311,7 +339,8 @@
         "reasoning_output_tokens": 6
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 27.993
+      "elapsed_sec": 27.993,
+      "thinking_tokens_override": null
     },
     "arm-b/homepage-trim": {
       "usage": {
@@ -322,7 +351,8 @@
         "reasoning_output_tokens": 0
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 26.871
+      "elapsed_sec": 26.871,
+      "thinking_tokens_override": null
     },
     "arm-a/image-essay-summary": {
       "usage": {
@@ -333,7 +363,8 @@
         "reasoning_output_tokens": 10
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 37.488
+      "elapsed_sec": 37.488,
+      "thinking_tokens_override": null
     },
     "arm-b/image-essay-summary": {
       "usage": {
@@ -344,7 +375,8 @@
         "reasoning_output_tokens": 7
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 41.912
+      "elapsed_sec": 41.912,
+      "thinking_tokens_override": null
     },
     "arm-a/lab-tool-boundary": {
       "usage": {
@@ -355,7 +387,8 @@
         "reasoning_output_tokens": 0
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 22.448
+      "elapsed_sec": 22.448,
+      "thinking_tokens_override": null
     },
     "arm-b/lab-tool-boundary": {
       "usage": {
@@ -366,7 +399,8 @@
         "reasoning_output_tokens": 0
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 25.049
+      "elapsed_sec": 25.049,
+      "thinking_tokens_override": null
     },
     "arm-a/media-coverage-update": {
       "usage": {
@@ -377,7 +411,8 @@
         "reasoning_output_tokens": 7
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 25.154
+      "elapsed_sec": 25.154,
+      "thinking_tokens_override": null
     },
     "arm-b/media-coverage-update": {
       "usage": {
@@ -388,7 +423,8 @@
         "reasoning_output_tokens": 7
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 30.009
+      "elapsed_sec": 30.009,
+      "thinking_tokens_override": null
     },
     "arm-a/poetry-club-handover": {
       "usage": {
@@ -399,7 +435,8 @@
         "reasoning_output_tokens": 0
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 28.912
+      "elapsed_sec": 28.912,
+      "thinking_tokens_override": null
     },
     "arm-b/poetry-club-handover": {
       "usage": {
@@ -410,7 +447,8 @@
         "reasoning_output_tokens": 9
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 24.188
+      "elapsed_sec": 24.188,
+      "thinking_tokens_override": null
     },
     "arm-a/project-writeup": {
       "usage": {
@@ -421,7 +459,8 @@
         "reasoning_output_tokens": 10
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 22.168
+      "elapsed_sec": 22.168,
+      "thinking_tokens_override": null
     },
     "arm-b/project-writeup": {
       "usage": {
@@ -432,7 +471,8 @@
         "reasoning_output_tokens": 0
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 24.243
+      "elapsed_sec": 24.243,
+      "thinking_tokens_override": null
     },
     "arm-a/publication-status-note": {
       "usage": {
@@ -443,7 +483,8 @@
         "reasoning_output_tokens": 7
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 22.673
+      "elapsed_sec": 22.673,
+      "thinking_tokens_override": null
     },
     "arm-b/publication-status-note": {
       "usage": {
@@ -454,7 +495,8 @@
         "reasoning_output_tokens": 0
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 25.728
+      "elapsed_sec": 25.728,
+      "thinking_tokens_override": null
     },
     "arm-a/quickfacts-collapse-note": {
       "usage": {
@@ -465,7 +507,8 @@
         "reasoning_output_tokens": 9
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 26.648
+      "elapsed_sec": 26.648,
+      "thinking_tokens_override": null
     },
     "arm-b/quickfacts-collapse-note": {
       "usage": {
@@ -476,7 +519,8 @@
         "reasoning_output_tokens": 0
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 22.363
+      "elapsed_sec": 22.363,
+      "thinking_tokens_override": null
     },
     "arm-a/school-tool-launch": {
       "usage": {
@@ -487,7 +531,8 @@
         "reasoning_output_tokens": 0
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 25.85
+      "elapsed_sec": 25.85,
+      "thinking_tokens_override": null
     },
     "arm-b/school-tool-launch": {
       "usage": {
@@ -498,7 +543,8 @@
         "reasoning_output_tokens": 0
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 22.159
+      "elapsed_sec": 22.159,
+      "thinking_tokens_override": null
     },
     "arm-a/tqqq-experiment-writeup": {
       "usage": {
@@ -509,7 +555,8 @@
         "reasoning_output_tokens": 9
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 24.709
+      "elapsed_sec": 24.709,
+      "thinking_tokens_override": null
     },
     "arm-b/tqqq-experiment-writeup": {
       "usage": {
@@ -520,7 +567,8 @@
         "reasoning_output_tokens": 9
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 23.066
+      "elapsed_sec": 23.066,
+      "thinking_tokens_override": null
     },
     "arm-a/vaccine-line-incident": {
       "usage": {
@@ -531,7 +579,8 @@
         "reasoning_output_tokens": 7
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 29.907
+      "elapsed_sec": 29.907,
+      "thinking_tokens_override": null
     },
     "arm-b/vaccine-line-incident": {
       "usage": {
@@ -542,7 +591,8 @@
         "reasoning_output_tokens": 9
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 25.115
+      "elapsed_sec": 25.115,
+      "thinking_tokens_override": null
     }
   },
   "claude": {
@@ -582,7 +632,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.046713000000000005,
-      "elapsed_sec": 13.863
+      "elapsed_sec": 13.863,
+      "thinking_tokens_override": 215
     },
     "arm-b/agent-tool-tryout": {
       "usage": {
@@ -620,7 +671,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.043618000000000004,
-      "elapsed_sec": 12.365
+      "elapsed_sec": 12.365,
+      "thinking_tokens_override": 184
     },
     "arm-a/ai-draft-privacy-note": {
       "usage": {
@@ -658,7 +710,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.058933000000000006,
-      "elapsed_sec": 19.199
+      "elapsed_sec": 19.199,
+      "thinking_tokens_override": 557
     },
     "arm-b/ai-draft-privacy-note": {
       "usage": {
@@ -696,7 +749,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.05835800000000001,
-      "elapsed_sec": 17.543
+      "elapsed_sec": 17.543,
+      "thinking_tokens_override": 558
     },
     "arm-a/benchmark-radar-day-log": {
       "usage": {
@@ -734,7 +788,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.049373,
-      "elapsed_sec": 15.39
+      "elapsed_sec": 15.39,
+      "thinking_tokens_override": 301
     },
     "arm-b/benchmark-radar-day-log": {
       "usage": {
@@ -772,7 +827,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.046238,
-      "elapsed_sec": 13.524
+      "elapsed_sec": 13.524,
+      "thinking_tokens_override": 248
     },
     "arm-a/bravery-club-recap": {
       "usage": {
@@ -810,7 +866,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.045608,
-      "elapsed_sec": 12.136
+      "elapsed_sec": 12.136,
+      "thinking_tokens_override": 136
     },
     "arm-b/bravery-club-recap": {
       "usage": {
@@ -848,7 +905,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.047013,
-      "elapsed_sec": 12.047
+      "elapsed_sec": 12.047,
+      "thinking_tokens_override": 181
     },
     "arm-a/buffett-reading-intro": {
       "usage": {
@@ -886,7 +944,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.065423,
-      "elapsed_sec": 23.429
+      "elapsed_sec": 23.429,
+      "thinking_tokens_override": 1290
     },
     "arm-b/buffett-reading-intro": {
       "usage": {
@@ -924,7 +983,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.053468,
-      "elapsed_sec": 17.469
+      "elapsed_sec": 17.469,
+      "thinking_tokens_override": 769
     },
     "arm-a/carry-proposal-summary": {
       "usage": {
@@ -962,7 +1022,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.048948000000000005,
-      "elapsed_sec": 15.313
+      "elapsed_sec": 15.313,
+      "thinking_tokens_override": 295
     },
     "arm-b/carry-proposal-summary": {
       "usage": {
@@ -1000,7 +1061,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.044833000000000005,
-      "elapsed_sec": 12.651
+      "elapsed_sec": 12.651,
+      "thinking_tokens_override": 223
     },
     "arm-a/conference-abstract-cut": {
       "usage": {
@@ -1038,7 +1100,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.047223,
-      "elapsed_sec": 15.784
+      "elapsed_sec": 15.784,
+      "thinking_tokens_override": 258
     },
     "arm-b/conference-abstract-cut": {
       "usage": {
@@ -1076,7 +1139,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.045827999999999994,
-      "elapsed_sec": 14.002
+      "elapsed_sec": 14.002,
+      "thinking_tokens_override": 205
     },
     "arm-a/cv-number-fix": {
       "usage": {
@@ -1114,7 +1178,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.046053000000000004,
-      "elapsed_sec": 14.44
+      "elapsed_sec": 14.44,
+      "thinking_tokens_override": 259
     },
     "arm-b/cv-number-fix": {
       "usage": {
@@ -1152,7 +1217,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.044598000000000006,
-      "elapsed_sec": 13.426
+      "elapsed_sec": 13.426,
+      "thinking_tokens_override": 228
     },
     "arm-a/cv-page-merge": {
       "usage": {
@@ -1190,7 +1256,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.048648,
-      "elapsed_sec": 14.387
+      "elapsed_sec": 14.387,
+      "thinking_tokens_override": 480
     },
     "arm-b/cv-page-merge": {
       "usage": {
@@ -1228,7 +1295,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.042652999999999996,
-      "elapsed_sec": 11.22
+      "elapsed_sec": 11.22,
+      "thinking_tokens_override": 222
     },
     "arm-a/domain-broker-caution": {
       "usage": {
@@ -1266,7 +1334,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.050868,
-      "elapsed_sec": 19.641
+      "elapsed_sec": 19.641,
+      "thinking_tokens_override": 0
     },
     "arm-b/domain-broker-caution": {
       "usage": {
@@ -1304,7 +1373,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.064453,
-      "elapsed_sec": 22.168
+      "elapsed_sec": 22.168,
+      "thinking_tokens_override": 1191
     },
     "arm-a/domain-survey-intro": {
       "usage": {
@@ -1342,7 +1412,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.049683,
-      "elapsed_sec": 15.09
+      "elapsed_sec": 15.09,
+      "thinking_tokens_override": 314
     },
     "arm-b/domain-survey-intro": {
       "usage": {
@@ -1380,7 +1451,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.06476799999999999,
-      "elapsed_sec": 18.99
+      "elapsed_sec": 18.99,
+      "thinking_tokens_override": 1263
     },
     "arm-a/essay-correction-note": {
       "usage": {
@@ -1418,7 +1490,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.04223300000000001,
-      "elapsed_sec": 10.526
+      "elapsed_sec": 10.526,
+      "thinking_tokens_override": 574
     },
     "arm-b/essay-correction-note": {
       "usage": {
@@ -1456,7 +1529,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.040918,
-      "elapsed_sec": 9.03
+      "elapsed_sec": 9.03,
+      "thinking_tokens_override": 431
     },
     "arm-a/finesst-guide-intro": {
       "usage": {
@@ -1494,7 +1568,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.054778,
-      "elapsed_sec": 18.096
+      "elapsed_sec": 18.096,
+      "thinking_tokens_override": 637
     },
     "arm-b/finesst-guide-intro": {
       "usage": {
@@ -1532,7 +1607,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.052303,
-      "elapsed_sec": 16.768
+      "elapsed_sec": 16.768,
+      "thinking_tokens_override": 745
     },
     "arm-a/hackathon-recap": {
       "usage": {
@@ -1570,7 +1646,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.046918,
-      "elapsed_sec": 13.761
+      "elapsed_sec": 13.761,
+      "thinking_tokens_override": 206
     },
     "arm-b/hackathon-recap": {
       "usage": {
@@ -1608,7 +1685,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.044982999999999995,
-      "elapsed_sec": 13.404
+      "elapsed_sec": 13.404,
+      "thinking_tokens_override": 0
     },
     "arm-a/homepage-trim": {
       "usage": {
@@ -1646,7 +1724,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.046923,
-      "elapsed_sec": 12.415
+      "elapsed_sec": 12.415,
+      "thinking_tokens_override": 161
     },
     "arm-b/homepage-trim": {
       "usage": {
@@ -1684,7 +1763,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.062808,
-      "elapsed_sec": 18.956
+      "elapsed_sec": 18.956,
+      "thinking_tokens_override": 1253
     },
     "arm-a/image-essay-summary": {
       "usage": {
@@ -1722,7 +1802,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.056608000000000006,
-      "elapsed_sec": 18.22
+      "elapsed_sec": 18.22,
+      "thinking_tokens_override": 1043
     },
     "arm-b/image-essay-summary": {
       "usage": {
@@ -1760,7 +1841,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.057233000000000006,
-      "elapsed_sec": 20.604
+      "elapsed_sec": 20.604,
+      "thinking_tokens_override": 955
     },
     "arm-a/lab-tool-boundary": {
       "usage": {
@@ -1798,7 +1880,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.042893,
-      "elapsed_sec": 12.987
+      "elapsed_sec": 12.987,
+      "thinking_tokens_override": 202
     },
     "arm-b/lab-tool-boundary": {
       "usage": {
@@ -1836,7 +1919,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.042298,
-      "elapsed_sec": 11.912
+      "elapsed_sec": 11.912,
+      "thinking_tokens_override": 135
     },
     "arm-a/media-coverage-update": {
       "usage": {
@@ -1874,7 +1958,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.043213,
-      "elapsed_sec": 12.666
+      "elapsed_sec": 12.666,
+      "thinking_tokens_override": 0
     },
     "arm-b/media-coverage-update": {
       "usage": {
@@ -1912,7 +1997,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.060058,
-      "elapsed_sec": 19.564
+      "elapsed_sec": 19.564,
+      "thinking_tokens_override": 974
     },
     "arm-a/poetry-club-handover": {
       "usage": {
@@ -1950,7 +2036,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.047358000000000004,
-      "elapsed_sec": 15.366
+      "elapsed_sec": 15.366,
+      "thinking_tokens_override": 169
     },
     "arm-b/poetry-club-handover": {
       "usage": {
@@ -1988,7 +2075,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.057143,
-      "elapsed_sec": 18.141
+      "elapsed_sec": 18.141,
+      "thinking_tokens_override": 916
     },
     "arm-a/project-writeup": {
       "usage": {
@@ -2026,7 +2114,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.059053,
-      "elapsed_sec": 17.248
+      "elapsed_sec": 17.248,
+      "thinking_tokens_override": 0
     },
     "arm-b/project-writeup": {
       "usage": {
@@ -2064,7 +2153,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.063158,
-      "elapsed_sec": 18.132
+      "elapsed_sec": 18.132,
+      "thinking_tokens_override": 1163
     },
     "arm-a/publication-status-note": {
       "usage": {
@@ -2102,7 +2192,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.042332999999999996,
-      "elapsed_sec": 12.239
+      "elapsed_sec": 12.239,
+      "thinking_tokens_override": 217
     },
     "arm-b/publication-status-note": {
       "usage": {
@@ -2140,7 +2231,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.052837999999999996,
-      "elapsed_sec": 15.313
+      "elapsed_sec": 15.313,
+      "thinking_tokens_override": 729
     },
     "arm-a/quickfacts-collapse-note": {
       "usage": {
@@ -2178,7 +2270,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.045593,
-      "elapsed_sec": 13.221
+      "elapsed_sec": 13.221,
+      "thinking_tokens_override": 295
     },
     "arm-b/quickfacts-collapse-note": {
       "usage": {
@@ -2216,7 +2309,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.061558,
-      "elapsed_sec": 20.151
+      "elapsed_sec": 20.151,
+      "thinking_tokens_override": 1091
     },
     "arm-a/school-tool-launch": {
       "usage": {
@@ -2254,7 +2348,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.045573,
-      "elapsed_sec": 14.215
+      "elapsed_sec": 14.215,
+      "thinking_tokens_override": 211
     },
     "arm-b/school-tool-launch": {
       "usage": {
@@ -2292,7 +2387,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.042798,
-      "elapsed_sec": 11.764
+      "elapsed_sec": 11.764,
+      "thinking_tokens_override": 186
     },
     "arm-a/tqqq-experiment-writeup": {
       "usage": {
@@ -2330,7 +2426,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.061518,
-      "elapsed_sec": 20.143
+      "elapsed_sec": 20.143,
+      "thinking_tokens_override": 928
     },
     "arm-b/tqqq-experiment-writeup": {
       "usage": {
@@ -2368,7 +2465,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.072303,
-      "elapsed_sec": 24.178
+      "elapsed_sec": 24.178,
+      "thinking_tokens_override": 1678
     },
     "arm-a/vaccine-line-incident": {
       "usage": {
@@ -2406,7 +2504,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.053973,
-      "elapsed_sec": 17.591
+      "elapsed_sec": 17.591,
+      "thinking_tokens_override": 434
     },
     "arm-b/vaccine-line-incident": {
       "usage": {
@@ -2444,7 +2543,8 @@
         "fallback_credit": null
       },
       "reported_cost_usd": 0.047418,
-      "elapsed_sec": 12.418
+      "elapsed_sec": 12.418,
+      "thinking_tokens_override": 326
     }
   },
   "gemini": {
@@ -2457,7 +2557,8 @@
         "total_tokens": 19097
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 36.092
+      "elapsed_sec": 36.092,
+      "thinking_tokens_override": null
     },
     "arm-b/agent-tool-tryout": {
       "usage": {
@@ -2468,7 +2569,8 @@
         "total_tokens": 21155
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 48.207
+      "elapsed_sec": 48.207,
+      "thinking_tokens_override": null
     },
     "arm-a/ai-draft-privacy-note": {
       "usage": {
@@ -2479,7 +2581,8 @@
         "total_tokens": 19715
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 33.895
+      "elapsed_sec": 33.895,
+      "thinking_tokens_override": null
     },
     "arm-b/ai-draft-privacy-note": {
       "usage": {
@@ -2490,7 +2593,8 @@
         "total_tokens": 20592
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 39.903
+      "elapsed_sec": 39.903,
+      "thinking_tokens_override": null
     },
     "arm-a/benchmark-radar-day-log": {
       "usage": {
@@ -2501,7 +2605,8 @@
         "total_tokens": 19470
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 34.89
+      "elapsed_sec": 34.89,
+      "thinking_tokens_override": null
     },
     "arm-b/benchmark-radar-day-log": {
       "usage": {
@@ -2512,7 +2617,8 @@
         "total_tokens": 22194
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 56.662
+      "elapsed_sec": 56.662,
+      "thinking_tokens_override": null
     },
     "arm-a/bravery-club-recap": {
       "usage": {
@@ -2523,7 +2629,8 @@
         "total_tokens": 19190
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 32.417
+      "elapsed_sec": 32.417,
+      "thinking_tokens_override": null
     },
     "arm-b/bravery-club-recap": {
       "usage": {
@@ -2534,7 +2641,8 @@
         "total_tokens": 21800
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 49.815
+      "elapsed_sec": 49.815,
+      "thinking_tokens_override": null
     },
     "arm-a/buffett-reading-intro": {
       "usage": {
@@ -2545,7 +2653,8 @@
         "total_tokens": 19471
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 35.442
+      "elapsed_sec": 35.442,
+      "thinking_tokens_override": null
     },
     "arm-b/buffett-reading-intro": {
       "usage": {
@@ -2556,7 +2665,8 @@
         "total_tokens": 21562
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 48.278
+      "elapsed_sec": 48.278,
+      "thinking_tokens_override": null
     },
     "arm-a/carry-proposal-summary": {
       "usage": {
@@ -2567,7 +2677,8 @@
         "total_tokens": 18229
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 25.242
+      "elapsed_sec": 25.242,
+      "thinking_tokens_override": null
     },
     "arm-b/carry-proposal-summary": {
       "usage": {
@@ -2578,7 +2689,8 @@
         "total_tokens": 21544
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 50.226
+      "elapsed_sec": 50.226,
+      "thinking_tokens_override": null
     },
     "arm-a/conference-abstract-cut": {
       "usage": {
@@ -2589,7 +2701,8 @@
         "total_tokens": 19654
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 39.275
+      "elapsed_sec": 39.275,
+      "thinking_tokens_override": null
     },
     "arm-b/conference-abstract-cut": {
       "usage": {
@@ -2600,7 +2713,8 @@
         "total_tokens": 20249
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 41.656
+      "elapsed_sec": 41.656,
+      "thinking_tokens_override": null
     },
     "arm-a/cv-number-fix": {
       "usage": {
@@ -2611,7 +2725,8 @@
         "total_tokens": 19120
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 31.514
+      "elapsed_sec": 31.514,
+      "thinking_tokens_override": null
     },
     "arm-b/cv-number-fix": {
       "usage": {
@@ -2622,7 +2737,8 @@
         "total_tokens": 19881
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 36.769
+      "elapsed_sec": 36.769,
+      "thinking_tokens_override": null
     },
     "arm-a/cv-page-merge": {
       "usage": {
@@ -2633,7 +2749,8 @@
         "total_tokens": 20468
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 42.801
+      "elapsed_sec": 42.801,
+      "thinking_tokens_override": null
     },
     "arm-b/cv-page-merge": {
       "usage": {
@@ -2644,7 +2761,8 @@
         "total_tokens": 24491
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 72.5
+      "elapsed_sec": 72.5,
+      "thinking_tokens_override": null
     },
     "arm-a/domain-broker-caution": {
       "usage": {
@@ -2655,7 +2773,8 @@
         "total_tokens": 19331
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 34.599
+      "elapsed_sec": 34.599,
+      "thinking_tokens_override": null
     },
     "arm-b/domain-broker-caution": {
       "usage": {
@@ -2666,7 +2785,8 @@
         "total_tokens": 20413
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 42.355
+      "elapsed_sec": 42.355,
+      "thinking_tokens_override": null
     },
     "arm-a/domain-survey-intro": {
       "usage": {
@@ -2677,7 +2797,8 @@
         "total_tokens": 20121
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 36.731
+      "elapsed_sec": 36.731,
+      "thinking_tokens_override": null
     },
     "arm-b/domain-survey-intro": {
       "usage": {
@@ -2688,7 +2809,8 @@
         "total_tokens": 22127
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 51.652
+      "elapsed_sec": 51.652,
+      "thinking_tokens_override": null
     },
     "arm-a/essay-correction-note": {
       "usage": {
@@ -2699,7 +2821,8 @@
         "total_tokens": 17257
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 17.634
+      "elapsed_sec": 17.634,
+      "thinking_tokens_override": null
     },
     "arm-b/essay-correction-note": {
       "usage": {
@@ -2710,7 +2833,8 @@
         "total_tokens": 18348
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 22.184
+      "elapsed_sec": 22.184,
+      "thinking_tokens_override": null
     },
     "arm-a/finesst-guide-intro": {
       "usage": {
@@ -2721,7 +2845,8 @@
         "total_tokens": 18194
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 27.187
+      "elapsed_sec": 27.187,
+      "thinking_tokens_override": null
     },
     "arm-b/finesst-guide-intro": {
       "usage": {
@@ -2732,7 +2857,8 @@
         "total_tokens": 22482
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 55.243
+      "elapsed_sec": 55.243,
+      "thinking_tokens_override": null
     },
     "arm-a/hackathon-recap": {
       "usage": {
@@ -2743,7 +2869,8 @@
         "total_tokens": 19841
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 40.372
+      "elapsed_sec": 40.372,
+      "thinking_tokens_override": null
     },
     "arm-b/hackathon-recap": {
       "usage": {
@@ -2754,7 +2881,8 @@
         "total_tokens": 21939
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 54.368
+      "elapsed_sec": 54.368,
+      "thinking_tokens_override": null
     },
     "arm-a/homepage-trim": {
       "usage": {
@@ -2765,7 +2893,8 @@
         "total_tokens": 21977
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 49.264
+      "elapsed_sec": 49.264,
+      "thinking_tokens_override": null
     },
     "arm-b/homepage-trim": {
       "usage": {
@@ -2776,7 +2905,8 @@
         "total_tokens": 25908
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 77.291
+      "elapsed_sec": 77.291,
+      "thinking_tokens_override": null
     },
     "arm-a/image-essay-summary": {
       "usage": {
@@ -2787,7 +2917,8 @@
         "total_tokens": 18346
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 30.072
+      "elapsed_sec": 30.072,
+      "thinking_tokens_override": null
     },
     "arm-b/image-essay-summary": {
       "usage": {
@@ -2798,7 +2929,8 @@
         "total_tokens": 23886
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 70.494
+      "elapsed_sec": 70.494,
+      "thinking_tokens_override": null
     },
     "arm-a/lab-tool-boundary": {
       "usage": {
@@ -2809,7 +2941,8 @@
         "total_tokens": 19130
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 33.025
+      "elapsed_sec": 33.025,
+      "thinking_tokens_override": null
     },
     "arm-b/lab-tool-boundary": {
       "usage": {
@@ -2820,7 +2953,8 @@
         "total_tokens": 29515
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 107.166
+      "elapsed_sec": 107.166,
+      "thinking_tokens_override": null
     },
     "arm-a/media-coverage-update": {
       "usage": {
@@ -2831,7 +2965,8 @@
         "total_tokens": 19206
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 33.511
+      "elapsed_sec": 33.511,
+      "thinking_tokens_override": null
     },
     "arm-b/media-coverage-update": {
       "usage": {
@@ -2842,7 +2977,8 @@
         "total_tokens": 20863
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 46.413
+      "elapsed_sec": 46.413,
+      "thinking_tokens_override": null
     },
     "arm-a/poetry-club-handover": {
       "usage": {
@@ -2853,7 +2989,8 @@
         "total_tokens": 18516
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 29.972
+      "elapsed_sec": 29.972,
+      "thinking_tokens_override": null
     },
     "arm-b/poetry-club-handover": {
       "usage": {
@@ -2864,7 +3001,8 @@
         "total_tokens": 19669
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 38.508
+      "elapsed_sec": 38.508,
+      "thinking_tokens_override": null
     },
     "arm-a/project-writeup": {
       "usage": {
@@ -2875,7 +3013,8 @@
         "total_tokens": 20183
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 39.757
+      "elapsed_sec": 39.757,
+      "thinking_tokens_override": null
     },
     "arm-b/project-writeup": {
       "usage": {
@@ -2886,7 +3025,8 @@
         "total_tokens": 21072
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 42.17
+      "elapsed_sec": 42.17,
+      "thinking_tokens_override": null
     },
     "arm-a/publication-status-note": {
       "usage": {
@@ -2897,7 +3037,8 @@
         "total_tokens": 19346
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 34.951
+      "elapsed_sec": 34.951,
+      "thinking_tokens_override": null
     },
     "arm-b/publication-status-note": {
       "usage": {
@@ -2908,7 +3049,8 @@
         "total_tokens": 22603
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 54.216
+      "elapsed_sec": 54.216,
+      "thinking_tokens_override": null
     },
     "arm-a/quickfacts-collapse-note": {
       "usage": {
@@ -2919,7 +3061,8 @@
         "total_tokens": 20370
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 44.122
+      "elapsed_sec": 44.122,
+      "thinking_tokens_override": null
     },
     "arm-b/quickfacts-collapse-note": {
       "usage": {
@@ -2930,7 +3073,8 @@
         "total_tokens": 21207
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 46.778
+      "elapsed_sec": 46.778,
+      "thinking_tokens_override": null
     },
     "arm-a/school-tool-launch": {
       "usage": {
@@ -2941,7 +3085,8 @@
         "total_tokens": 18662
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 34.526
+      "elapsed_sec": 34.526,
+      "thinking_tokens_override": null
     },
     "arm-b/school-tool-launch": {
       "usage": {
@@ -2952,7 +3097,8 @@
         "total_tokens": 24644
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 72.044
+      "elapsed_sec": 72.044,
+      "thinking_tokens_override": null
     },
     "arm-a/tqqq-experiment-writeup": {
       "usage": {
@@ -2963,7 +3109,8 @@
         "total_tokens": 21158
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 47.103
+      "elapsed_sec": 47.103,
+      "thinking_tokens_override": null
     },
     "arm-b/tqqq-experiment-writeup": {
       "usage": {
@@ -2974,7 +3121,8 @@
         "total_tokens": 22190
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 55.067
+      "elapsed_sec": 55.067,
+      "thinking_tokens_override": null
     },
     "arm-a/vaccine-line-incident": {
       "usage": {
@@ -2985,7 +3133,8 @@
         "total_tokens": 19228
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 40.767
+      "elapsed_sec": 40.767,
+      "thinking_tokens_override": null
     },
     "arm-b/vaccine-line-incident": {
       "usage": {
@@ -2996,7 +3145,8 @@
         "total_tokens": 23705
       },
       "reported_cost_usd": null,
-      "elapsed_sec": 64.766
+      "elapsed_sec": 64.766,
+      "thinking_tokens_override": null
     }
   }
 }
