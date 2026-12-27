@@ -2,6 +2,12 @@
 
 **给模型普通写作任务，比较加与不加去套话提示时，它会怎么写。**
 
+## Leaderboard（花费 vs. 严格通过率，`v0.3` 25 题）
+
+![AI Slop Bench Cost vs Accuracy Leaderboard](results/pilot-2026-12/leaderboard.svg)
+
+> 完整数据与离线复核见 [results/pilot-2026-12/REPORT.md](results/pilot-2026-12/REPORT.md) 与 [交互版网页 Leaderboard](docs/leaderboard.html)。运行 `python3 scripts/build_leaderboard.py` 可直接重绘。
+
 模型读题后直接回答。聊天界面、API 或 CLI 都能采样，无须 Harbor、Docker、写文件或调用工具。题目见[题目目录](examples/tasks/index.md)。当前有哪些题、跑没跑过，用 `python3 scripts/status.py` 查。
 
 ## 当前题集

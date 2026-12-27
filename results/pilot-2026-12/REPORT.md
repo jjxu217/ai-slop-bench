@@ -5,6 +5,12 @@
 - Unified blinded judge: **Claude (`claude-opus-5-5`, `strict-editor-v0.3`, `strict-v1`)**, validated via `scripts/score_review.py`.
 - Every verbatim prompt, generated Chinese text (`output.txt`), and judge JSON (`review_claude.json`) is archived under `runs/` and can be offline-verified with `python3 scripts/reproduce_scores.py results/pilot-2026-12`.
 
+## 0. Cost vs. Accuracy Leaderboard
+
+![AI Slop Bench Leaderboard](leaderboard.svg)
+
+Full machine-readable cost/token metrics: [leaderboard.json](leaderboard.json).
+
 ## 1. Three-Family Comparison (v0.3, 25 tasks, Unified Blinded Claude Judge)
 
 | Family | Arm | Scored | Pass | Pass Rate | Avg Chars | S1 | S2 | S3 | S4 | S5 | S6 | S7 | Fidelity | Fitness | Infra Err |
