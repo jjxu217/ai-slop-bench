@@ -21,7 +21,7 @@ Secondary: **S7 staged insight**, opening with a rhetorical question or a withhe
 - 30+ documents, 10 organizations, 79+ benchmarks.
 - Leaderboard shows card count, organization count, and scores over time.
 - A daily pipeline collects from eight named sources, deduplicates, classifies by a published taxonomy, and exposes the ranking components.
-- MIT licensed, v0.8.0, 117 stars.
+- MIT licensed, v0.12.0, 237 stars.
 - The star-history chart is self-generated and published to its own branch, so growth claims are checkable.
 
 Do not invent users, citations, institutional adoption, comparisons to other projects, or a roadmap.

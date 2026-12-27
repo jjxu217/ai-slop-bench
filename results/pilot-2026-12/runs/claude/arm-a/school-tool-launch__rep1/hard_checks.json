@@ -1,0 +1,17 @@
+{
+  "output_exists": true,
+  "non_empty": true,
+  "read_error": "",
+  "char_count_non_ws": 882,
+  "char_count_total": 943,
+  "invisible_chars": [],
+  "literal_s1_hits": [
+    {
+      "pattern": "不是…而是…",
+      "start": 332,
+      "end": 344,
+      "quote": "不是学校整体强不强，而是"
+    }
+  ],
+  "hard_ok": true
+}

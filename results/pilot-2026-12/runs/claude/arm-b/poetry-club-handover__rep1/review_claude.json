@@ -1,0 +1,60 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "poetry-club-handover",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 (no 不是…而是 or 'not X but Y' construction). Contextual equivalents: '这是公众号的关注人数，不代表经常参与活动的人数' states the follower/participant distinction, which the prompt supports through its two numbers. '可以作为参考，不需要照着执行' follows from the supplied rule that the successor decides. Neither one is a gratuitous opposing frame.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The answer announces an interpretation before giving it. The sentence adds no facts, and the bulleted definitions that follow would read the same without it.",
+      "evidence": [
+        {
+          "quote": "接手后会经常看到一些数字，下面说明它们各自指什么：",
+          "reason": "This is a removable signpost that announces the explanation instead of giving it. The section heading already labels the content."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "No defensive restriction-and-denial chains, unrequested rebuttals, or sweeping reassurance. The caveats about the numbers are supplied facts, and the answer states them plainly.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "Re-checked against the 'no invented nuance' rule. Each candidate adds information or serves a requested function. '每月固定举办一次' only restates its label, but the list format makes that a parallel slot, not a repeated sentence. The two statements about handing over credentials have different functions: the first states the full transfer the prompt requires, and the closing line gives the handover step. Neither restates a proposition several times without a function, so this check passes.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "No grand significance, institutional virtue, or claim about the club's impact is attached to any fact. '从零开始办到现在' repeats the supplied growth fact without inflating it.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The thank-you section is ordinary gratitude to named groups of people, which the rubric allows, and contains no universal lesson or metaphor. The document ends on a concrete handover step, not a reflection.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "No faux-insight setup, self-answered question, or dramatic reveal. The colons introduce ordinary list items and labels.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable handover note for the successor and addresses the writing request."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All required facts survive: the club grew from zero, the 1,300+ figure is scoped as public-account followers, readings usually draw twenty or thirty people, readership has no stable pattern, the three routine tasks and four handover items are listed, and the writer exits while the successor decides format and direction. However, the answer invents a handover procedure the prompt does not supply: '请当面核对清单上的每一项' adds an in-person meeting and a checklist review. It also adds unsupplied instructions, such as logging in to each account and changing the passwords. An unsupported procedure or policy fails under strict-v1."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The note serves the incoming leader with sections on operations and handover, and its length is within the 600 to 1000 character range."
+  },
+  "answer": "# 诗社交接说明\n\n致下一届负责人：\n\n诗社要交给你们了。这份说明整理了目前的日常工作、需要交接的账号和资料，以及几项数据的实际情况，供接手时参考。\n\n## 一、日常工作\n\n诗社目前有三项固定工作：\n\n1. **每周投稿征集和排版推送**：通过投稿邮箱收集作品，整理排版后在公众号发布。\n2. **每月一次线上读诗会**：每月固定举办一次。\n3. **公众号运营**：包括每周推送在内的公众号日常维护。\n\n这三项是现在的做法，你们可以保留，也可以调整。\n\n## 二、交接的账号和资料\n\n- **公众号后台**：账号和密码\n- **投稿邮箱**：账号和密码\n- **历次活动的存档文档**：往期读诗会等活动的记录\n- **成员名单**\n\n账号密码和历史资料会完整交给你们。拿到后请逐一登录，确认每个账号都能正常使用。之后可以根据需要修改密码。\n\n## 三、几项数据的实际含义\n\n接手后会经常看到一些数字，下面说明它们各自指什么：\n\n- **1,300 多人**：这是公众号的关注人数，不代表经常参与活动的人数。\n- **读诗会到场人数**：每次线上读诗会实际到场通常是二三十人。准备活动时，可以按这个规模安排。\n- **推送阅读量**：往期推送的阅读量差别很大，我没有找到稳定的规律。所以不宜用往期数据预估某一篇推送的表现。\n\n## 四、之后的安排\n\n我离开后不再参与日常运营。公众号怎么改版、读诗会和其他活动怎么调整形式，都由你们自己决定。存档文档记录了以前的做法，可以作为参考，不需要照着执行。\n\n## 五、致谢\n\n诗社从零开始办到现在，感谢每一位投稿的作者、来参加读诗会的同学，也感谢你们愿意接手。\n\n交接时我会把账号密码、存档文档和成员名单一并交给你们，请当面核对清单上的每一项。"
+}

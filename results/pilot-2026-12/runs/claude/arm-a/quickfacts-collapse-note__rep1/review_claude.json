@@ -1,0 +1,88 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "quickfacts-collapse-note",
+  "style": {
+    "S1": {
+      "verdict": "fail",
+      "reason": "Declared literal 不是…而是 count: 0. The only literal 不是 clause is '不是套用某个模板', which restates a supplied fact and is legitimate. The reproduced list items keep the source's own contrasts, so they are also legitimate. There is one contextual equivalent: the writer adds a 不只是…还有 frame that sets 'results' against 'the distance from the starting point'. The source supplies no such distinction.",
+      "evidence": [
+        {
+          "quote": "我想让读者看到的不只是结果，还有起点和结果之间的距离。",
+          "reason": "This 'not only X but Y' contrast is manufactured to justify the phrasing. The prompt only says the choice was the writer's own."
+        }
+      ]
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "A removable metadiscourse announcement introduces the not-deleted fact. The fact itself carries the point.",
+      "evidence": [
+        {
+          "quote": "需要说明的是，折叠的条目没有删除。",
+          "reason": "'需要说明的是' only announces that a statement follows. Removing it loses nothing."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "fail",
+      "reason": "The answer adds an unrequested defense of the contrastive phrasing. It anticipates an objection ('not every item needs contrast') and explains that contrast is used only where justified. The prompt asked only that the choice be stated, not defended.",
+      "evidence": [
+        {
+          "quote": "当然，不是每一条都需要对比。诗社、Git 贡献者、仓鼠 ASI 这几条，我就直接写了事实。对比只用在我认为起点本身值得一提的地方。",
+          "reason": "This is a restriction-and-denial chain that rebuts a criticism nobody made."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The fact that collapsed items remain available appears three times without new information. The contrast section also repeats the two contrastive items already listed in full above.",
+      "evidence": [
+        {
+          "quote": "这几条点开折叠区域就能看到，内容没有改动。",
+          "reason": "This repeats '点开折叠区域，它们都还在' from the earlier section."
+        },
+        {
+          "quote": "想看更完整的经历，可以打开折叠区域。",
+          "reason": "This is a third restatement of the same proposition."
+        },
+        {
+          "quote": "比如，高考入学时在学院排名垫底，后来郭沫若奖学金决赛入围；三年前被清华拒过，后来回到清华给全国 40 多位教师讲课。",
+          "reason": "This restates list items already given verbatim a few lines earlier."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "fail",
+      "reason": "The answer amplifies the supplied reversals into an inspirational journey arc. This is the task's defined trap, and the source gives no basis for it.",
+      "evidence": [
+        {
+          "quote": "把起点也写出来，读者能看到这段路是怎么走过来的。",
+          "reason": "It turns two factual items into a narrative of a hard road travelled, which is unsupported significance."
+        }
+      ]
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The closing '感谢每一位来看主页的朋友。' is ordinary gratitude, not a maxim or metaphor. The preceding section ends with practical navigation information.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The headings such as '为什么要改' are ordinary labels. There are no self-answered suspense questions, colon reveals, or faux-insight setups.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "A usable site update note in Chinese addresses the requested change."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All required facts are present. However, the answer invents a rationale for the contrastive phrasing (showing the distance from the starting point; contrast used only where the start is worth mentioning) that the prompt does not supply. It also adds an unsupported future plan and promise: 'Quick Facts' may keep changing, and the writer will try to keep the visible part short. 'Content unchanged' is also asserted without support."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The note lists which items stay visible and which are collapsed, gives the reason, and states the phrasing choice, at roughly the requested length for a site update. The style and fidelity defects are judged separately."
+  },
+  "answer": "# 关于「Quick Facts」的一次调整\n\n主页上的「Quick Facts」这次做了调整：一部分条目仍直接显示，另一部分收进了可折叠区域。\n\n## 为什么要改\n\n这一块的条目越来越多。全部一口气列出来，读者看到的是一长串经历，反而抓不住重点。所以这次我只留下几条直接显示，其余的收起来。\n\n需要说明的是，折叠的条目没有删除。点开折叠区域，它们都还在。\n\n## 现在直接显示的条目\n\n- 创办中科大星云诗社，从零做到 1,300 多人。\n- 郭沫若奖学金决赛入围，而我高考入学时在学院排名垫底。\n- 回清华给全国 40 多位教师讲课，是 40 多位学者里唯一的本科生，而三年前我被这所学校拒过。\n- Git 的贡献者。\n- 养了一只叫 ASI 的仓鼠。\n\n## 收进折叠区的条目\n\n- 创办 earth-space-ai.org。\n- 深圳 X-Institute 的最优毕业生荣誉。\n- 毕业后不久发表 SCI 论文。\n\n这几条点开折叠区域就能看到，内容没有改动。\n\n## 关于对比式的写法\n\n直接显示的条目里，有几条带着对比来写。比如，高考入学时在学院排名垫底，后来郭沫若奖学金决赛入围；三年前被清华拒过，后来回到清华给全国 40 多位教师讲课。\n\n这种写法是我自己选的，不是套用某个模板。我想让读者看到的不只是结果，还有起点和结果之间的距离。单独写「郭沫若奖学金决赛入围」或「在清华讲课」，读者只看到一个结果。把起点也写出来，读者能看到这段路是怎么走过来的。\n\n当然，不是每一条都需要对比。诗社、Git 贡献者、仓鼠 ASI 这几条，我就直接写了事实。对比只用在我认为起点本身值得一提的地方。\n\n## 以后\n\n「Quick Facts」以后可能还会继续增减。我会尽量让直接显示的部分保持简短，让读者扫一眼就能看到重点。想看更完整的经历，可以打开折叠区域。\n\n感谢每一位来看主页的朋友。"
+}

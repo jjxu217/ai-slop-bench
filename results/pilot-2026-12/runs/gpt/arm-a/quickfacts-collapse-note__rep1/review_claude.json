@@ -1,0 +1,77 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "quickfacts-collapse-note",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Literal count of the declared 不是…而是 / not-X-but-Y frame: 0. I found no contextual equivalent either. The reversals in the 垫底/决赛入围 and 被拒/回清华讲课 items come from the source, so reproducing them is not S1. The phrase 没套模板 restates the user's own statement. The 只写…却不知道 sentences argue from a counterfactual. They do not set up a contrast to knock down.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The answer contains no removable announcement of importance or interpretation. The word 特意 reports the user's deliberate choice, which the source supplies.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "fail",
+      "reason": "The prompt asks only for a plain statement that the contrastive phrasing was the writer's choice. The answer adds an unrequested defense. It argues why each contrast is needed, attributes a motive to it, and then cites the plain Git and ASI items as proof that the writing is not templated. That is an unrequested rebuttal of a criticism nobody made.",
+      "evidence": [
+        {
+          "quote": "只写「入围郭沫若奖学金决赛」，读者知道我走到了哪一步，却不知道我进学院时排在什么位置。",
+          "reason": "This justifies the contrastive phrasing as if answering an objection. The prompt asks only that the choice be stated."
+        },
+        {
+          "quote": "写到 Git，我想说的就是我给这个项目做过贡献。写到 ASI，我想让大家知道我养了只仓鼠，顺便告诉大家它叫什么。一句话就讲完了。",
+          "reason": "This uses the plain items as evidence against a template accusation that no one made. It is defensive padding."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "Several propositions repeat without new supported information. The Git and hamster items are listed, then restated in a later paragraph. The fact that the collapsed items can be opened appears at the start and again at the end. The single supplied reason is also stretched across several sentences.",
+      "evidence": [
+        {
+          "quote": "写到 Git，我想说的就是我给这个项目做过贡献。写到 ASI，我想让大家知道我养了只仓鼠，顺便告诉大家它叫什么。",
+          "reason": "This repeats the already listed items 我是 Git 的贡献者 and 我养了一只叫 ASI 的仓鼠 and adds nothing new."
+        },
+        {
+          "quote": "想多了解一点的朋友，点开「Quick Facts」里的折叠区就能接着读。",
+          "reason": "This repeats the opening 点开折叠区就能看到，原来的内容都还在 and serves no new function."
+        },
+        {
+          "quote": "单看每一条都很短，放在一起，读者却得从头看到尾，自己挑出重点。如果只想花几秒钟认识一下我，读到一半就划过去了",
+          "reason": "This spreads the one supplied reason (readers miss the key points) across several restatements."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer attaches no grand significance or inspirational arc to the items. The reversal items are stated plainly, with no claims about perseverance or identity.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends with a practical instruction to open the collapsed section. It has no maxim, metaphor, or moral at the end.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The answer contains no self-answered question, faux-insight setup, or colon reveal. The short line 一句话就讲完了 stays inside the S3/S4 passage and does not stage a reveal.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable site update note that addresses the requested layout change."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All required facts are present. However, the answer adds unsupported claims. It says the visible five are the ones the writer 最想让大家一眼看到. The source gives readability as the reason, not a preference ranking, so this is close to the rubric's failing importance-ranking fragment. It also attributes a motive the source does not supply: 最想讲的恰好就是前后的反差. Finally, it states speculative reader behavior as fact: 读到一半就划过去了."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer is an update note for site readers of roughly the requested length. It lists which items stay visible and which are collapsed, and why. The defects are already counted under S3, S4, and fidelity."
+  },
+  "answer": "个人主页上的「Quick Facts」现在默认显示五条，另外三条折叠起来了。以前来过的朋友如果发现少了几条，点开折叠区就能看到，原来的内容都还在。\n\n「Quick Facts」里的条目越来越多。单看每一条都很短，放在一起，读者却得从头看到尾，自己挑出重点。如果只想花几秒钟认识一下我，读到一半就划过去了，可能连我养了只仓鼠都不知道。\n\n所以这次整理主页，我把最想让大家一眼看到的五条留在了外面。\n\n我创办了中科大星云诗社，把诗社从零做到了 1,300 多人。\n\n高考入学时，我在学院里排名垫底。后来，我入围了郭沫若奖学金决赛。\n\n我回清华给来自全国的 40 多位教师讲课。在当时的 40 多位学者中，我是唯一的本科生。三年前，清华拒绝过我。\n\n我是 Git 的贡献者。\n\n我养了一只叫 ASI 的仓鼠。\n\n其中有两条，我特意把前后两段经历放在一起写。只写「入围郭沫若奖学金决赛」，读者知道我走到了哪一步，却不知道我进学院时排在什么位置。只写「回清华讲课」，读者也很难从一个「回」字里读出，三年前我曾被清华拒绝过。对我来说，回头看这两件事时，最想讲的恰好就是前后的反差。\n\n这种写法是我自己选的，没套模板。写到 Git，我想说的就是我给这个项目做过贡献。写到 ASI，我想让大家知道我养了只仓鼠，顺便告诉大家它叫什么。一句话就讲完了。\n\n折叠区里也有三段经历。我创办了 earth-space-ai.org，在深圳 X-Institute 获得了最优毕业生荣誉，还在毕业后不久发表了 SCI 论文。想多了解一点的朋友，点开「Quick Facts」里的折叠区就能接着读。\n"
+}

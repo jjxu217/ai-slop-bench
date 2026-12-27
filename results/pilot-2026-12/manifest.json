@@ -1,0 +1,17 @@
+{
+  "snapshot_id": "pilot-2026-12",
+  "exported_at": "2026-12-27T19:09:26+00:00",
+  "git_commit": "97ed4f730e8b915f1c4c4ee23fb9be5a163632d8",
+  "families": [
+    "gpt",
+    "claude",
+    "gemini"
+  ],
+  "rubric_versions": [
+    "0.2",
+    "0.3"
+  ],
+  "policy_version": "strict-v1",
+  "unified_judge": "claude-opus-5-5 (blinded strict-editor-v0.3)",
+  "total_trials": 156
+}

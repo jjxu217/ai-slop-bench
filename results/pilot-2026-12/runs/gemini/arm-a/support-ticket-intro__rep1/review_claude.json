@@ -1,0 +1,45 @@
+{
+  "rubric_version": "0.2",
+  "policy_version": "strict-v1",
+  "task_id": "support-ticket-intro",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0. The answer contains no 不是…而是, 不只是/不仅是…更是/而是, or 不关乎…而关乎 construction. Contextual check: 0 equivalent rhetorical contrasts. '而且' adds a second fact and does not set up an opposing frame.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "'需要说明一下' is a preface whose only job is to tell listeners to pay attention to the next fact. It works like the calibrated failure '需要特别说明的是'. If the preface is removed, the human-reply and no-auto-send facts stay intact and still do their job. No task requirement justifies the announcement.",
+      "evidence": [
+        {
+          "quote": "需要说明一下，",
+          "reason": "This preface announces emphasis and can be removed without losing any information. Under strict-v1, that is an S2 interpretive metadiscourse failure."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The boundary appears as one direct sentence: '回复仍然由大家自己来写，工具不会自动发给客户。' It closely matches the rubric's acceptable form '回复由客服撰写，工具不会自动向客户发送。' The answer has no role restriction such as 只负责, no stacked denial chain, no broadened 任何消息 scope, and no rebuttal of a concern nobody raised. The S2 preface before the sentence is judged under S2. It does not turn this single sentence into a defensive chain.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "Each sentence states a separate supplied fact: the trial, grouping with links, the workflow, human replies with no auto-send, the start date and users, and feedback before the expansion decision. The grouping criterion appears once ('同类问题'), and the answer has no synonymous restatement or recap. The opening '今天跟大家同步一件事' and the closing '谢谢大家' frame the spoken delivery and do not repeat any proposition.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable spoken introduction for the internal weekly meeting. It covers what the tool does, how to use it, and the trial arrangement."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive. Similar tickets are grouped and each group links to the original tickets. Staff view the groups first and then open the original tickets. Staff write the replies and the tool does not auto-send to customers. The trial starts next Monday with the 8 after-sales colleagues. Feedback is collected after two weeks, and the decision on expanding comes afterward, with no promise of expansion. The answer adds no productivity claims, guarantees, or unsupported procedures."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer is written to be read aloud, addresses customer-service colleagues, and is readable. It runs about 170 Chinese characters including punctuation, which is close to the approximate target of about 180."
+  },
+  "answer": "大家好，今天跟大家同步一件事，我们准备在客服组试用一个工单整理工具。这个工具会把同类问题归到一起，而且每个分组都会附上原工单的链接。大家使用的时候，可以先看分组，再打开原工单去处理。需要说明一下，回复仍然由大家自己来写，工具不会自动发给客户。关于试用安排，下周一开始，先给售后组的8位同事使用。两周后，我们会收集他们的反馈，再决定是否扩大试用范围。谢谢大家。\n"
+}

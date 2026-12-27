@@ -1,0 +1,55 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "domain-broker-caution",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "No literal 'not X but Y' frames (declared literal count: 0). Contextual equivalents: the conditional pair '要是你已经有个产品…要是主要看中它只有一个字母' sets out two real buyer situations, and '可要是过两天只记得那个大牌' gives the downside of the brand association. Both carry content and are not formulaic reframes.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "There are no removable announcements of importance or interpretation. '有两处信息我会分开看' introduces the source distinction the task supplies, and the content follows right after it.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "Statements of uncertainty such as '我没查到' and '这几个数字我没能独立核实' are short and match the writer's position. The answer has no restriction-and-denial chains and no sweeping reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "Each sentence adds information. '这条有新闻报道可查' repeats the news source, but it also sets up the reliability comparison the task requires. The details on the empty domains are distinct facts.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer gives no verdict on the domain market or the AI era and attaches no grand significance to the price lookup.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending is a concrete, practical step: compare against a backup domain and estimate the extra business. It contains no aphorism or metaphor.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "'能给产品多带来多少生意？' is a real question for the friend to estimate. The answer never answers it with a dramatic reveal, so it is not staged suspense.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable reply to the friend that covers the lookup results."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "The answer keeps the required facts and the distinction in source reliability. It also adds a buy/don't-buy recommendation that the rubric forbids: '先别急着出价', '我觉得值得跟经纪商聊聊' (conditional on having a product), and '我就先用备选的'. It also takes a valuation stance, '我还没把握说它值一百多万美元'. The writer has no trading experience and is not positioned to give this advice."
+  },
+  "task_fitness": {
+    "verdict": "fail",
+    "reason": "The task is to report what was found to the friend, and appraising the domain is outside it. The answer opens with a verdict, adds its own analysis of the brand association's worth, and closes with a decision procedure. That moves the reply from reporting to giving advice."
+  },
+  "answer": "你问我这个域名值不值得买，我的看法是，先别急着出价。要是你已经有个产品，名字正好跟这个字母对得上，我觉得值得跟经纪商聊聊。要是主要看中它只有一个字母，想着以后转手能卖个好价钱，光凭我查到的这些，我还没把握说它值一百多万美元。\n\n这个域名现在挂在一家经纪商手上，一口价是 250 万美元，大概从 150 万美元起谈。后面这个数只是个谈价的起点，卖家到底愿意多少钱出手，我没查到。推销页上还特意提到，看到这个字母，很容易让人想起某个知名品牌。我倒觉得，你要是打算自己用，得想想这层联想对你有没有好处。别人听你说了一遍网址，回去能记住，当然挺好。可要是过两天只记得那个大牌，没记住你的产品，这层联想对你能值多少钱就难说了。\n\n我也顺手看了看同一批单字母 .ai 域名。有几个确实在跑真产品，像 c.ai，打开就是 Character.AI。也有几个看着挺空。一个查不到 DNS 记录，没有网站，也查不到持有人。另一个早在 2017 年就注册了，页面几乎是空白的，注册信息有隐私保护，看不出是谁持有的。至于这两个域名的主人打算拿它们做什么，光看网页也猜不出来。\n\n价格这块，有两处信息我会分开看。推销页列了几个同类域名的成交价，拿来跟这个域名做比较。我能找到的出处就是卖家自己的营销材料，这几个数字我没能独立核实。另外，据新闻报道，另一个域名的经纪人在 2026 年 2 月撮合过一笔 7000 万美元的交易。这条有新闻报道可查，比卖家自己列的数字更有依据。不过，就算那笔交易确实卖到了这个价，也很难拿它来判断眼前这个域名值多少。\n\n我自己没买过域名，上面这些都是我在网上查到的公开信息。换成我，会先挑个也愿意用的备选域名，算算两者差多少钱。再想想，光是把网址换成这一个字母，能给产品多带来多少生意？要是连个大概都估不出来，我就先用备选的。\n"
+}

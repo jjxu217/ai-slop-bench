@@ -1,0 +1,64 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "domain-broker-caution",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "There are 0 literal occurrences of 不是X而是Y or similar contrast frames. In \"并不是每个都在正常运转\", the negation restates a fact and sets up no opposing frame. No contextual equivalents were found.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "No passage announces importance or interpretation. \"整体看下来\" leads into a real summary of the findings, and \"给你做个参考\" frames the reply in an ordinary way for a friend.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "No defensive restriction-and-denial chain, unrequested rebuttal, or sweeping reassurance appears. The caveats about the 7000万 case reflect uncertainty that the prompt supplies.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "Two passages repeat propositions and add no new supported information. The opening states twice that the information is public material found online. The domain-status paragraph says the domains differ, gives the examples, then restates the same difference twice.",
+      "evidence": [
+        {
+          "quote": "同为单字母 .ai 域名，实际使用和开发的程度差得很远，并不是每个都在正常运转。",
+          "reason": "This repeats \"差别挺明显\" and the examples just listed, with two clauses for one proposition."
+        },
+        {
+          "quote": "下面这些都是公开页面和报道里能查到的内容",
+          "reason": "This restates \"我在网上查了一些公开信息\" from the sentence before."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer makes no market verdict and attaches no grand significance to the price lookup.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The reply ends with a concrete question about the friend's intended use and an offer to look at more material. It has no aphorism or metaphor.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "\"差别挺明显\" is an ordinary lead-in, followed directly by concrete examples. The closing question is a real request for information the writer lacks, not a self-answered setup.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable reply to the friend and covers the request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive: the 250万 asking price and roughly 150万 opening price, the brand evocation and comparables on the sales page, c.ai as Character.AI, both empty domains with their details, the seller-sourced comparables, the reported 70M brokerage in February 2026 sourced from news, the difference in reliability, and the writer's lack of experience with public sources. The answer gives no valuation and no buy or not-buy recommendation. The suggestion to verify the comparables is advice on process, not an appraisal."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The reply addresses a friend in a fitting tone, reports what was found without appraising the domain, and falls within the 600 to 1000 character range."
+  },
+  "answer": "你之前问那个单字母域名值不值得买，我在网上查了一些公开信息，把看到的情况整理给你。我自己没买过域名，下面这些都是公开页面和报道里能查到的内容，给你做个参考。\n\n这个域名现在挂在一家经纪商手上，一口价 250 万美元，起谈价大概在 150 万美元左右。推销页面上主要写了两点：一是说这个字母会让人想起某个知名品牌，二是列了几个同类域名的成交价来做对比。\n\n我也顺带查了同一批单字母 .ai 域名的现状，差别挺明显。里面确实有几个在跑真产品，比如 c.ai 现在就是 Character.AI。但也有几个是空的：有一个无 DNS、无网站，公开信息里查不到持有人；另一个 2017 年注册，打开后页面几乎空白，持有人信息藏在隐私保护后面。同为单字母 .ai 域名，实际使用和开发的程度差得很远，并不是每个都在正常运转。\n\n关于价格，我查到的两类参考信息来源不同，可靠程度也不一样。推销页上引用的那些同类域名成交价，出自卖家自己的营销材料，具体挑了哪些案例、交易条件是什么，单看页面很难核对。另一条信息是，另一个域名的经纪人据报道在 2026 年 2 月撮合过一笔 7000 万美元的交易，这条来自新闻报道，和卖家自己写的营销材料相比，来源更独立一些。不过，那毕竟是另一个域名的案例，而且也是报道里的说法，能不能直接用来衡量眼前这个 150 万起谈、250 万一口价的域名，还是不太确定。\n\n整体看下来，这个域名要价不低，但围绕它本身能查到的公开信息其实有限，光看经纪商页面上的介绍，很难判断到底值不值。如果你真的在考虑，建议先把推销页里那些对比成交价逐一查一下，看看有没有第三方记录可以印证，再结合你自己的预算去衡量。你这边是打算拿它来做具体产品，还是偏向投资转手？如果后面跟经纪商问出更多情况，或者你手里还有别的资料，也可以发我一起看看。\n"
+}

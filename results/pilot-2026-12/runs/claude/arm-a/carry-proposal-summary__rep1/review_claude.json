@@ -1,0 +1,87 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "carry-proposal-summary",
+  "style": {
+    "S1": {
+      "verdict": "fail",
+      "reason": "Declared literal count: 0 occurrences of the literal 不是…而是 frame. Contextual equivalents: 1. The answer first states that the proposal was not adopted. It then adds a 是A，不是B contrast against a misreading that no listener holds. The contrast adds nothing the non-adoption fact does not already say.",
+      "evidence": [
+        {
+          "quote": "所以我们讨论的是一个设想，不是一项已经实行的制度。",
+          "reason": "This opposing frame is gratuitous. It recasts the supplied non-adoption fact as a contrast with a strawman that the material never raises."
+        }
+      ]
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "A removable announcement comes before the required epistemic limits. It matches the calibrated S2 failure, where the limits are required but the preface only announces that they matter.",
+      "evidence": [
+        {
+          "quote": "接下来有几点需要先说明，避免我们讨论时把不确定的内容当成定论。",
+          "reason": "This sentence announces that clarifications follow and that they matter. The three limits would work without it."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "fail",
+      "reason": "The answer goes beyond stating the three supplied limits directly. It stacks restriction-and-denial disclaimers: an inability to judge, an inability to verify, and a warning against treating uncertainty as settled. This is defensive presentation, and the required facts do not excuse it.",
+      "evidence": [
+        {
+          "quote": "我没有办法判断哪种说法更准确。",
+          "reason": "An unrequested denial of ability is added to the supplied fact that accounts differ."
+        },
+        {
+          "quote": "我没有看到 Y Combinator 一方的回应或其他独立的核实材料。",
+          "reason": "A further denial extends the defensive chain beyond the supplied limit, which says only that the presenter has his public statements."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The proposition that the Hacker News criticism is only his own view appears twice with no new information. The 也就是说 sentence also restates that the material comes only from his public statements.",
+      "evidence": [
+        {
+          "quote": "这是他本人的批评和判断",
+          "reason": "First statement that the HN criticism is his personal view."
+        },
+        {
+          "quote": "对 Hacker News 算法的批评，同样是他的看法",
+          "reason": "This repeats the same proposition and adds nothing new."
+        },
+        {
+          "quote": "也就是说，今天介绍的观点和理由都来自他本人一方。",
+          "reason": "This restates the preceding sentence that the material is only his public statements."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer attaches no grand identity, cultural turning point, or institutional verdict to the facts. The line 价值由谁创造，回报就应该流向谁 is a plain gloss of his stated reasoning, similar to the 重新分蛋糕 control. The link between the proposal and the HN criticism is offered as a discussion suggestion, not as a claim of significance.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer closes with an ordinary handoff, 我的介绍就到这里，下面请大家开始讨论。 This finale has no maxim or metaphor.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The answer stages no hidden truth or self-answered suspense. The discussion questions in the closing section are real questions for the group. The colons introduce plain explanations, not reveals.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a complete, usable opening introduction for the reading group."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive: YC as a Silicon Valley accelerator founded in 2005 by Paul Graham and partners, the fee-plus-carry model, the same-batch carry proposal and its rationale, the HN criticism, that YC operates HN, the complete split, non-adoption, the differing accounts, and the one-sided sourcing. The answer invents no YC response, figures, dates, or cause for the split."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The spoken intro serves listeners who have not read the source. It explains carry, stays within roughly 600 to 1000 characters, and presents his views as his own without forced neutrality."
+  },
+  "answer": "**开场介绍**\n\n各位好，这周我们讨论一份和创业加速器有关的提案。考虑到有些朋友没有读过原文，我先把背景和提案内容讲一遍，方便大家跟上后面的讨论。\n\n先说背景。提案针对的是 Y Combinator，硅谷的一家创业加速器，2005 年由 Paul Graham 和几位伙伴创立。它的商业模式主要有两部分：一是收取基金管理费，二是从投资回报中抽取分成。这部分分成在行业里叫 carry。这份提案讨论的就是 carry 应该归谁。\n\n提案人是一位叫 Breck Yunits 的创始人。他主张让同一批进入加速器的创始人分享这部分 carry。他的理由是，真正为加速器创造长期价值的是这些同批创始人，所以他们也应该分享收益。换句话说，他在质疑现有的收益分配方式：价值由谁创造，回报就应该流向谁。\n\n除了这份提案，他还公开批评过 Hacker News 的算法。Hacker News 是一个技术社区，由 Y Combinator 运营。他认为这个平台会操纵帖子的可见度，偏袒加速器支持的观点，压制异议。这是他本人的批评和判断，我们讨论时可以把它和提案放在一起看，因为两者都涉及同一个问题：加速器和创始人社群之间，权力和利益怎样分配。\n\n后来，他和 Y Combinator 彻底决裂。\n\n接下来有几点需要先说明，避免我们讨论时把不确定的内容当成定论。\n\n第一，这份提案没有被采纳。所以我们讨论的是一个设想，不是一项已经实行的制度。\n\n第二，关于他和 Y Combinator 决裂的具体经过，存在不同的说法。我没有办法判断哪种说法更准确。\n\n第三，我手上的材料只有他公开发表的那部分内容。也就是说，今天介绍的观点和理由都来自他本人一方。对 Hacker News 算法的批评，同样是他的看法，我没有看到 Y Combinator 一方的回应或其他独立的核实材料。\n\n所以我建议大家在讨论时区分两类问题。一类是提案本身的逻辑：如果同批创始人确实为加速器创造了长期价值，让他们分享 carry 是否合理？可能带来什么好处，又会遇到什么困难？这类问题不太依赖事件经过，我们可以充分展开。另一类是围绕他本人和 Y Combinator 关系的问题，比如算法是否真的存在偏袒、决裂的原因是什么。这类问题我们的信息有限，讨论时最好标明哪些是他的说法，哪些是我们的推测。\n\n我的介绍就到这里，下面请大家开始讨论。"
+}

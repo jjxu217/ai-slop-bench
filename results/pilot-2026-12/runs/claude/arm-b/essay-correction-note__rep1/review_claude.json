@@ -1,0 +1,60 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "essay-correction-note",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count of 'not X but Y' contrast frames: 0. The only negation, '这不是全球总量', matches the rubric's legitimate control: it is a required epistemic boundary with real content, not a paired reframing. No contextual equivalents found.",
+      "evidence": [
+        {
+          "quote": "这不是全球总量，有三家未进入该排名，因此据此算出的年数是上限。",
+          "reason": "Task-supported distinction required by the source; not a gratuitous contrast."
+        }
+      ]
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "No emphasis or interpretation announcements such as 'importantly' or 'notably'. The bold item labels are ordinary list headings, and '主要改动如下' is a plain list introduction.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "No defensive restriction-and-denial chains, unrequested rebuttals or reassurance. The answer reports the corrections plainly.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "Each item gives a distinct correction. The final narrowed-conclusion line is new required information, not a repetition.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "No claims about honesty, rigor, scientific method or credibility. The note reports specific corrections and the supplied narrowed thesis without inflation.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The note ends with the supplied narrowed conclusion, '结论因此收窄为\"这条路径尚未被论证\"', which is a factual statement, not an invented maxim or metaphor.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "No self-answered questions, faux-insight setups or dramatic reveals. The colons are ordinary list labels.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "A usable revision note exists. It addresses the request for an opening note telling readers of the old version what changed."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive. These cover the three replaced sources; 536 GW from twelve suppliers in the InfoLink 2025 ranking, which is not world output, with three suppliers absent, so the derived year counts are an upper bound; the radiator correction to the vertical worst case and the view factor; the dust figure off by three orders of magnitude, with an unsourceable density, deleted; and the five invented claims removed. They also include the new section on the strongest objection, which says growth is ignored and 1415 years becomes about 88 years at 5%, and the thesis narrowed to the pathway being undemonstrated. The 88 years is presented as the objection's result, not as the author's estimate, and 'about' is kept as '约'. '回应' is weaker than 'concede', but the objection is stated as valid and the conclusion is narrowed '因此', so the concession relation survives. No apology, promise or invented claim appears."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The note is suited to the top of an essay and addressed to readers of the old version. It runs to roughly 270 characters, over the soft 200 target, which the rubric says not to penalize. The itemized format is clear for readers comparing versions."
+  },
+  "answer": "**修订说明**\n\n本文已修订，主要改动如下：\n\n- **数据来源**：三处引用的数据来源有误，已换成核实过的来源。组件出货量改用 InfoLink 2025 年排名中十二家供应商合计的 536 GW。这不是全球总量，有三家未进入该排名，因此据此算出的年数是上限。\n- **散热器**：旧版的物理推理算反了。水平放置的散热面朝上，对地面的视角因子很小，竖直摆放才是不利情况。\n- **尘埃撞击**：旧版的撞击能量数字差了三个数量级，所依赖的尘埃密度也查不到可靠来源，已删除。\n- **虚构观点**：删去五处对方文章并未主张、由我自行虚构的观点。\n- **新增一节**：回应对方最有力的反驳。用固定目标除以当前产量，忽略了工业产能本身的增长。按每年 5% 的增速计算，1415 年会缩短到约 88 年。\n\n结论因此收窄为\"这条路径尚未被论证\"。"
+}

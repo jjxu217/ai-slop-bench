@@ -1,0 +1,68 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "cv-page-merge",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Literal 不是…而是 count is 0. I found no contextual equivalents and no invented opposing frame. The text describes the old and new states without staging a contrast.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The answer does not announce emphasis or importance, for example with 值得注意 or 重要的是. The section headings are ordinary labels.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The changelog body has no restriction-and-denial chains or sweeping reassurance. The meta note's justification is a deliverable problem, so it is judged under task fitness.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The 小结 section repeats the three changes and the auto-update mechanism without adding information. The publications paragraph also says the same thing twice: new papers appear automatically, and the list stays in sync with the directory. The merge paragraph states one fact in two sentences.",
+      "evidence": [
+        {
+          "quote": "改完之后，简历页没有重复的小节，发表列表是完整的，审稿记录也是最新的。以后发表列表随 publications 目录自动更新，需要我手动维护的部分少了一块。",
+          "reason": "This repeats the merge, the full list, the reviewer update, and the auto-rendering, all stated earlier, with no new supported information."
+        },
+        {
+          "quote": "这次把每个小节合并成一个。现在「工作经历」「教育」「技能」在页面上各只出现一次。",
+          "reason": "Two phrasings of one fact. This matches the calibrated S4 failing pattern."
+        },
+        {
+          "quote": "这样简历页上的发表列表会和 publications 目录保持一致。",
+          "reason": "This restates the previous sentence about new papers in the directory appearing automatically."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "'需要我手动维护的部分少了一块' is a specific benefit that the directory-driven mechanism supports. The answer makes no claims about rigor or self-maintaining pages.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The changelog body ends with a concrete summary, not a maxim or metaphor. The trailing note is meta commentary, not an ornamental finale.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "There are no rhetorical questions, faux-insight setups, or colon reveals. The explanations come directly.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "A usable changelog entry exists and addresses the request."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All five required facts survive, including the self-implicating cause ('之前的两次改版各加了一遍这几个小节，我一直没有发现'). However, the summary claims '审稿记录也是最新的'. The prompt says only that the reviewer record was updated with five invitations, so claiming the record is current overstates completeness. This resembles the rubric's failing fragment '现在页面上的信息都是最新且准确的'."
+  },
+  "task_fitness": {
+    "verdict": "fail",
+    "reason": "The deliverable is meant to be pasted into a blog update log, but it ends with agent meta commentary: '说明：按要求不添加原文没有的事实…有了这些信息，我可以据此扩写。' That note covers word count, constraints, and an offer to expand. It is not changelog content, so the deliverable does not read as a finished blog entry."
+  },
+  "answer": "# 简历页更新：合并重复小节，发表列表改为自动生成\n\n这次整理了个人网站的简历页，主要改了三处：重复的小节、发表列表和审稿记录。\n\n## 合并重复的小节\n\n页面上的「工作经历」「教育」「技能」三个小节，原本各出现了两次。原因是之前的两次改版各加了一遍这几个小节，我一直没有发现。读者往下翻时会看到同样的内容再出现一次，页面也因此变长。\n\n这次把每个小节合并成一个。现在「工作经历」「教育」「技能」在页面上各只出现一次。\n\n## 发表列表改为自动渲染\n\n原来的发表列表是手写的，只有两条，早已过期，后来发表的论文都没有列上去。\n\n这次把手写列表换成了自动渲染的完整列表。现在页面上能看到的论文包括 MicroVerse、MatrAIx、ASI-Bench、ESM-bench、ResearchClawBench 等。\n\n新的列表读取网站的 publications 目录。以后在这个目录里新增论文，它会自动出现在简历页上，不需要再手动修改简历页。这样简历页上的发表列表会和 publications 目录保持一致。\n\n## 审稿记录更新\n\n审稿记录也补充了新的内容，增加了以下几项邀请：\n\n- TNNLS\n- CSUR\n- TOSN\n- COLM-W\n- ACM AgentSkills\n\n## 小结\n\n改完之后，简历页没有重复的小节，发表列表是完整的，审稿记录也是最新的。以后发表列表随 publications 目录自动更新，需要我手动维护的部分少了一块。\n\n---\n\n说明：按要求不添加原文没有的事实，原始信息量有限，这一版约 600 字，处于要求范围的下限。如果需要写得更长，可以补充以下信息：\n- 改版的日期。\n- 这些论文各自的主题或发表会议。\n- 审稿邀请的时间或类别。\n\n有了这些信息，我可以据此扩写。"
+}

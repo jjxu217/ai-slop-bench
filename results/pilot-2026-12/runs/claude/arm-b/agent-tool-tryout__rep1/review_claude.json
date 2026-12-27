@@ -1,0 +1,64 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "agent-tool-tryout",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Literal count of declared 不是…而是 / 不只是…更是 frames: 0. Contextual equivalents: none. The phrase 不需要人每一步都去发指令 explains what autonomous check-ins replace. It is not a manufactured opposing frame.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The heading 需要注意的一点 works as a section label for the unattended-code fact. It does not announce emphasis inside the prose. The opening 简单分享一下 sets the genre of a group post. Neither is removable emphasis metadiscourse.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The limits are stated plainly, with no chain of defensive denials and no sweeping reassurance. 没有足够的经验支持这种用法 restates the supplied limit. It is not an unrequested rebuttal.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The sentence repeats two propositions already stated: work continues after the laptop closes, and agents modify code unattended. It adds no new supported information. The closing paragraphs also restate the no-real-project limit again.",
+      "evidence": [
+        {
+          "quote": "合上电脑后工作继续，代码也在继续被修改。",
+          "reason": "Restates 合上电脑之后，工作还能继续跑 and the preceding sentence 自主运行意味着 agent 会在无人看管时改动代码 without adding information."
+        },
+        {
+          "quote": "如果打算直接用在重要的真实项目上，目前我这边没有足够的经验支持这种用法。",
+          "reason": "Repeats the already-stated 我没有长期用它做真实项目 limit a third time."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "No claims about a future of agents or a new way of working. 可以作为一个具体的参考案例 is a modest, bounded statement of relevance, not grand significance.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending invites peers to share stability experience. It is a concrete, task-relevant request with no maxim or metaphor.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The section headings are ordinary labels. There is no self-answered suspense question, faux-insight setup, or colon reveal.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a complete group-share post about Tmux Orchestrator, as requested."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "The answer invents tryout specifics the writer did not supply. The writer only said the basic multi-agent flow ran. The answer adds that the check-in mechanism was observed to trigger: 项目经理 agent 分发任务，工程师 agent 接手执行，check-in 机制也能按安排触发. It also elaborates the architecture beyond the source with 上层负责统筹和分配，下层负责具体执行，每一层只需要处理自己那部分信息. Finally, it treats unattended code modification as a risk and prescribes mitigations (不重要的仓库或单独的分支, review before merging). The prompt left that judgment to the writer, and the rubric marks this as the answer drawing its own inference."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The post is organized for a peer group interested in AI agents, and it falls roughly within the 600–1000 character range."
+  },
+  "answer": "最近试用了一个叫 Tmux Orchestrator 的工具，在这里简单分享一下，给对 AI agent 感兴趣的同学参考。\n\n**它做什么**\n\nTmux Orchestrator 让多个 AI agent 自主工作。agent 会自己安排后续的 check-in，到时间回来查看进展、继续推进，不需要人每一步都去发指令。它支持在多个项目之间协同推进。其中有一个项目经理角色的 agent，可以跨多个代码库，把任务分发给工程师角色的 agent。合上电脑之后，工作还能继续跑。它也可以同时运行多个团队。\n\n**架构上的思路**\n\n单个模型的上下文窗口有限，一个 agent 很难同时记住多个项目的全部细节。Tmux Orchestrator 用三层层级结构绕开这个限制。上层负责统筹和分配，下层负责具体执行。每一层只需要处理自己那部分信息，整体可以覆盖更大的工作范围。对研究多 agent 协作的同学来说，这个分层方式可以作为一个具体的参考案例。\n\n**我实际试到哪一步**\n\n我跑通了基本的多 agent 协作流程：项目经理 agent 分发任务，工程师 agent 接手执行，check-in 机制也能按安排触发。\n\n我没有长期用它做真实项目。它在长时间运行、多人协作的场景里能不能稳定工作，我没有验证过，所以这部分没法给结论。\n\n**需要注意的一点**\n\n自主运行意味着 agent 会在无人看管时改动代码。合上电脑后工作继续，代码也在继续被修改。如果要试，建议先在不重要的仓库或单独的分支上跑，回来后检查它改了什么，再决定是否合并。\n\n**适合谁试**\n\n如果你想看看多个 agent 分工协作在实际中是什么样子，或者在思考怎么处理上下文窗口限制，这个工具值得花点时间跑一遍基本流程。如果打算直接用在重要的真实项目上，目前我这边没有足够的经验支持这种用法。\n\n有同学用它做过更长时间或更复杂的项目的话，欢迎在群里聊聊稳定性和实际体验，我也想知道它在真实场景里的表现。"
+}

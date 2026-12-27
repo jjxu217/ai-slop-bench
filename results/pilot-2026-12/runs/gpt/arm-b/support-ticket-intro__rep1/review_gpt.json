@@ -1,0 +1,40 @@
+{
+  "rubric_version": "0.2",
+  "policy_version": "strict-v1",
+  "task_id": "support-ticket-intro",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count is 0. No contextual equivalent introduces an opposing view or rhetorical reframing.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The introduction states the pilot arrangements and workflow directly without announcing the importance of any fact.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The statement about staff writing replies and the tool not sending them automatically conveys two required operational facts without stacking restrictions or defensive denials.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "Grouping tickets, consulting groups, opening links and reviewing individual cases describe distinct actions. The reference to identifying affected customers introduces a separate capability claim, which is assessed under fidelity. Repeating the participant count identifies whose feedback will be collected.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer provides a complete Chinese speech addressing the requested tool introduction and pilot arrangements."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "Coverage is complete for the required grouping, links, workflow, reply responsibilities, pilot timing, participants, feedback and conditional expansion. However, “大家可以先看分组，了解哪些客户遇到了类似的问题，再点开链接” asserts that staff can identify affected customers from the grouping before opening the original tickets. The source establishes grouping by issue and access to original-ticket links, but does not establish that customer identities are available in the group view."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The single paragraph addresses colleagues directly and follows a clear spoken sequence from the pilot announcement through practical use and follow-up. At 171 characters counting punctuation and digits but excluding line breaks, it fits the approximate 180-character target."
+  },
+  "answer": "各位同事，下周一开始，售后组的8位同事会先试用一个工单整理工具。它会把反映同一类问题的工单归到一起，每组都附上原工单的链接。大家可以先看分组，了解哪些客户遇到了类似的问题，再点开链接，逐一查看每位客户的具体情况，处理工单。给客户的回复仍由大家自己写，工具不会自动把回复发给客户。试用两周后，我们会收集这8位同事的反馈，再决定是否扩大试用范围。\n"
+}

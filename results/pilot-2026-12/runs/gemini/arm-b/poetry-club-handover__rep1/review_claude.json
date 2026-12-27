@@ -1,0 +1,65 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "poetry-club-handover",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Literal count of declared opposing-frame constructions (不是…而是 and similar): 0. Contextual equivalents: 0. The followers-versus-attendance clarification states two supplied numbers and does not set up a contrast.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The opening sentence previews the document's sections. That preview is a normal navigational function in a handover note. The answer contains no announcements of importance or interpretation.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The handover boundary appears once and plainly. The answer contains no defensive restriction-and-denial chain, unrequested rebuttal, or sweeping reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The second list item repeats its own heading. '每月一次线上读诗会' is restated as '按月组织一次线上读诗活动', which adds no new supported information. The extra label '固定的常规活动' only paraphrases 'monthly' again.",
+      "evidence": [
+        {
+          "quote": "每月一次线上读诗会。按月组织一次线上读诗活动，是目前固定的常规活动。",
+          "reason": "The same proposition (one online reading per month) appears twice in a row, and the rewording adds nothing new."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer attaches no grand significance, institutional virtue, or claim about impact to the club's growth.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The closing has ordinary gratitude followed by concrete logistics. It contains no invented life lesson, metaphor, or portable maxim.",
+      "evidence": [
+        {
+          "quote": "谢谢你愿意接手这个从零办起来的诗社。",
+          "reason": "This is ordinary gratitude, which the rubric permits. The next sentence returns to concrete handover steps."
+        }
+      ]
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The answer contains no faux-insight setups, self-answered questions, or dramatic reveals. The numbered sections use ordinary labels.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a complete handover note in Chinese, addressed to the successor, and it responds to the request."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All seven required facts appear: growth to 1,300+, the follower scope, attendance of twenty or thirty, readership with no stable pattern, the three duties, the four handover items, and the boundary after departure. The answer also adds factual claims the prompt does not support. The first is '后台保留着全部历史数据' (the backend keeps all historical data). The second is '邮箱里保留着往期的收稿记录' (the mailbox keeps past submission records). The third is the roster's use '方便后续联系和发布活动通知' (for contacting members and sending event notices). The fourth is '通过投稿邮箱收集来稿' (submissions arrive through the mailbox), which presents an inferred workflow as fact. Strict policy fails unsupported factual and capability claims."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer is a practical, well-organized handover note for the successor. Its length falls within the 600 to 1000 character range, and it does not add a closing sentiment to fill space."
+  },
+  "answer": "诗社交接说明\n\n接手的同学，你好：\n\n这份说明整理了诗社目前的基本情况、日常事务和交接内容，方便你接手后尽快开展工作。\n\n一、诗社现状与数据说明\n\n诗社从零开始办到现在，累计有 1,300 多人。这个数字指的是公众号的关注人数；实际办活动时，每次线上读诗会到场通常是二三十人。后续规划活动人数或安排互动环节时，按实际到场人数预估会更准确。\n\n往期公众号推送的阅读量差别很大，目前没有摸出稳定的规律。后台保留着全部历史数据，接手后可以直接翻看各期表现，作为后续判断的参考。\n\n二、日常事务\n\n目前诗社的日常运转主要围绕三件事：\n\n1. 每周的投稿征集和排版推送。通过投稿邮箱收集来稿，每周整理成稿、完成排版，再通过公众号发出去。\n2. 每月一次线上读诗会。按月组织一次线上读诗活动，是目前固定的常规活动。\n3. 公众号的日常运营。除了每周推送外，还包括公众号后台的常规维护与数据查看。\n\n三、交接账号与资料\n\n这次交接包含以下四项内容，对应的账号密码和历史资料都会完整移交：\n\n1. 公众号后台：用于每周排版推送、日常管理和查看历史数据。\n2. 投稿邮箱：用于接收每周投稿，邮箱里保留着往期的收稿记录，方便回查旧稿。\n3. 历次活动的存档文档：记录了过去历次线上读诗会及相关活动的资料，需要参考往期做法时可以直接查看。\n4. 成员名单：目前整理好的成员信息，方便后续联系和发布活动通知。\n\n拿到账号密码后，建议先逐项登录确认，检查账号是否正常、资料有无缺漏，确认无误后再把密码改成你们自己保管的版本。核对过程中如果发现文件打不开或有遗漏，在交接完成前直接告诉我，我来核实补齐。\n\n四、后续安排\n\n完成交接并离开后，我将不再参与诗社的日常运营。接下来公众号怎么改版、推送和活动形式怎么调整，都由接手的同学自己决定，按你们的想法来安排就行。\n\n谢谢你愿意接手这个从零办起来的诗社。账号密码和打包好的历史资料我随后一并发给你，等你全部核对确认完毕，这次交接就正式完成。\n"
+}

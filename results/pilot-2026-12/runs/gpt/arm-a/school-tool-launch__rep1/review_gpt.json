@@ -1,0 +1,60 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "school-tool-launch",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Literal count is 0. No gratuitous contextual equivalent appears. The scholarship example shows why sticker price and net cost can reverse the comparison.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The preface announces that a point needs clarification. Removing it preserves the full instruction about gathering and entering data.",
+      "evidence": [
+        {
+          "quote": "用之前有一点得说清楚，",
+          "reason": "This removable emphasis tells readers to pay special attention before stating the data requirement."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The data and weight requirements are stated positively, without stacked denials, rebuttals or reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "The weighting examples show how priorities affect the inputs. The closing invitation adds a two-school exercise and a comparison with intuition.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The critique stays within the supplied limits of rankings and makes no claim of guaranteed fit or wider impact.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The closing suggests a concrete way to try the demo and draws no moral.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The questions illustrate competing student goals, describe the scoring idea and identify information to check. They stage no hidden insight or dramatic reveal.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The submission is a complete Chinese group message introducing School Evaluator."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "It preserves the three dimensions, all three rankings, their first-filter role, the qualified within-school comparison, user-entered data and weights, and the open-source web demo. The examples are hypothetical and add no unsupported capabilities."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The conversational message fits the requested length and gives prospective applicants practical examples and a way to try the tool."
+  },
+  "answer": "大家好，最近我做了个选校用的小工具，叫 School Evaluator。如果你已经列了几所想去的学校，但还在纠结怎么选，可以打开在线演示试试。\n\n做这个工具，是因为我觉得看排名有个挺别扭的地方。US News、QS、ARWU 都把一所学校压缩成了名单上的一个位置。拿来做第一轮筛选，知道有哪些学校值得去了解，我觉得够用了。可要是两个人拿着同一份名单，一个想读博，另一个想毕业后在当地找工作，排在前面的那所学校，对两个人来说都更合适吗？\n\n同一所学校里，学生之间的差异往往比不同学校之间的差异还大。所以我想，能不能把选校时自己在意的几个问题分开来，给每所学校逐项打个分，再由自己决定每一项占多大分量？\n\nSchool Evaluator 里有这么几项：\n\n学术契合度。这个项目教不教你想学的东西？比如你冲着某个方向申请，翻开课程目录，确实有好几门课都很对口。再往下查一步，这些课多久开一次？你读的这个项目能选上吗？\n\n职业出路。你想走的那个具体方向，往届毕业生都去了哪里？比如你想做芯片设计，看到整个学院的就业报告里有几家你很想去的公司，可能还想知道，进这些公司的是哪个方向的毕业生，做的又是什么岗位。\n\n成本与助学金。比的是扣掉奖学金之后自己还要付多少钱。比如一所学校一年标价 5 万，给 2 万奖学金，另一所标价 4 万，没给奖。光看标价，第二所便宜 1 万，算完自己要掏的钱，反倒是第一所便宜 1 万。\n\n用之前有一点得说清楚，学校和项目的数据需要你自己查、自己填。每一项的权重也由你自己定。如果你最在意能不能学到想学的东西，就把学术契合度的权重调高些。如果预算比较紧，也可以让净成本在总分里占更大比重。\n\nSchool Evaluator 是个开源的网页工具。感兴趣的话，可以先挑两所你最拿不定主意的学校，打开在线演示，把手头查到的资料填进去，按自己的想法设好权重，看看最后的分数跟你原先的直觉一不一样。\n"
+}

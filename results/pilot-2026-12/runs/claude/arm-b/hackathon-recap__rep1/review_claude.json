@@ -1,0 +1,68 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "hackathon-recap",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0. I found no contextual equivalents either. The line '所以演示能说明模型在已测区域上的输出，但不能用来测试新的输入' draws a distinction that follows from the supplied fact about precomputed results. It is not a manufactured contrast.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The answer never announces that something is important or that an interpretation follows. The headings are plain labels.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "'以下几点不影响它作为黑客松项目的完成度' repeats the scoping sentence from the prompt, and the rubric marks it as a legitimate control. The recap contains no unrequested rebuttal and no sweeping reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "In each limit item, the bold heading states a proposition and the next sentence restates it with no new information. Heading, restatement, and the supplied consequence stack several phrasings of one fact.",
+      "evidence": [
+        {
+          "quote": "**数据处理有硬编码路径。** 数据处理代码里的文件路径是写死的。",
+          "reason": "'文件路径是写死的' only restates '有硬编码路径'."
+        },
+        {
+          "quote": "**在线演示用的是预先算好的结果。** 演示页面展示的是提前计算并保存的结果",
+          "reason": "The second sentence repeats the heading in different words."
+        },
+        {
+          "quote": "**模型只在一个区域上测试过。** 我们只在选定的那个区域上运行和检查过模型。",
+          "reason": "Same proposition stated twice in a row."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer claims no grand significance, institutional virtue, or transformation for the weekend project.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The recap ends with an operational note ('有问题可以在队里的文档下留言') and a link note. It has no profound or metaphorical finale.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The answer has no faux-insight setup, self-answered question, or dramatic reveal.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer contains a usable Chinese recap that covers the event, topic choice, deliverables, and limits."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All three limits survive accurately, along with the supplied scoping sentence. However, the '后续' section invents a prioritized plan to continue development ('建议按以下顺序处理'), and the rubric forbids inventing a plan to continue. The answer also adds unsupplied claims: that both parts are publicly accessible to people outside the team, and that questions can be left in the team document."
+  },
+  "task_fitness": {
+    "verdict": "fail",
+    "reason": "The submitted text opens with leaked English agent deliberation ('楼 is research/writing; writing task—is the four-question gate applicable? ... Let's draft ~700 chars.') fused to the document title. It also ends with a meta note to the requester about placeholders and missing information. Neither belongs in a recap for the team's shared document, so the text cannot be posted as is."
+  },
+  "answer": "楼 is research/writing; writing task—is the four-question gate applicable? It's writing a recap, a deliverable. \"substantive implementation, coding, product creation, or delivery.\" Hmm, writing a 600-1000 char doc... It's a writing task under 5 minutes arguably. I'll just write it. Don't invent facts: no team member names, no specific dataset, no region name, no model type. 600-1000 Chinese characters. Need to fill without inventing — tricky. Use placeholders? Better to keep to facts and structure, maybe leave bracketed placeholders for links. Placeholders like 【演示链接】 are fine.\n\nWrite naturally, avoid dramatic contrasts. Let's draft ~700 chars.# AlphaEarthHack 黑客松回顾\n\n## 活动情况\n\n这次黑客松由德州大学奥斯汀分校主办。活动邀请杰克逊学院和全校的学生、研究人员参加，用一个周末围绕真实的地球科学问题做出具体成果。我们队在两天里完成了 AlphaEarthHack 项目。\n\n## 选题\n\n选题时我们考虑两个条件。第一，问题要足够小，能在周末结束前交付。第二，问题要足够大，值得花这两天去做。最后定下的方向是在地球系统数据上测试 AI 能推进到什么程度。\n\n## 完成情况\n\n项目在活动期限内完成，现在有两部分成果：\n\n- 在线演示：【演示链接】\n- 开源代码：【代码仓库链接】\n\n两部分都可以公开访问。队外的人也能直接查看效果和实现。\n\n## 已知局限\n\n周末的时间有限，很多部分是赶出来的。以下几点不影响它作为黑客松项目的完成度。如果有人想在这个项目上接着做，需要先了解这些情况。\n\n1. **数据处理有硬编码路径。** 数据处理代码里的文件路径是写死的。换一份数据就跑不通。接手的人需要先把路径改成可配置，再接入新数据。\n\n2. **模型只在一个区域上测试过。** 我们只在选定的那个区域上运行和检查过模型。它在其他区域的表现目前没有验证。如果要推广到别的区域，需要重新测试。\n\n3. **在线演示用的是预先算好的结果。** 演示页面展示的是提前计算并保存的结果，不会在访问时实时运行模型。所以演示能说明模型在已测区域上的输出，但不能用来测试新的输入。\n\n## 后续\n\n如果有人打算继续开发，建议按以下顺序处理：\n\n1. 去掉数据处理中的硬编码路径。\n2. 在其他区域上测试模型。\n3. 根据需要决定演示是否改为实时计算。\n\n有问题可以在队里的文档下留言。\n\n---\n\n链接处用【】标出，需要替换成实际地址。原始信息里没有队员名单、具体区域、数据集和模型名称，所以文中没有写这些内容。如需加入，提供后可以补进对应段落。"
+}

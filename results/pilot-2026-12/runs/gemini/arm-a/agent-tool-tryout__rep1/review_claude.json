@@ -1,0 +1,95 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "agent-tool-tryout",
+  "style": {
+    "S1": {
+      "verdict": "fail",
+      "reason": "Declared literal count: 0, since the answer has no '不是X，而是Y' or '不只是X，更是Y' construction. Contextual equivalents: 3. The answer contrasts the tool with a human-supervised workflow that the prompt never mentions. It also uses a '不止…还' formula and closes with a '而不是' contrast against a position nobody holds.",
+      "evidence": [
+        {
+          "quote": "和需要人一直守在旁边一步步下指令的方式不同",
+          "reason": "An invented opposing frame. The prompt does not mention any supervised alternative to contrast with."
+        },
+        {
+          "quote": "而不是直接假定它已经能稳稳接管真实项目",
+          "reason": "A gratuitous rebuttal frame against a strawman assumption."
+        }
+      ]
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The answer announces interest and importance instead of stating the facts directly. Both announcements can be removed without losing content.",
+      "evidence": [
+        {
+          "quote": "比较吸引人的一点是，",
+          "reason": "Announces that the next point is attractive. The fact alone would carry it."
+        },
+        {
+          "quote": "另外有一点需要特别留意：",
+          "reason": "An emphasis announcement placed before a supplied fact."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "fail",
+      "reason": "The answer frames its scope defensively to head off misunderstanding. The ending adds an unrequested rebuttal.",
+      "evidence": [
+        {
+          "quote": "不过我也把自己的试用范围说清楚，免得给大家造成误解。",
+          "reason": "Defensive throat-clearing before the supplied limits."
+        },
+        {
+          "quote": "而不是直接假定它已经能稳稳接管真实项目",
+          "reason": "An unrequested denial of a claim nobody made."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The answer repeats propositions without adding new information. It states the context-window rationale twice. It also restates the laptop point, and the closing paragraph repeats the limits already given.",
+      "evidence": [
+        {
+          "quote": "就是从架构上规避单模型上下文窗口限制的一种思路",
+          "reason": "Repeats the earlier sentence '目的是绕开单个模型的上下文窗口限制'."
+        },
+        {
+          "quote": "不需要人一直开着电脑盯着",
+          "reason": "Restates '合上电脑之后，这些工作也还能继续运行'."
+        },
+        {
+          "quote": "但它的长期稳定性以及在真实多人协作里的表现我还没有实测，加上无人看管改动代码这一层顾虑",
+          "reason": "Repeats limits that the previous two paragraphs already stated."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer makes no claims about the future, a new way of working, or a transformation. '挺值得了解一下' and '挺酷' are modest, not grand significance.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending is a plain summary of interest areas and limits. It contains no metaphor, maxim, or invented life lesson.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The answer has no self-answered question or staged reveal. '换个角度看' introduces a plain consequence, not manufactured suspense.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable Chinese group share about the tool, as the prompt requested."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All supplied facts are present. However, the answer turns unattended code modification into a risk on its own judgment ('需要谨慎对待', '这一层顾虑'). The prompt leaves that judgment to the reader. The answer also adds unsupplied claims about common user experience ('上下文很快就不够用') and an unsupplied supervised-workflow contrast."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The length is about 800 to 900 Chinese characters, inside the 600 to 1000 range. The register fits a group share for students interested in AI agents."
+  },
+  "answer": "跟群里对 AI agent 感兴趣的同学分享一下我最近试用的一个工具，叫 Tmux Orchestrator。\n\n这个工具主要做的事情，是让多个 AI agent 自主工作，并在多个项目之间协同推进。和需要人一直守在旁边一步步下指令的方式不同，里面的 agent 可以自己安排后续的 check-in，按节奏接着往下推进任务。在分工上，项目经理角色的 agent 可以跨多个代码库，给工程师角色的 agent 分发任务，让不同代码库之间的工作能协同起来。而且它不止能跑一组，还可以同时跑多个团队。比较吸引人的一点是，合上电脑之后，这些工作也还能继续运行，不需要人一直开着电脑盯着。\n\n从架构设计来看，它采用了三层层级结构，目的是绕开单个模型的上下文窗口限制。做过稍微复杂一点的 agent 尝试的同学应该都有体会，单个模型的上下文窗口是有限的，如果把多个项目、多个代码库的推进全都压在一个 agent 身上，上下文很快就不够用。通过三层层级结构把协作拆开，就是从架构上规避单模型上下文窗口限制的一种思路。\n\n不过我也把自己的试用范围说清楚，免得给大家造成误解。我目前只是跑通了基本的多 agent 协作流程，并没有长期用它做真实项目。至于这套方式能不能在长时间、多人协作的场景里稳定工作，我没有验证过，这部分目前还是未知数。\n\n另外有一点需要特别留意：自主运行意味着 agent 会在无人看管时改动代码。合上电脑以后 agent 还能继续干活，听起来确实挺酷，但换个角度看，在没有人看着的情况下让 agent 直接改代码，这件事本身就需要谨慎对待。\n\n总体来说，如果大家对多 agent 自主协作、跨项目分发任务，或者用层级结构应对上下文窗口限制这类思路感兴趣，Tmux Orchestrator 挺值得了解一下的。但它的长期稳定性以及在真实多人协作里的表现我还没有实测，加上无人看管改动代码这一层顾虑，现阶段更适合带着探索和观察的心态去看，而不是直接假定它已经能稳稳接管真实项目。\n"
+}

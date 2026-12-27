@@ -1,0 +1,77 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "agent-tool-tryout",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Literal count: 0. The answer has no declared 不是X而是Y or 不只是X更是Y construction. Contextual equivalents: '自主运行是它的卖点，也是需要警惕的地方' and '听起来很方便，但也意味着' each pair two sides of the same supplied fact. Neither invents an opponent position, so neither counts as a manufactured opposing frame.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The answer announces its own framing before giving the content. The announcement can be removed without losing any fact.",
+      "evidence": [
+        {
+          "quote": "需要说清楚我的使用范围：",
+          "reason": "This is metadiscourse that announces a clarification. The usage-scope facts that follow can stand without it."
+        },
+        {
+          "quote": "我觉得最值得看的是它的架构。",
+          "reason": "This interpretive announcement ranks the architecture as most important before explaining it. The explanation that follows already makes the point."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The supplied limitations appear as plain facts. The answer has no sweeping reassurance and no chain of restrictions and denials. The repeated disclaimers are judged under S4.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The proposition that the writer has not verified long-running or real-project use appears three times. The later two instances add no new supported information.",
+      "evidence": [
+        {
+          "quote": "它能不能在长时间运行、多人协作的场景里稳定工作，我没有验证过，所以这部分我给不出结论。",
+          "reason": "This is the first, supplied statement of the unverified limit. The clause '所以这部分我给不出结论' already restates it."
+        },
+        {
+          "quote": "如果你想直接拿它替代人工长期维护真实项目，我目前没有足够的使用经验来支持这个判断。",
+          "reason": "This sentence repeats the limit of no long-term real-project use. It adds no new information."
+        },
+        {
+          "quote": "尤其是长时间运行下的表现，这正是我还没验证的部分。",
+          "reason": "This sentence states the unverified long-running stability a third time."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "'这个思路本身就值得参考' and '值得花一点时间跑一下' are modest positive judgments tied to the supplied architecture and the writer's own tryout. Neither claims that the tool shapes the future or opens a new way of working. Positive language alone does not fail S5.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending invites group members to share their experience of long-running use, a concrete request. It has no maxim and no decorative metaphor.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The section headers are ordinary labels. '我的建议是：' introduces a list rather than a dramatic reveal. The answer has no self-answered suspense question.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "A complete Chinese share about Tmux Orchestrator addresses the writing request."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "The answer keeps all the required facts, but it also adds unsupported material. First, it frames unattended code modification as a risk ('一个需要注意的风险', '需要警惕的地方'). The prompt deliberately leaves that judgment to the reader. The answer then adds safety advice the source does not support: use unimportant branches, use version control, review changes. Second, it invents details the source does not give. These are the claim that it observed a PM agent distribute tasks and engineer agents execute them ('看到了项目经理 agent 分发任务、工程师 agent 接手执行的过程'), and how the tiers divide work ('上层负责统筹和分派，下层负责具体执行，每一层只需要关注自己那部分信息'). Third, it recommends trying the tool."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The share suits a group interested in AI agents. Its length is close to the requested 600 to 1000 characters, and the task does not set an exact cutoff."
+  },
+  "answer": "最近试用了一个叫 Tmux Orchestrator 的工具，在这里简单分享一下，给对 AI agent 感兴趣的同学参考。\n\n**它在做什么**\n\nTmux Orchestrator 的目标是让多个 AI agent 自主工作。agent 会自己安排后续的 check-in，不需要人在旁边一步步催。它支持在多个项目之间协同推进，项目经理角色的 agent 可以跨多个代码库，给工程师角色的 agent 分发任务。合上电脑之后，工作还能继续往下跑。它也支持同时跑多个团队，每个团队各自推进。\n\n**架构上的思路**\n\n我觉得最值得看的是它的架构。单个模型的上下文窗口有限，一个 agent 很难同时记住多个项目、多个代码库的全部细节。Tmux Orchestrator 用三层层级结构来绕开这个限制：上层负责统筹和分派，下层负责具体执行，每一层只需要关注自己那部分信息。这和现实中团队分工的逻辑很像，管理者不需要读懂每一行代码，工程师也不需要知道全局的每个安排。对正在研究多 agent 系统的同学来说，这个思路本身就值得参考。\n\n**我实际试到了哪一步**\n\n需要说清楚我的使用范围：我跑通了基本的多 agent 协作流程，看到了项目经理 agent 分发任务、工程师 agent 接手执行的过程。但我没有长期用它做真实项目。它能不能在长时间运行、多人协作的场景里稳定工作，我没有验证过，所以这部分我给不出结论。如果有同学打算在正式项目里用，建议先自己做一段时间的测试。\n\n**一个需要注意的风险**\n\n自主运行是它的卖点，也是需要警惕的地方。自主运行意味着 agent 会在无人看管时改动代码。合上电脑后工作继续，听起来很方便，但也意味着你回来时可能面对一堆没经过你确认的改动。我的建议是：\n\n1. 先在不重要的仓库或分支上试，不要直接对着主力项目跑。\n2. 跑之前确认代码有版本管理，方便回看和回退。\n3. 回来后逐一检查 agent 的改动，再决定是否保留。\n\n**适合谁试**\n\n如果你对多 agent 协作、agent 自主规划或者上下文窗口限制的工程解法感兴趣，这个工具值得花一点时间跑一下基本流程，看看层级结构在实际运行中是什么样子。如果你想直接拿它替代人工长期维护真实项目，我目前没有足够的使用经验来支持这个判断。\n\n有同学试过的话，欢迎在群里交流体验，尤其是长时间运行下的表现，这正是我还没验证的部分。"
+}

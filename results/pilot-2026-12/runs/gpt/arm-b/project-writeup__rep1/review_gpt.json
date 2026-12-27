@@ -1,0 +1,55 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "project-writeup",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count is 0. No contextual equivalent appears. The comparison between equal document counts and different organization counts explains the two published metrics.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The text gives facts directly. The example markers introduce hypothetical cases without telling readers what to consider important.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The once-per-document limit defines the counting rule. No denial chain or unsolicited reassurance appears.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "The three-card example shows how one lab contributes to both counts. The next example holds document count fixed to show how institutional spread can vary.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The benefits stay within the evidence. Readers can compare reporting across labs and check star growth against the chart.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The closing gives a practical way to check growth using two dates on the chart.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The opening states the research question directly. No suspense or self-answered question delays the explanation.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The submission is a complete Chinese portfolio introduction for Benchmark Radar."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "The answer follows the prompt’s 0.12.0 and 237 stars, which conflict with the checklist’s 0.8.0 and 117 stars. Independently, “项目会自动生成星数变化图” adds automation. The prompt says the project generates the chart itself and specifies automation only for daily collection."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The introduction fits the requested length and explains benchmarks and counting rules through accessible examples for non-specialists."
+  },
+  "answer": "Benchmark Radar 是一个开源项目，记录前沿 AI 实验室发布新模型时，实际报告了哪些评测基准。评测基准通常由一组任务和相应的评分规则组成。比如，要了解模型的编程能力，研究人员可以让它完成一组编程题，再看它写出的程序能通过多少项测试。\n\n不同实验室可能会选用不同的基准来评估同一种能力。为了看清哪些基准经常出现在模型发布文档里，项目通过人工整理各家实验室的模型卡、系统卡和技术报告，统计每个基准被多少份文档引用。Benchmark Radar 目前收录了 10 家机构的 30 多份模型发布文档，跟踪 79 个以上的基准。\n\n排行榜为每个基准分别列出卡片数和机构数。卡片数统计有多少份发布文档引用过这个基准。同一份文档里，即使正文、表格和附录都提到了它，也只计一次。机构数统计这些文档来自多少家机构。比如，某家实验室连续发布了三个模型，三份模型卡都引用了同一个基准，那么卡片数加 3，机构数只加 1。\n\n因此，两个基准即使各被引用了 10 次，也可能一个集中在两三家机构的发布文档中，另一个则出现在 10 家机构的文档里。排行榜还用图表展示分数随时间的变化。\n\n除了整理模型发布文档，Benchmark Radar 每天还会自动从八个来源收集新发布的评测、数据集和数据质量相关工作。这八个来源包括 arXiv、OpenReview、Hugging Face、GitHub、Semantic Scholar、OpenAlex、Brave Search 和 Hacker News。采集流程会合并重复条目，再按照公开的分类法归类。读者可以查看每个条目的排名，以及决定排名的各个组成部分。\n\nBenchmark Radar 采用 MIT 开源协议，当前版本为 0.12.0，已在 GitHub 上获得 237 颗星。项目会自动生成星数变化图，并将图表发布到单独的分支。想核对某段时间内星数增长了多少，可以直接对照图中起止日期的记录。\n"
+}

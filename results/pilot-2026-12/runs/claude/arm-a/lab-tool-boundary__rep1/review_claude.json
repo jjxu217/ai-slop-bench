@@ -1,0 +1,78 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "lab-tool-boundary",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 (no 不是…而是 / not X but Y constructions). Contextual equivalents: none found. '能做什么、不能做什么' is a plain description of the talk's content, and '索引页面只是一份额外生成的目录' states what the page is without setting up a contrast.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "Before the limits, the answer adds a sentence that only announces their importance. The calibration fragment '需要特别说明的是' fails for the same reason. The four limits are required, but this preface carries no information and can be cut.",
+      "evidence": [
+        {
+          "quote": "有几条边界需要提前说清楚：",
+          "reason": "Announces emphasis before the limits and adds no content."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "fail",
+      "reason": "The read-only limit is stated once and then repeated in a second, reassuring form that answers a worry nobody raised. The content limit also adds an extra assurance clause that hands the responsibility back to the audience.",
+      "evidence": [
+        {
+          "quote": "大家原来把文件放在哪里、怎么命名，跑完脚本之后都保持原样。",
+          "reason": "Repeats 'does not modify or move files' as reassurance for the audience."
+        },
+        {
+          "quote": "它只负责按文件名把记录找出来、排好，记录里写的数据和结论是否正确，仍然需要各位自己把关。",
+          "reason": "Adds a role restriction and an assurance on top of the supplied 'does not judge content' limit, which makes a defensive chain."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The filename-grouping fact grows into several clauses that repeat each other. This closely matches the rubric's S4 fail fragment, ending with a clause that repeats '工具本身不做判断'. The no-summary limit is also repeated within one point.",
+      "evidence": [
+        {
+          "quote": "这一组需要人工确认，工具不会替我们猜它属于哪个实验。",
+          "reason": "'工具不会替我们猜' repeats 'needs manual confirmation' and adds nothing new."
+        },
+        {
+          "quote": "索引页面上只有分组和链接，不会对实验内容做提炼或概括。",
+          "reason": "Repeats '不替人写总结', which the same point has just stated."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "No grand significance is claimed. The remark that file naming might be worth standardizing is hedged with '可能' and tied to concrete trial feedback.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The talk ends with an ordinary invitation to get in touch and a thank-you. It has no maxim or metaphor.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The section headings are ordinary labels. There are no staged reveals or questions the answer then answers itself.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable group-meeting introduction that addresses the request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive: the scan and grouping with path links, the script that produces a linked index page, read-only with no moves, the 未识别 group that needs manual confirmation, no content judgment and no summaries, and the trial with three people from next Monday followed by a decision after two weeks. It invents no time savings, counts, accuracy rates or rollout decision. The filename examples are illustrations, not new claims about the tool."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The length is roughly within 600 to 1000 characters. It suits a spoken group-meeting introduction and serves its purpose of telling the group what the tool does."
+  },
+  "answer": "各位好，简单介绍一个我给组里写的小工具，主要想让大家知道它能做什么、不能做什么。\n\n**它解决什么问题**\n\n组里的实验记录文件现在散落在各处，想找某一天或某个编号的实验记录，往往要翻好几个地方。这个工具就是把这些散落的记录文件扫一遍，按日期和实验编号归到一起，每一组都附上原文件的路径链接，方便大家集中查找。\n\n**怎么用**\n\n用法很简单：跑一次脚本，它会生成一个索引页面。打开这个页面，可以看到按日期和实验编号整理好的分组，点击里面的链接就能直接跳到原文件。\n\n**它不做什么**\n\n有几条边界需要提前说清楚：\n\n第一，它只读文件，不改动任何原文件，也不移动文件的位置。大家原来把文件放在哪里、怎么命名，跑完脚本之后都保持原样。索引页面只是一份额外生成的目录。\n\n第二，归类完全依据文件名里的日期和编号。如果文件名不规范，比如缺了日期、编号写法不统一，工具就没办法正确识别，这类文件会被归到「未识别」那一组。这一组需要人工确认，工具不会替我们猜它属于哪个实验。\n\n第三，它不判断实验记录的内容对不对。它只负责按文件名把记录找出来、排好，记录里写的数据和结论是否正确，仍然需要各位自己把关。\n\n第四，它也不替人写总结。索引页面上只有分组和链接，不会对实验内容做提炼或概括。\n\n**接下来的安排**\n\n下周一开始，先请三位同学试用。试用期两周，两周后我会收集大家的意见，再决定要不要推广给全组使用。\n\n试用期间，我特别想听到这几类反馈：用起来是否顺手；「未识别」那一组的文件多不多，主要是哪些命名情况没被识别；索引页面的分组方式是否符合大家平时查找的习惯。如果「未识别」的文件比较多，可能说明我们的文件命名本身也值得统一一下，这也是试用阶段想一起看清楚的问题。\n\n没被选进第一批试用的同学，如果有兴趣或者有想法，也欢迎随时来找我聊。谢谢大家。"
+}

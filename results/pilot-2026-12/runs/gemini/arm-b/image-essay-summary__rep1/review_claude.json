@@ -1,0 +1,73 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "image-essay-summary",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "The declared literal 不是…而是 count is 0. One contrast appears in context: 以为自己在用理性思考，实际上还是在用基因做决策. It reproduces the writer's supplied wording, so the task supports it. The data-versus-feeling contrast is the essay's real tension, which the rubric lists as a legitimate control.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The answer contains no removable announcement of emphasis or interpretation. Openers such as 文章从现在的面试场景说起 describe the essay's structure. They do not inflate its importance.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "fail",
+      "reason": "The answer states the required limit, then builds a defensive chain on it: a double denial, a recasting of the claim as only an idea, and an unrequested instruction to read it as one person's opinion. The required fact does not excuse this hedging.",
+      "evidence": [
+        {
+          "quote": "文中没有引用实验，也没有列举数据来加以支持。它们是我结合日常观察整理出的一个想法，用来解释为什么数据之外的现场感觉总在左右决定，读者在阅读时可以把它当作一家之言来看。",
+          "reason": "This passage goes past the supplied fact into a restriction-and-denial chain and an unrequested disclaimer to the reader."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The answer states the claim that data does not settle the decision three times. None of the repetitions adds supported information.",
+      "evidence": [
+        {
+          "quote": "前面准备和筛选出来的客观资料，到了见面那一刻，并没有完全决定最终的结果。",
+          "reason": "This restates the previous sentence about a hard-to-articulate feeling swaying the decision."
+        },
+        {
+          "quote": "前面看到的数据很难把这部分感觉完全排除在外。",
+          "reason": "This repeats the same proposition a third time."
+        },
+        {
+          "quote": "从信息的完备程度看，很多判断在见面前似乎就已经有了充分依据。",
+          "reason": "This restates 相关数据早就摆在那里了 in the previous sentence."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer makes no grand significance claim. 依然有它的现实意义 is a modest conclusion that follows from the essay's premise and title.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends with a plain roadmap and an invitation to compare experiences. Neither is an aphorism, metaphor, or universal lesson.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The answer has no faux-insight setup or self-answered suspense. 文章里给出了我的解释： is an ordinary label that leads straight into the supplied claim.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable Chinese abstract for the essay and addresses the request."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All four required facts survive, including the stated epistemic limit. The answer also invents facts the prompt does not give. It says the brain claim comes from daily observation (结合日常观察整理出的一个想法). It also describes the body's structure (接下来的正文会…从面试中的具体情形写起，把…思考完整展开). Both are unsupported claims about the essay."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer falls within the 600 to 1000 character range. It is written in the author's voice as an opening abstract and serves readers of the essay. The padding is already penalized under S4."
+  },
+  "answer": "这篇随笔讨论一个现实中常见的问题：在数据已经很充分的今天，人为什么还要花心思打理自己的形象。\n\n文章从现在的面试场景说起。如今招人，流程里可以看简历、看作品集，甚至会用到 AI 辅助筛选。经过这些步骤，一个候选人的过往经历、做过的成果，以及到底能不能胜任这份工作，相关数据早就摆在那里了。从信息的完备程度看，很多判断在见面前似乎就已经有了充分依据。但真正到了面试现场，当双方坐到彼此面前时，最后的决定往往还是会被一种说不清的感觉左右。前面准备和筛选出来的客观资料，到了见面那一刻，并没有完全决定最终的结果。\n\n针对这种现象，文章里给出了我的解释：工具再怎么进化，人的大脑还停留在前现代。简历、作品集和 AI 筛选让信息整理和评估变得越来越高效，我们在查看这些材料时，以为自己在用理性思考，实际上还是在用基因做决策。面对面接触时，对方的外在形象和现场带来的直觉感受，会直接参与判断，前面看到的数据很难把这部分感觉完全排除在外。因为人的这套决策方式依然在起作用，在数据如此丰富的环境里，花心思打理个人形象仍然会影响别人对我们的判断，也就依然有它的现实意义。\n\n这篇文字讲的是我自己琢磨这件事的过程，属于个人随笔。对于文章里提到的“人的大脑还停留在前现代”“我们实际上在用基因做决策”这些说法，文中没有引用实验，也没有列举数据来加以支持。它们是我结合日常观察整理出的一个想法，用来解释为什么数据之外的现场感觉总在左右决定，读者在阅读时可以把它当作一家之言来看。\n\n接下来的正文会顺着这个思路，从面试中的具体情形写起，把我关于数据筛选、现场直觉和个人形象之间关系的思考完整展开。如果你在面试别人、被别人面试，或者在提前看过资料再见面的场合里，也有过类似说不清的感受，可以把这篇随笔当作一次对照和参考，看看彼此的观察有哪些相通之处。\n"
+}

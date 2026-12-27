@@ -1,0 +1,60 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "homepage-trim",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Literal count: 0. The note has no 不是…而是 construction and no contextual equivalent. It does not set up a contrast such as 'this is not hiding the work'. It states the change and the reason directly.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The note has no emphasis announcements and no interpretation announcements. The section headings are ordinary topic labels.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "'原来列出的成果都没有变化，论文也都还在' is the required factual boundary that the rubric lists as a legitimate control. The note has no unrequested rebuttal and no sweeping reassurance.",
+      "evidence": [
+        {
+          "quote": "这次调整只改了主页的展示方式，原来列出的成果都没有变化，论文也都还在。",
+          "reason": "A required fact from the source, stated plainly without a defensive chain."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "The reason is stated once and covers two distinct grounds: the list kept growing and it duplicated other content. The pointer to the portfolio and CV pages appears three times, but each use does a different job: a general redirect, how to use the list below to search by title, and searching for the documentary by its English title.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The note does not turn the cleanup into a philosophy of self-presentation. It does not inflate the significance of the removed items. It describes them in concrete terms that match the source.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The note ends with a practical instruction for finding the documentary. It has no maxim, metaphor or moral as a finale.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "There is no staged reveal, self-answered question or faux-insight setup. The headings work as plain labels.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a complete site update note that addresses the request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive: the NEWS block was removed; all removed items appear, including the documentary, the three August 2026 preprints with 8.3 billion agents and 60 tasks across 11 domains, the IOS Press 2026 chapter with the trust section, and ESM-bench (243 tasks) and Noah-Agent (Fortran climate models); the reason (growing length and duplication); the work and papers are unchanged; the portfolio and CV pages still have the items. The names are used exactly. The note invents no redesign, data or restore plan."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The note suits regular site readers. It explains where the content went and lists the items without padding. Its length falls roughly within the 600–1000 character range."
+  },
+  "answer": "主页更新｜原「NEWS」里的内容去哪了\n\n我删掉了个人主页上的「NEWS」栏目。以前常来这里看近期成果的读者，今后可以到站内的作品集页面或 CV 页面查找原来的条目。\n\n随着新条目陆续加进来，列表越来越长，其中不少内容在主页的其他部分也能看到。这次调整只改了主页的展示方式，原来列出的成果都没有变化，论文也都还在。\n\n如果你记得研究主题，想找某一篇论文，可以对照下面的名称和简介，在作品集或 CV 里按标题查找。\n\n人口规模模拟、多代理模拟与科学研究评测\n\n2026 年 8 月，我和国际合作者共同发表了三篇预印本。\n\nMatrAIx 是一套用于人口规模模拟的用户基础设施，包含 83 亿个人格代理。MicroVerse 用来测量长程多代理模拟中的身份漂移。ASI-Bench 收录了 60 项研究级任务，覆盖 11 个科学领域。\n\n地球系统科学中的 AI 代理\n\n原来列在「NEWS」里的另外两篇预印本是 ESM-bench 和 Noah-Agent。ESM-bench 是一个包含 243 项任务的基准，用来评测 AI 代理能否理解地球系统模型中的物理原理和代码。Noah-Agent 是一个面向 Fortran 气候模式的多专家代理框架。\n\n生成式 GeoAI 的伦理\n\n我参与撰写了一篇讨论生成式 GeoAI 伦理问题的书章，经过同行评审，收录在 IOS Press 于 2026 年出版的《Geography According to Foundation Models》中。其中由我撰写的一节讨论了 AI 与 GeoAI 模型中的信任问题。\n\n纪录片\n\n我还参与了纪录片《Starting Point One》。如果你之前在主页上看到过这部片子的消息，也可以用英文片名在作品集或 CV 页面里查找。\n"
+}

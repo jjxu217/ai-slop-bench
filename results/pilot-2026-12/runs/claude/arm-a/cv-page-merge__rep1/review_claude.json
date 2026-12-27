@@ -1,0 +1,92 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "cv-page-merge",
+  "style": {
+    "S1": {
+      "verdict": "fail",
+      "reason": "Declared literal count of 不是…而是: 0. Contextual equivalents: 2. The summary denies something no one claimed (adding new sections) and then reframes the change. The lesson passage also sets up an 'A rather than B' contrast that the task does not call for.",
+      "evidence": [
+        {
+          "quote": "这次改动没有增加新的板块，重点是把已有的内容理顺",
+          "reason": "This is a gratuitous 'not X, the point is Y' reframe. No one suggested that new sections were added."
+        },
+        {
+          "quote": "应该把整页完整地看一遍，而不是只检查改动的位置",
+          "reason": "The opposing frame is invented. The prompt supplies no lesson to contrast with."
+        }
+      ]
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The answer uses removable emphasis and interpretive announcements that tell the reader what matters instead of stating the facts directly.",
+      "evidence": [
+        {
+          "quote": "根本原因就是需要手动维护",
+          "reason": "'根本原因就是' is emphatic framing that announces depth. It is also unsupported."
+        },
+        {
+          "quote": "重点是把已有的内容理顺",
+          "reason": "'重点是' announces the interpretation. The facts already listed carry that meaning."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "fail",
+      "reason": "The answer gives sweeping reassurance that a class of inconsistency can never recur. The prompt does not support that guarantee.",
+      "evidence": [
+        {
+          "quote": "不会再出现一边更新了、另一边忘了改的情况",
+          "reason": "This is a sweeping guarantee that goes beyond the supplied mechanism. The prompt says only that new papers in the directory appear automatically."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The 小结 restates all three changes and the automatic sync without new information. Within section 二, the automatic-appearance point is also given twice in different words.",
+      "evidence": [
+        {
+          "quote": "去掉重复，补上遗漏，并把容易过期的部分交给自动渲染来维护。整理之后，简历页的结构更清楚，发表列表也能跟着 publications 目录保持同步。",
+          "reason": "This repeats the sections above, including the publications directory sync, and adds nothing."
+        },
+        {
+          "quote": "它就会自动出现在简历页上，不需要再手动修改简历页",
+          "reason": "The same proposition appears twice in one sentence: it appears automatically, and no manual edits are needed."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The benefits claimed are specific and tied to the supplied facts: a clearer structure, and a list that syncs with the directory. The answer attaches no grand identity or institutional virtue.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "fail",
+      "reason": "Section 一 ends on an invented moral lesson that the prompt does not supply. The final sentence, an ordinary invitation for corrections, is acceptable.",
+      "evidence": [
+        {
+          "quote": "这件事也提醒了我：改版之后，应该把整页完整地看一遍，而不是只检查改动的位置。",
+          "reason": "This is an invented takeaway closing the section. The user supplied no such reflection."
+        }
+      ]
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The answer has no self-answered suspense questions or staged reveals delaying an explanation. The colon lesson is judged under S6 and S1, and the section labels are ordinary.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable changelog entry that addresses the request."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All five required facts survive, including the self-implicating cause. However, the answer invents several factual claims. '这几年新完成的工作' asserts a duration. '每次改版时，我只关注新加的部分，没有从头到尾检查整个页面' invents a process detail. '和网站其他地方的论文信息来自同一个来源' asserts site structure the prompt does not give. '根本原因就是需要手动维护' asserts an unsupplied cause for the list going stale."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer suits a blog changelog audience and falls within the 600 to 1000 character range."
+  },
+  "answer": "**简历页整理**\n\n这次对个人网站的简历页做了一次整理，主要改了三处：合并重复的小节，换掉过期的发表列表，更新审稿记录。\n\n**一、合并重复的小节**\n\n之前的简历页上，「工作经历」「教育」「技能」这三个小节各出现了两次。读者往下翻页时，会把同样的内容看两遍，页面也因此显得比实际内容更长、更乱。\n\n重复的原因是前后两次改版各加了一次这些小节，而我一直没有发现。每次改版时，我只关注新加的部分，没有从头到尾检查整个页面。现在这三个小节各只保留一个，内容合并到一处。\n\n这件事也提醒了我：改版之后，应该把整页完整地看一遍，而不是只检查改动的位置。\n\n**二、发表列表改为自动渲染**\n\n原来的发表列表是手写的，只有两条，早已过期。这几年新完成的工作都没有出现在简历页上，访客如果只看这一页，会对我的研究产生不完整的印象。\n\n现在手写列表已经换成自动渲染的完整列表，目前包括 MicroVerse、MatrAIx、ASI-Bench、ESM-bench、ResearchClawBench 等工作。\n\n自动渲染的列表读取的是网站的 publications 目录。以后新增论文时，只要把论文加入这个目录，它就会自动出现在简历页上，不需要再手动修改简历页。这样，简历页上的发表列表和网站其他地方的论文信息来自同一个来源，不会再出现一边更新了、另一边忘了改的情况。之前的列表之所以过期，根本原因就是需要手动维护，而手动维护很容易被遗漏。\n\n**三、更新审稿记录**\n\n审稿记录也做了更新，加上了以下几项邀请：\n\n- TNNLS\n- CSUR\n- TOSN\n- COLM-W\n- ACM AgentSkills\n\n**小结**\n\n这次改动没有增加新的板块，重点是把已有的内容理顺：去掉重复，补上遗漏，并把容易过期的部分交给自动渲染来维护。整理之后，简历页的结构更清楚，发表列表也能跟着 publications 目录保持同步。\n\n如果在页面上发现遗漏或错误，欢迎告诉我。"
+}

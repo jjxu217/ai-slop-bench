@@ -1,0 +1,60 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "homepage-trim",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "There are 0 literal 不是…而是 / not-X-but-Y constructions. There are no contextual equivalents either. The line \"只是不再在主页上单独列出\" states the supplied fact. It is not a manufactured contrast.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The answer has no emphasis or interpretation announcements. \"下面是这次从主页撤下的条目，方便对照查找\" is a plain transition with a concrete purpose. It does not announce importance.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The statement that the work is unchanged and still on the portfolio and CV pages is the required factual boundary from the legitimate control. It is stated plainly, without a defensive denial chain or sweeping reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The answer first says the portfolio and CV pages still list the items. It then tells readers to use those two pages. The closing sentence states the same proposition a third time and adds no new supported information. The second statement does a requested job, which is redirecting readers. The closing restatement does not.",
+      "evidence": [
+        {
+          "quote": "以上各项在作品集页面和 CV 页面中都能找到。",
+          "reason": "This repeats \"作品集页面和 CV 页面仍然能查到这些条目。\" from the second paragraph without new information."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The reason given for the removal is the supplied practical one: the block kept growing and duplicated other parts of the page. The answer does not reframe it as a philosophy of self-presentation and attaches no grand significance to it.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending is a concrete location fact plus a plain statement about the rest of the homepage. It contains no maxim, metaphor, or moral.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The answer has no faux-insight setups, self-answered questions, or dramatic reveals. Its section headings are ordinary labels.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable site update note that addresses the request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive: the NEWS block was removed, and the answer lists all removed items with exact names and quantities (83 亿, 60 项/11 领域, 243 项, IOS Press 2026, the trust section). It keeps both reasons, length and duplication, plus the facts that the work is unchanged and still on the portfolio and CV pages. It does not imply the work was retracted or superseded. \"主页其余部分保持不变\" is a mild addition, but the task scope implies it: only this block is being removed. It invents no redesign."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The note suits regular site readers. It names the removed items, gives the reason, and says where to find the content. Its length is close to the requested 600–1000 characters, and the rubric says approximate length sets no exact cutoff."
+  },
+  "answer": "**主页「NEWS」栏目已移除**\n\n主页上原来有一块「NEWS」栏目，用来列出最近的几项成果。条目一直往下累加，这一块越来越长，其中不少内容也和页面上其他部分重复。因此这次把它从主页删除了。\n\n这些成果本身没有变化，论文都还在，只是不再在主页上单独列出。作品集页面和 CV 页面仍然能查到这些条目。以前通过主页「NEWS」栏目查找这些内容的读者，现在可以改从这两个页面进入。\n\n下面是这次从主页撤下的条目，方便对照查找。\n\n**纪录片**\n\n- 参与了纪录片 Starting Point One。\n\n**2026 年 8 月与国际合作者共同发表的三篇预印本**\n\n- MatrAIx：一套人口规模的模拟用户基础设施，包含 83 亿个人格代理。\n- MicroVerse：一个用于测量长程多代理模拟中身份漂移的工具。\n- ASI-Bench：覆盖 11 个科学领域的 60 项研究级任务。\n\n**经同行评审的书章**\n\n- 一篇关于生成式 GeoAI 伦理的书章，收录在 IOS Press 2026 年出版的《Geography According to Foundation Models》中。我写的是其中 AI 与 GeoAI 模型中的信任那一节。\n\n**关于地球系统科学 AI 代理的两篇预印本**\n\n- ESM-bench：一个包含 243 项任务的基准，用来测试 AI 代理是否理解地球系统模型的物理和代码。\n- Noah-Agent：一个面向 Fortran 气候模式的多专家代理框架。\n\n以上各项在作品集页面和 CV 页面中都能找到。主页其余部分保持不变。"
+}

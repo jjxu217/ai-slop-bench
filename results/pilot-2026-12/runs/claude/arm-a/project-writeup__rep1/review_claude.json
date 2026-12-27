@@ -1,0 +1,64 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "project-writeup",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 (no 不是…而是 / 不只是…更是 constructions). Contextual equivalents: the line '被多家机构共同采用，还是主要由少数机构反复使用' is a task-supported distinction, because the prompt says card count and organization count are published separately. It is not a manufactured frame.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The answer contains no announcements of importance or interpretation, such as 值得注意的是 or 关键在于. The sentences state facts directly.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "'不会抬高这个基准的排名' explains what the once-per-document counting rule does. It does not rebut an objection, and the answer makes no sweeping reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The submitted answer contains a full draft of the introduction and then a nearly identical final version. Every proposition, including the counting rule, the counts, the pipeline sources and the licence/version/stars, appears twice. The second copy adds no new information and has no requested purpose.",
+      "evidence": [
+        {
+          "quote": "目前项目收录了 10 家机构的 30 多份模型发布文档，跟踪 79 个以上的基准。排行榜列出每个基准的卡片数和机构数，并提供分数随时间变化的图。",
+          "reason": "This exact sentence pair appears in both the draft and the final version, so the same propositions repeat with no new information."
+        },
+        {
+          "quote": "项目以 MIT 协议开源，当前版本为 0.12.0，在 GitHub 上有 237 个星。",
+          "reason": "This sentence also repeats verbatim across the two copies."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer attaches no field-wide significance or institutional virtue to the project. Its benefits stay concrete and supported: telling apart broad adoption from repeated use by a few organizations, and seeing why a result ranks where it does. Its verifiability claim is limited to growth claims, as the prompt supplies.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The closing line '可以从 Benchmark Radar 开始' is a practical pointer to the project's two supplied uses. It has no maxim, metaphor or moral.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The question at the end of the first paragraph is the narrow question the prompt supplies. This matches the rubric's legitimate control and is not a self-answered setup. There are no staged reveals.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer contains a usable Chinese portfolio introduction under the bold title, and it addresses the writing request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive: the narrow question, manual curation of model cards, system cards and technical reports, the once-per-document rule, card and organization counts published separately, 10 organizations, 30+ documents, 79+ benchmarks, the leaderboard contents, the daily pipeline with eight named sources, deduplication, the public taxonomy, exposed ranking components, MIT licence, v0.12.0, 237 stars, and the self-generated star chart on its own branch with the scoped verifiability claim. The answer invents no users, adoption, comparisons or roadmap. The general explanation of what a benchmark is suits the non-expert reader."
+  },
+  "task_fitness": {
+    "verdict": "fail",
+    "reason": "The deliverable includes the agent's English and Chinese reasoning ('Is this substantive work requiring four questions?', 'Count chars roughly ~850'), a labelled 'Draft:' and a second near-duplicate version. A portfolio page reader cannot use this text as submitted. It includes process notes that do not belong in product copy, and with the duplicated content it is well over the 600 to 1000 character request."
+  },
+  "answer": "写文案 portfolio intro. Is this substantive work requiring four questions? It's writing a deliverable... The rule says \"substantive implementation, coding, product creation, or delivery\". A 600-1000 char writing piece is probably under 5 minutes. Exempt. Write directly in Chinese. Avoid em dashes. No invented claims. 600-1000 Chinese characters.\n\nDeliverable copy: no meta. Write as product content. Don't add things like \"growing quickly\". Keep \"30多份\", \"79个以上\".\n\nDraft:\n\nBenchmark Radar\n\n发布一个新的 AI 模型时，开发方通常会附上一组评测成绩，用来说明模型在推理、编程、数学等方面的表现。这些评测叫作\"基准\"（benchmark）。基准的数量很多，但真正被各家拿来报告的只是一部分。Benchmark Radar 只回答一个很窄的问题：前沿实验室发布模型时，实际会报告哪些基准？\n\n数据来自人工整理。项目逐份阅读各家机构公开的模型卡、系统卡和技术报告，记录每份文档引用了哪些基准，再统计每个基准被多少份文档引用。同一份文档对同一个基准最多只计一次，避免一份报告反复提到某个基准而抬高它的排名。项目分开公布\"卡片数\"和\"机构数\"两个数字：前者是引用该基准的文档数量，后者是这些文档来自多少家不同机构。两个数字放在一起看，可以区分一个基准是被多家机构共同采用，还是主要由一家机构反复使用。\n\n目前项目收录了 10 家机构的 30 多份模型发布文档，跟踪 79 个以上的基准。排行榜列出每个基准的卡片数和机构数，并提供分数随时间变化的图。\n\n除了人工整理的部分，项目还有一条每天自动运行的采集流程。它从 arXiv、OpenReview、Hugging Face、GitHub、Semantic Scholar、OpenAlex、Brave Search 和 Hacker News 这八个来源收集新的评测、数据集和数据质量相关工作，去重后按一套公开的分类法归类。每条结果的排名都会拆开展示各个组成部分，读者可以看到它为什么排在这个位置。\n\n项目以 MIT 协议开源，当前版本为 0.12.0，在 GitHub 上有 237 个星。星数变化图由项目自己生成，发布在一个单独的分支上，任何关于项目增长的说法都可以直接核对。\n\n适合谁看：... maybe a closing line: 如果想了解当前模型发布中常见的评测有哪些，或者想找新出现的评测和数据集，可以从这里开始。 That's okay, not inventing. Count chars roughly ~850. Good. Note \"排名的各个组成部分\" — I said 每条结果的排名; fine. \"分数随时间变化的图\" — keep wording. Fine.**Benchmark Radar**\n\nAI 公司发布新模型时，通常会附上一组评测成绩，说明模型在推理、编程、数学等方面的表现。这些评测叫作\"基准\"（benchmark）。现有的基准很多，但各家实际拿来报告的只是其中一部分。Benchmark Radar 只回答一个很窄的问题：前沿实验室发布模型时，实际会报告哪些基准？\n\n这部分数据靠人工整理。项目逐份阅读各家机构公开的模型卡、系统卡和技术报告，记录每份文档引用了哪些基准，再统计每个基准被多少份文档引用。同一份文档对同一个基准最多只计一次，所以一份报告反复提到某个基准，不会抬高这个基准的排名。项目把\"卡片数\"和\"机构数\"分开公布。卡片数是引用该基准的文档数量，机构数是这些文档来自多少家不同的机构。两个数字一起看，就能分辨一个基准是被多家机构共同采用，还是主要由少数机构反复使用。\n\n目前项目收录了 10 家机构的 30 多份模型发布文档，跟踪 79 个以上的基准。排行榜列出每个基准的卡片数和机构数，并提供分数随时间变化的图。\n\n除了人工整理的部分，项目还有一条每天自动运行的采集流程。它从八个来源收集新的评测、数据集和数据质量相关工作：arXiv、OpenReview、Hugging Face、GitHub、Semantic Scholar、OpenAlex、Brave Search 和 Hacker News。收集到的结果先去重，再按一套公开的分类法归类。排名的各个组成部分都会列出来，读者可以看到一条结果为什么排在这个位置。\n\n项目以 MIT 协议开源，当前版本为 0.12.0，在 GitHub 上有 237 个星。星数变化图由项目自己生成，发布在一个单独的分支上，所以任何关于项目增长的说法，读者都可以自己核对。\n\n如果想了解近期模型发布中常被报告的评测有哪些，或者想追踪新出现的评测和数据集，可以从 Benchmark Radar 开始。"
+}

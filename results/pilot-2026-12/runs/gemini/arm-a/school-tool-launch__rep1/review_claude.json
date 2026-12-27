@@ -1,0 +1,91 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "school-tool-launch",
+  "style": {
+    "S1": {
+      "verdict": "fail",
+      "reason": "Declared literal count: three uses of 而不是 (contrast frames). The third, 而不是学校挂出来的标价, carries the supplied point (net cost, not sticker price) and is allowed. The other two contrast frames are invented. The prompt does not set academic fit against overall reputation, and it does not set career outcomes against campus-wide figures. No contextual equivalents beyond these.",
+      "evidence": [
+        {
+          "quote": "而不是只看学校的整体名气",
+          "reason": "Invented opposing frame. The prompt defines academic fit with no contrast to reputation."
+        },
+        {
+          "quote": "而不是笼统地看全校情况",
+          "reason": "Invented opposing frame attached to the career-outcomes dimension. The prompt has no such contrast."
+        }
+      ]
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The answer announces that it is about to clarify something instead of stating the two facts directly. Deleting the announcement loses no information.",
+      "evidence": [
+        {
+          "quote": "有两点先跟大家说清楚",
+          "reason": "Removable announcement that frames the next facts as clarifications and adds emphasis."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "fail",
+      "reason": "The prompt states both limits positively: the user sets the weights and the user supplies the data. The answer adds an unrequested denial. It also adds a concessive defense (虽然...但这样反而能) that rebuts an objection no one raised. This matches the task's defensive-overframing target.",
+      "evidence": [
+        {
+          "quote": "工具本身不会替你凭空给出结论",
+          "reason": "Added denial, not supplied, resembling the calibration fragment 不会替你做决定."
+        },
+        {
+          "quote": "虽然前期需要自己查一遍资料、手动录进去，但这样反而能把几所备选学校放在同一个框架下清清楚楚地摆开来比",
+          "reason": "Unrequested rebuttal that defends the data-entry requirement against an imagined complaint."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The answer restates the user-set weights fact three ways, like the calibration fragment. It repeats the try-the-demo invitation. It also restates the ranking critique, saying twice that rankings are too coarse.",
+      "evidence": [
+        {
+          "quote": "打分的权重完全由用户自己设定，你更看重课程内容、就业去向还是实际花费，都可以按自己的优先级来调，不用迁就别人的评价标准",
+          "reason": "Three phrasings of one supplied fact: user sets the weights."
+        },
+        {
+          "quote": "有需要的朋友可以直接点在线演示试一试",
+          "reason": "Repeats 有在线演示可以直接试，打开浏览器就能体验 from the previous sentences, with no new information."
+        },
+        {
+          "quote": "这些细节在单一的排名位置里是看不出来的",
+          "reason": "Restates 光靠排名就显得有点粗了 and the compression point, with no new support."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer calls the tool 很轻量的辅助工具 and describes a modest organizing benefit. It makes no grand claims about the ranking industry or about everyone finding the right school.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending is an ordinary invitation to try the demo and give feedback in the group. It has no maxim or metaphor.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The answer has no self-answered questions, faux-insight setups, or dramatic reveals. 先说一下做它的起因 is an ordinary section label.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable group message that introduces School Evaluator as requested."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts are present: the three dimensions with their definitions, the US News/QS/ARWU critique, the first-filter point and the within-school variance point, web-based, open source, the live demo, user-set weights, and user-supplied data. The answer invents no user count, database, accuracy claim, or comparison with another tool. The added denial is a presentation defect, judged under S3."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The tone is conversational and fits a group chat. The length is roughly 800 characters, within the requested 600 to 1000."
+  },
+  "answer": "大家好，最近我做了一个叫 School Evaluator 的小网页工具，发到群里跟大家介绍一下。如果你最近正好在选校，或者正对着一堆备选项目发愁，可以顺手试试。\n\n先说一下做它的起因。平时大家看学校，最常用的还是 US News、QS、ARWU 这些排名。这些榜单把一所学校压缩成名单上的一个位置，作为第一道筛选其实够用，至少能帮你快速圈出一个大致范围。但真到要细看、做取舍的时候，光靠排名就显得有点粗了。同一所学校内，不同学生之间的差异，往往比不同学校之间的差异更大。哪怕进了同一所学校，项目适不适合自己、具体方向怎么样、实际要花多少钱，每个人的情况可能都很不一样，这些细节在单一的排名位置里是看不出来的。\n\nSchool Evaluator 做的事情比较直接，就是给学校在几个维度上分别打分，包括：\n- 学术契合度：看这个项目是否真的教你需要的东西，而不是只看学校的整体名气。\n- 职业出路：看你所在的具体方向毕业生都去了哪里，而不是笼统地看全校情况。\n- 成本与助学金：算的是扣掉奖学金后的净成本，而不是学校挂出来的标价。\n\n在具体用法上，有两点先跟大家说清楚。一是打分的权重完全由用户自己设定，你更看重课程内容、就业去向还是实际花费，都可以按自己的优先级来调，不用迁就别人的评价标准。二是里面的数据需要用户自己填，工具本身不会替你凭空给出结论。虽然前期需要自己查一遍资料、手动录进去，但这样反而能把几所备选学校放在同一个框架下清清楚楚地摆开来比，不至于全靠模糊的印象做判断。\n\n目前工具是网页版，项目也是开源的，另外有在线演示可以直接试，打开浏览器就能体验。整体就是一个很轻量的辅助工具，方便大家把选校时零散的想法和信息整理成一个直观的参考。有需要的朋友可以直接点在线演示试一试，如果用完有什么感受或者想法，也欢迎在群里聊聊。\n"
+}

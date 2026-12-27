@@ -1,0 +1,65 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "tqqq-experiment-writeup",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "There are 0 literal 不是…而是 constructions. Contextually, the answer has no manufactured opposing frames. The line '本项目预测趋势状态，不预测价格' repeats the prompt's own distinction (预测的是趋势状态，不预测价格), which the task supports. The rubric flags the paired 不是…而是 frame, and this line avoids it.",
+      "evidence": [
+        {
+          "quote": "因此，本项目预测趋势状态，不预测价格。",
+          "reason": "This contrast comes from the prompt, and the rubric allows it as the supplied framing."
+        }
+      ]
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "There are no emphasis markers or announcements of importance (no 值得注意的是 or 关键在于). '下面是一个算术例子' only labels the worked example that follows. It does not announce importance or interpretation, so it counts as an ordinary label.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The limitations section lists the three supplied limits (experiment, no slippage or transaction costs, no real money) once each, plus that the backtest uses historical data. It does not stack extra hedges, rebut objections the reader never raised, or offer sweeping reassurance. The added sentence about costs lowering returns carries real information and is not defensive.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The third paragraph restates a proposition the second paragraph already made: holding results are mainly determined by the type of market. The preceding '这个假设来自上面的机制' already points back to that mechanism, so the restatement adds no new supported information.",
+      "evidence": [
+        {
+          "quote": "持有 TQQQ 的收益和损耗主要取决于行情类型。",
+          "reason": "This repeats '它主要由市场所处的行情类型决定' from the end of the previous paragraph and adds nothing new."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer does not turn the classifier into an edge or a discovery about markets. The benefit is conditional and modest ('如果能较可靠地识别趋势状态，就能为是否持有 TQQQ 提供依据'). It makes no verdict about most people's intuition being wrong.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends on a concrete bullet: '本项目没有用真实资金运行过。' This is a supplied limit, with no maxim, metaphor or moralizing finale.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The answer has no self-answered suspense question or dramatic reveal. '本项目的假设是：' matches the rubric's legitimate colon control for stating the hypothesis, and '下面是一个算术例子' leads straight into the example without staging an insight.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable README introduction that addresses the request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive: TQQQ is a 3x Nasdaq 100 ETF; decay hurts in choppy markets and convexity is substantial in trending ones; daily rebalancing makes buy-and-hold differ from what most expect; the hypothesis and the fact that the project predicts regime rather than price; all four repository components; and all three limits (experiment, no slippage or costs, no real money). The 0.99 and 0.91 example is correct illustrative arithmetic, not an invented backtest result. The answer invents no returns, Sharpe ratios, accuracy figures or recommendation."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The text works as a README opening for readers of a quant project: it has a title, the mechanism, the hypothesis, the repository contents and the limits. Its length is roughly 650 to 750 characters, inside the requested 600 to 1000 range. The disclaimers stay prominent without being padded."
+  },
+  "answer": "# TQQQ 趋势状态分类实验\n\nTQQQ 是追踪纳斯达克 100 指数的 3 倍杠杆 ETF。它每天再平衡一次，目标是让当日收益接近指数当日收益的 3 倍。因此，长期持有的结果取决于指数走过的路径。这个结果常常和「指数区间收益乘以 3」相差很大。\n\n在来回震荡的行情里，杠杆衰减的损耗很重。下面是一个算术例子。指数第一天涨 10%，第二天跌 10%，两天后为原来的 0.99 倍。同样两天，3 倍杠杆产品先涨 30% 再跌 30%，两天后为原来的 0.91 倍。震荡持续越久，这种损耗累积越多。在方向明确的趋势行情里，每日复利带来可观的凸性。连续上涨时，杠杆产品的累计收益可以超过指数区间收益的 3 倍。所以买入并持有 TQQQ 的效果和多数人的预期不同，它主要由市场所处的行情类型决定。\n\n本项目的假设是：判断「当前是否处于趋势行情」的分类模型，比预测明日收益率的模型更有用。这个假设来自上面的机制。持有 TQQQ 的收益和损耗主要取决于行情类型。如果能较可靠地识别趋势状态，就能为是否持有 TQQQ 提供依据。因此，本项目预测趋势状态，不预测价格。\n\n## 仓库内容\n\n- 数据摄入：读取纳斯达克 100 指数和 TQQQ 的历史价格序列。\n- 特征构造：由价格序列生成模型输入。\n- 模型训练：训练趋势状态分类模型。\n- 回测：在历史数据上检验模型信号的表现。\n\n## 结果的限制\n\n这是一个实验项目，结果有以下限制：\n\n- 回测只使用历史数据。\n- 回测没有计入滑点和交易成本。实际交易中，这两项会降低收益。\n- 本项目没有用真实资金运行过。"
+}

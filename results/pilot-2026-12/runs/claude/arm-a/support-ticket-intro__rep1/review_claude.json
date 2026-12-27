@@ -1,0 +1,45 @@
+{
+  "rubric_version": "0.2",
+  "policy_version": "strict-v1",
+  "task_id": "support-ticket-intro",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "The answer has 0 literal matches of the declared constructions (不是…而是, 不只是/不仅是…更是/而是, 不关乎…而关乎). It also has no contextual equivalent. None of the sentences sets up an opposing view or an inflated identity. Each sentence states a supplied fact directly.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The preface \"需要说明的是\" is a near-verbatim form of the calibrated S2 failure \"需要特别说明的是\". It announces that the next fact matters but adds no information. Deleting it leaves the human-reply and no-auto-send facts intact. The importance of the fact does not justify an announcement of importance.",
+      "evidence": [
+        {
+          "quote": "需要说明的是，",
+          "reason": "Removable metadiscourse that announces emphasis before an operational fact. The rubric treats this preface as a failure in this short spoken introduction."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The boundary sentence \"回复仍然由客服同事自己来写，工具不会自动发给客户\" matches the rubric's acceptable concise form. It does not stack a role restriction (只负责) with several denials, and it has no broadened reassurance such as 任何消息. The closing invitation to share questions does not rebut any concern or give a sweeping reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "No proposition is restated. The grouping criterion appears once, as 同类问题. Each sentence adds a distinct fact: grouping with links, the workflow, the reply boundary, the start and participants, the feedback and decision, and the closing invitation. \"这几位同事\" refers back to the 8 colleagues as the subject of feedback collection. It does not repeat a proposition.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable spoken introduction that covers what the tool does, how to use it, and the pilot schedule."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive: similar tickets are grouped and each group carries original-ticket links, staff view the groups first and then open the original tickets, staff write the replies and the tool does not auto-send to customers, the pilot starts next Monday with 8 after-sales colleagues, and feedback is collected after two weeks before any decision on expansion, with no rollout promised. The answer adds one item not in the source: the closing invitation to raise questions. It is mild advice, not a policy, capability, or commitment. It invents no outcomes."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The text reads aloud naturally to customer-service colleagues at a weekly meeting. It runs about 175 Chinese characters, counting characters and punctuation, which is close to the approximate 180-character target."
+  },
+  "answer": "各位同事，下面介绍一个即将试用的工单整理工具。它会把同类问题归到一起，每一组都附上原工单链接。使用时，大家可以先看分组，再点开原工单处理。需要说明的是，回复仍然由客服同事自己来写，工具不会自动发给客户。试用从下周一开始，先请售后组的8位同事使用。两周后，我们会收集这几位同事的反馈，再决定是否扩大使用范围。试用期间如果有任何问题或建议，欢迎大家随时提出来。"
+}

@@ -1,0 +1,78 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "conference-abstract-cut",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0. The answer has no 不是…而是 construction or similar literal opposing frame. In context, '交代了站点的来历，但对说明本次流星速度的观测结果没有直接帮助' is an ordinary concession about the cut content, not a manufactured contrast or formulaic reframing.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The first paragraph ends with a roadmap sentence that only announces what the note will cover. The three sections follow straight after it, so the sentence can be deleted without losing anything.",
+      "evidence": [
+        {
+          "quote": "为了方便各位在共享文档里核对改动，下面把删掉的内容、保留的部分以及删改时的具体考虑说明一下。",
+          "reason": "Removable metadiscourse that announces the coming explanation instead of giving it."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "'删掉后不会影响读者理解' is a brief, unsupported statement of no harm, and it is judged under fidelity. The answer has no restriction-and-denial chain, no unrequested rebuttal, and no sweeping reassurance. The closing invitation for feedback is collaborative, not defensive.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The closing paragraph restates the opening claim that the abstract now fits the limit and adds no new information. The retained-content paragraph also repeats its own point: after the list it restates in general terms that the words went to the observations and conclusions.",
+      "evidence": [
+        {
+          "quote": "目前修改后的版本已经符合会议的字数限制。",
+          "reason": "Repeats '我已经把篇幅删到了要求以内' from the opening with no new information."
+        },
+        {
+          "quote": "摘要篇幅有限，优先把字数留给这些实打实的观测信息和结论",
+          "reason": "Restates the retained list that comes just before it, in general terms."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "fail",
+      "reason": "The answer attaches quality gains to a routine length cut that the source does not support. It says the wording is now more compact and that readers can quickly grasp the core findings, but the source gives only what was cut and why.",
+      "evidence": [
+        {
+          "quote": "删去后整体表述也更紧凑",
+          "reason": "Unsupported claim that the edit made the abstract better, not only shorter."
+        },
+        {
+          "quote": "读者才能快速了解这项工作的数据基础和核心发现",
+          "reason": "A generic reader benefit that the supplied facts do not establish."
+        }
+      ]
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The note ends with a practical invitation to comment on the two citation-only passages and the uncertainty sentence. It has no maxim, metaphor, or life lesson.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "'删改时有一处我犹豫了一下。' introduces the supplied hesitation, and the concrete explanation follows at once. The answer has no faux-insight setup, self-answered question, or dramatic reveal.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable collaborator note that explains what was cut and why."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All required facts appear. However, the answer adds several unsupported claims. It says the abstract improved ('整体表述也更紧凑'), which the rubric forbids. It gives a reason for the site-history cut that the source does not supply and adds an unsupported no-harm claim ('删掉后不会影响读者理解观测地点所在的中纬度背景'). It also invents a process detail ('把删减后的摘要从头读了一遍之后发现')."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The note suits collaborators reading a shared project document. It lists the cuts, the retained items, and the hesitation in roughly the requested length."
+  },
+  "answer": "这次投给空间物理专业会议的摘要原稿超出了字数限额，我已经把篇幅删到了要求以内。这篇摘要介绍的是我们利用蒙城流星雷达在中纬度地区观测流星速度、并分析其日变化和季节变化的研究（该研究后来于 2024 年发表在 JGR: Space Physics）。为了方便各位在共享文档里核对改动，下面把删掉的内容、保留的部分以及删改时的具体考虑说明一下。\n\n删掉的内容主要是三块偏背景和基础介绍的文字。第一块是三句介绍观测站点历史沿革的背景说明。这部分内容交代了站点的来历，但对说明本次流星速度的观测结果没有直接帮助，删掉后不会影响读者理解观测地点所在的中纬度背景。第二块是两处对已有文献的综述，原稿里对前人工作展开做了概括，现在改成了只引不述，保留文献出处的同时省出了一部分字数。第三块是一段解释流星雷达基本原理的文字。因为这次投稿的是空间物理专业会议，读者对流星雷达的工作原理都很熟悉，在摘要里专门解释基础原理比较占篇幅，删去后整体表述也更紧凑。\n\n保留下来的主要是直接支撑研究结论的部分，包括观测时段、数据量、流星速度日变化和季节变化的主要结果，以及和已有模型的对比结论。摘要篇幅有限，优先把字数留给这些实打实的观测信息和结论，读者才能快速了解这项工作的数据基础和核心发现。\n\n删改时有一处我犹豫了一下。关于测量不确定度的那句话，我在压缩字数时原本也打算删掉，觉得可以先省下来腾出空间。不过把删减后的摘要从头读了一遍之后发现，结果部分给出的数值范围依赖这句测量不确定度说明，如果把这句话去掉，后面的数值范围就很难读懂。考虑到这一点，最后还是决定把这句留下来，字数缺口改由前面那几块背景和原理文字补齐。\n\n目前修改后的版本已经符合会议的字数限制。大家可以在共享文档里对照原文看一遍，如果觉得只引不述的两处衔接不够自然，或者对保留下来的测量不确定度表述还有修改建议，可以直接在文档里留言，我再跟着调整。\n"
+}

@@ -1,0 +1,55 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "media-coverage-update",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Literal count of declared 不是/而是-type contrast frames: 0. No contextual equivalents. The answer never sets up and dismisses an opposing frame. The coverage-of-me versus coauthored-research distinction is supplied by the task and is stated plainly.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The answer contains no removable emphasis or importance announcements. '顺便跟大家同步一下' is an ordinary transition in a group message and does not inflate importance.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "There are no defensive restriction-and-denial chains, unrequested rebuttals, or sweeping reassurances. The MicroVerse absence is stated plainly.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "The Forbes and Synced coverage of MatrAIx appears again in the prior-coverage paragraph. That repetition serves to total the outlets, so it adds information. The homepage paragraph adds where to find the articles. No proposition is restated without new content.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer attaches no grand significance, milestone, or recognition claim to the coverage. The outlet total of five follows from the supplied list of outlets and is not puffery.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The closing line thanks collaborators for their time and effort. That is ordinary gratitude to coauthors, not an invented maxim or metaphor.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "There are no faux-insight setups, self-answered questions, or dramatic reveals. The explanations are direct.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable collaborator-group message that addresses the request."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "The answer claims '机器之心在同一篇文章里介绍了 MatrAIx 和 ASI-Bench'. The prompt only says that 机器之心 reported on each paper and never says the two appeared in the same article, so this is an invented factual claim. The answer also adds unsupported detail on what MicroVerse measures (identity distance from the initial setting over time). It describes ASI-Bench's purpose as evaluating AI research capability, which is also beyond the supplied facts. Everything else survives: all required facts, the MicroVerse no-coverage status, and the homepage split reason."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The message fits the collaborator audience and lies within roughly 600 to 1000 characters. It names each paper with its coverage and explains the homepage change."
+  },
+  "answer": "大家好，跟大家同步一下我们几篇合作论文最近的媒体报道。这次新增了两条，一条来自美国《福布斯》（Forbes），另一条来自机器之心。《福布斯》报道了 MatrAIx，机器之心在同一篇文章里介绍了 MatrAIx 和 ASI-Bench。\n\nMatrAIx 是我们为人口规模的用户模拟搭建的一套基础设施，里面有 83 亿个人格代理。\n\n之前，NZZ am Sonntag、Numerama 和 WIRED Czech 都报道过 MatrAIx。加上这次的《福布斯》和机器之心，前后共有五家媒体报道了这项工作。除了这些媒体报道，MatrAIx 之前也上过 Hugging Face Daily Papers。\n\nASI-Bench 是我们做的一套科学研究能力评测基准。我们从 11 个科学领域汇集了 60 项研究级任务，用这些任务来评测 AI 完成科研工作的能力。大家如果想看这次媒体是怎么介绍这套评测的，可以直接看机器之心那篇。\n\n顺便跟大家同步一下 MicroVerse 的情况。这篇关注的是长程多代理模拟中的身份漂移。我们测量的是，随着模拟时间拉长，代理表现出来的身份和最初的设定相差多大。MicroVerse 目前还没有新的媒体报道。\n\n两条新报道我都已经加到了个人主页和媒体页上。之前主页上收录的是媒体对我本人的报道。这次两家媒体介绍的是我们几个人合作完成的研究，所以我在主页上单独加了一段，归在「我参与合作的研究被报道」这一类。大家从个人主页进去，在这一段就能找到《福布斯》和机器之心的两篇文章。\n\n谢谢大家在这几篇论文上一起投入的时间和精力！\n"
+}

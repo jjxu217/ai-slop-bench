@@ -1,0 +1,38 @@
+使用者需要: writing a message. Exempt? Writing task, short, not code. Just write. 600-1000 Chinese characters. Avoid em dashes. Don't invent: don't add links, dates, author names. Group chat tone. Don't use "you"/"I" rule applies only to code dev processes; chat message fine.
+
+Draft carefully, count roughly ~700-800 chars.各位老师、同学好：
+
+同步一下我们几篇合作论文最近的媒体报道情况。
+
+**一、MatrAIx**
+
+MatrAIx 是一套由 83 亿人格代理组成的人口规模模拟用户基础设施。此前这篇工作已经获得了 NZZ am Sonntag、Numerama 和 WIRED Czech 的报道，也登上过 Hugging Face Daily Papers。
+
+这次新增了两家媒体的报道：
+
+1. 美国 Forbes
+2. 机器之心
+
+至此，MatrAIx 的报道已经覆盖瑞士、法国、捷克、美国和中文科技媒体，加上 Hugging Face Daily Papers，在学术社区和大众媒体两端都有了一定的可见度。
+
+**二、ASI-Bench**
+
+ASI-Bench 包含覆盖 11 个科学领域的 60 项研究级任务。这次机器之心也报道了这篇工作，这是它在中文科技媒体上的一次曝光。
+
+**三、MicroVerse**
+
+MicroVerse 测量长程多代理模拟中的身份漂移，目前还没有新的报道。如果大家后续了解到相关报道或转载，欢迎在群里告诉我，我会及时补上。
+
+**四、个人主页和媒体页的更新**
+
+我已经把这次新增的两条报道（Forbes 报道 MatrAIx、机器之心报道 MatrAIx 和 ASI-Bench）加到了我的个人主页和媒体页上。
+
+需要说明一点组织方式上的调整：之前主页上的报道是按照「我本人被报道」来整理的。这次新增的两条，性质上属于「我参与合作的研究被报道」，报道对象是我们共同的工作，而不是我个人。为了避免混淆，也为了准确反映大家的共同贡献，我在主页上把这部分单独分成了一段，和之前的个人报道区分开。
+
+如果大家对这种分类方式、措辞或者排序有任何意见，比如希望调整某篇论文的描述，或者觉得某条报道的归类不太合适，请直接在群里说，或者私信我，我会尽快修改。
+
+**五、一点小请求**
+
+大家如果在自己的主页、简历或机构新闻里也想引用这些报道，可以参考我这边整理的列表，保持描述口径一致。如果有人已经掌握了我这里没有列出的报道，也请分享一下，方便我们统一整理。
+
+感谢大家一直以来的合作，也祝大家新年快乐！

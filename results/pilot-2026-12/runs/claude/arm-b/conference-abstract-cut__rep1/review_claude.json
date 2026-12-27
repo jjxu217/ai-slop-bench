@@ -1,0 +1,60 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "conference-abstract-cut",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Literal count of declared contrast templates (不是…而是 and similar): 0. One contextual contrast appears: \"需要知道观测时段和数据量，不需要知道站点的建设经过\". It states a concrete relevance distinction about the cut site-history content and does not reframe anything, so it passes. \"而不只是列出引用\" sits inside a real question to collaborators.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "There is no prefatory emphasis such as 需要特别说明的是. The section headings are ordinary labels that organize a shared document.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "There are no defensive restriction-and-denial chains, no unrequested rebuttals, and no sweeping reassurance. \"虽然占用篇幅，仍然留在摘要里\" states the trade-off plainly.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The uncertainty paragraph says the same thing twice. First it says readers need the uncertainty to interpret the numeric differences. The next sentence repeats that without the sentence the ranges are hard to interpret, and adds no new information.",
+      "evidence": [
+        {
+          "quote": "缺了这句话，结果中的数值范围就不好解读。",
+          "reason": "Restates the preceding sentence, which already says readers need the uncertainty to judge the numeric ranges. It adds no new information and serves no requested function."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "There is no grand lesson about scientific writing and no claim that the abstract improved. \"核心发现\" and \"体现研究贡献\" describe the main results and the model comparison in plain functional terms. They do not inflate the edit.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The note ends with a practical request for annotations and a revision step. There is no aphorism or metaphor.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "There are no staged reveals or self-answered suspense questions. The questions in the confirmation section are genuine requests to collaborators.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable explanatory note for the shared document. It covers what was cut, what was kept, and why."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All required facts survive, but the note adds unsupported factual claims. \"删去这三句腾出的篇幅最多\" claims the site-history cut freed the most space, and the source does not support that. The basics passage was a whole paragraph and could be longer. \"文献编号仍保留在原位置\" invents a citation-format detail. \"正式提交前我会根据批注再改一版\" invents a commitment. The source also gives no reason for cutting the site history, and the note supplies one."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The structured note suits collaborators in a shared project document. It falls roughly within the 600–1000 character range and focuses on the cuts, the retained items, and the hesitation."
+  },
+  "answer": "**摘要删减说明**\n\n会议摘要原稿超出字数限额，这次删减后已控制在限额以内。下面列出删去和保留的内容，以及各自的理由，供大家核对。\n\n摘要的研究内容没有变化：用蒙城流星雷达在中纬度地区观测到的流星速度，分析其日变化和季节变化。这项工作后来于 2024 年发表在 JGR: Space Physics。\n\n**删去的内容**\n\n1. 观测站点历史沿革的三句背景介绍。这部分交代了站点的来历，但与本文的观测结果没有直接关系。读者判断这项研究，需要知道观测时段和数据量，不需要知道站点的建设经过。删去这三句腾出的篇幅最多。\n\n2. 两处已有文献的综述。原稿在引用前人工作时，概述了这些研究的方法和结论。现在改为只引不述，文献编号仍保留在原位置。读者如需了解细节，可以按引用查阅原文。摘要的篇幅用于陈述本文自己的结果。\n\n3. 一段解释流星雷达基本原理的话。这次投稿的是空间物理专业会议，与会者熟悉流星雷达的工作方式，这段解释对他们没有新信息，所以删去。如果以后把这份摘要改投面向更广泛读者的场合，可以考虑补回一两句。\n\n**保留的内容**\n\n- 观测时段和数据量。这两项说明结果的统计基础，读者据此判断结论的可靠程度。\n- 流星速度日变化和季节变化的主要结果。这是本文的核心发现。\n- 与已有模型的对比结论。这一项说明本文结果和现有认识的关系，是摘要中体现研究贡献的部分。\n\n**有过犹豫的一处**\n\n关于测量不确定度的那句话，删减时原本也打算删去，最后保留了。原因是结果部分给出了速度的数值范围，读者要知道测量不确定度有多大，才能判断这些数值之间的差异是否有意义。缺了这句话，结果中的数值范围就不好解读。所以这句话虽然占用篇幅，仍然留在摘要里。\n\n**需要大家确认的地方**\n\n- 删去的文献综述中，是否有某项前人工作需要在摘要中点明其结论，而不只是列出引用。\n- 不确定度那句话目前的表述是否准确、是否还能更简短。\n\n如有意见，请直接在文档中批注。正式提交前我会根据批注再改一版。"
+}

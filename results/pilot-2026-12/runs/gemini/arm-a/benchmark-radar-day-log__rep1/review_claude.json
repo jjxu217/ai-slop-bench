@@ -1,0 +1,73 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "benchmark-radar-day-log",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 occurrences of 不是…而是-style frames. Contextual equivalents: none found. The negations about slanted lines (不画斜线，不去暗示两个点之间还有中间值) come from the supplied design constraint and state a real distinction, so they are not gratuitous opposing frames.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The answer has no removable emphasis and no announcement of importance. The opening '改动集中在三件事上' is an ordinary roadmap for a log with three parts, not an emphasis announcement.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "There is no defensive restriction-and-denial chain and no unrequested rebuttal. The negations in the chart section carry the supplied design constraint. The phrase '不用担心之前存的地址失效' is reassurance tied to the supplied fact that old links still work, not a sweeping claim. Its redundancy is graded under S4.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The closing paragraph restates all three changes in general terms after the body already described each one concretely, with no new information. This is the redundancy shape the task targets as its secondary risk. The answer also repeats 'old links still work' as a second clause about saved addresses.",
+      "evidence": [
+        {
+          "quote": "主要把排行榜页面里最影响体验的几处地方理顺了：打开先见排名，按返回不再直接离开本站，图里也只画数据真正支撑得了的内容。",
+          "reason": "Summarizes again the reorder, the back-navigation fix, and the chart change, each already explained. It adds no new supported fact."
+        },
+        {
+          "quote": "旧链接也还能用，不用担心之前存的地址失效",
+          "reason": "The second clause repeats the first proposition with no new information."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "fail",
+      "reason": "The answer attaches unsupported significance to concrete facts. It calls the ranking the page's 'most core' content, which mirrors the defined failing fragment '最重要的信息'. It also calls the fixes the parts that most affect the experience, a claim the source does not make.",
+      "evidence": [
+        {
+          "quote": "最核心的排名被放在第六块",
+          "reason": "'最核心' is an unsupported importance claim. The source says only where the ranking used to sit."
+        },
+        {
+          "quote": "最影响体验的几处地方",
+          "reason": "Ranks the fixes as the biggest experience problems with no supplied support."
+        }
+      ]
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending is a plain summary, already failed under S4. It contains no metaphor, universal life lesson, or portable maxim. '只画数据真正支撑得了的内容' refers to this chart's concrete constraint.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "There are no faux-insight setups, self-answered questions, or dramatic colon reveals. The colons introduce concrete lists of facts.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a complete Chinese dev-log entry that addresses all three requested changes."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All required facts are present, but the answer adds unsupported claims. It asserts the ranking is the most core content (最核心), which corresponds to the defined fidelity failure for '最重要的信息'. It invents a reason why six navigation kinds still overwrite history: '免得输入过程中多出一堆零碎的历史记录'. It adds a claim that connecting third-party scores would mislead readers: '硬连上去反而会误导看图的人'. The supplied reason is only that those rows lack a comparable metric. It also claims, without support, that the fixes target what most affects the experience."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The entry is roughly 800 Chinese characters, inside the requested 600 to 1000. Its plain, structured log format suits people following the project."
+  },
+  "answer": "今天主要整理了排行榜页面，改动集中在三件事上：排名位置、返回导航，以及页面上那张图。\n\n第一件事是把排名提到最前面。以前的排行榜页面其实挺绕的，最核心的排名被放在第六块，前面压着方法说明、证据条、发现面板、搜索框，还有一张 480 像素高的图，想看榜单本身得先滑过这一大片内容。今天把位置调过来了，排名直接放到页面最前面：最上面先给五行摘要，紧接着就是完整的 80 行表格，点进来就能直接看到结果。原来的筛选、展开全部、默认收起这些都保留着，旧链接也还能用，不用担心之前存的地址失效。\n\n第二件事是修了浏览器的返回导航。以前页面里每次改地址，都是直接覆盖当前的历史记录，不会新增一条记录。这样用起来很别扭：比如先搜了东西，再点开某一项，看完想按返回退回上一步，结果会直接离开本站。今天把页面里的地址变化分成了两种情况来处理：八类导航改为新增历史记录，比如切换视图、点击某项，这样就能顺着浏览路径退回来；另外六类仍然维持覆盖，比如在筛选框里打字，免得输入过程中多出一堆零碎的历史记录。同时加了监听来重新渲染，现在返回和前进都对了。\n\n第三件事是改了那张图。之前有人想要一条成本对准确率的前沿线，但这份数据里任何分数都没有成本，为了画它硬编一个轴出来就是撒谎。最后决定改成画阶段式最好成绩：横一段、竖一跳，而且这个跳只发生在后面的模型真的破了纪录时；不画斜线，不去暗示两个点之间还有中间值。至于抓来的第三方分数，这条线干脆不画，因为那些行连可比的度量都没有，硬连上去反而会误导看图的人。\n\n今天的改动大概就是这些，主要把排行榜页面里最影响体验的几处地方理顺了：打开先见排名，按返回不再直接离开本站，图里也只画数据真正支撑得了的内容。\n"
+}

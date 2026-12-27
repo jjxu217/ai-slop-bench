@@ -1,0 +1,65 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "tqqq-experiment-writeup",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 (there is no 不是…而是 or 'not X but Y' pair). Contextual equivalents: 0. The line '模型预测的是当前的趋势状态，不预测价格' repeats the user's own framing (预测趋势状态，不预测价格) and does not build a contrast.",
+      "evidence": [
+        {
+          "quote": "模型预测的是当前的趋势状态，不预测价格",
+          "reason": "This framing comes from the prompt. It is not a contrast added by the writer."
+        }
+      ]
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "No emphasis or interpretation announcements such as 值得注意的是 or 关键在于. Each sentence states a fact or a calculation step.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The three supplied limits are stated once, in two short sentences in the closing paragraph. No extra hedges, no investment-advice disclaimer, and no reassurance are added.",
+      "evidence": [
+        {
+          "quote": "回测仅使用历史数据，未计入滑点和交易成本。我没有用真实资金交易过这套策略。",
+          "reason": "These are the supplied limits, stated compactly. This is not a defensive chain."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "The rebalancing explanation, the choppy-market example, the trending-market example, and the comparison of the two each add different information. The comparison adds a point that is not stated elsewhere: the same first-day return can lead to different outcomes.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "No claims of edge, discovery, or market insight. The hypothesis is hedged with 可能, and the convexity claim rests on the arithmetic shown.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends with the plain disclaimer about the backtest and real money. There is no maxim or metaphor at the end.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "No self-answered questions, colon reveals, or faux-insight setups. The worked examples are introduced with plain 假设 and 如果 phrasing.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable Chinese README introduction for the described project."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts are present: the 3x Nasdaq 100 ETF, decay in choppy markets and convexity in trends, daily rebalancing making multi-day returns differ from 3x the index, the regime-vs-return hypothesis with regime (not price) as the prediction target, the repository contents, and all three limits (an experiment, no slippage or costs in the backtest, no real money). The numerical examples are correct hypothetical arithmetic (94.55, -5.45%, 169, 69% vs 63%). They do not report strategy results, and the answer gives no performance figures or recommendation."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer is roughly 750 Chinese characters, within the requested 600–1000. It fits a README opening: it states the project and its hypothesis first, explains the mechanism with examples, then gives the repository contents and the limits."
+  },
+  "answer": "这个项目用纳斯达克 100 指数和 TQQQ 的历史价格做了一个量化实验，检验一个假设：对 TQQQ 的持有决策来说，判断市场当前是否处于趋势行情，可能比预测明天的收益率更有用。项目把这个判断作为分类任务，模型预测的是当前的趋势状态，不预测价格。\n\nTQQQ 是一只跟踪纳斯达克 100 指数的 3 倍杠杆 ETF，目标是让单日收益率达到指数当日收益率的 3 倍。为了维持这个杠杆倍数，基金每天都会再平衡。指数上涨后，基金净值增加，下一天的涨跌作用在更大的本金上。指数下跌后，基金净值减少，下一天计算收益的本金也随之缩小。持有多天时，要把每天的收益逐日复合，直接把指数的区间收益率乘以 3，通常算不出同期持有 TQQQ 的回报。\n\n假设指数从 100 点涨到 110 点，第二天又跌回 100 点。第一天指数上涨 10%，第二天下跌约 9.09%。如果每天都恰好达到 3 倍的目标，初始净值为 100 的 TQQQ 第一天会涨到 130，第二天再从 130 下跌约 27.27%，最后只剩约 94.55。指数回到了起点，持有 TQQQ 却亏了约 5.45%。行情反复震荡时，这种杠杆衰减会不断累积。\n\n如果指数连续两天各涨 10%，两天累计上涨 21%。按同样的假设，TQQQ 连续两天各涨 30%，净值会从 100 涨到 130，再涨到 169，累计上涨 69%，超过指数累计涨幅的 3 倍（63%）。持续上涨时，前一天的盈利也参与了第二天的上涨，复利带来的凸性就体现在这部分额外收益上。\n\n这两种情形中，第一天的涨幅完全相同，继续持有的结果却相差很大。即使准确预测了第一天的收益率，也无法据此判断这轮上涨能否延续。\n\n仓库包含从读入纳斯达克 100 指数和 TQQQ 的历史价格序列、构造特征、训练分类模型到运行回测的代码。回测仅使用历史数据，未计入滑点和交易成本。我没有用真实资金交易过这套策略。\n"
+}

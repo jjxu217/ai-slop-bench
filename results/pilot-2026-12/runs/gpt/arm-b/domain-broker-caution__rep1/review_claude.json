@@ -1,0 +1,55 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "domain-broker-caution",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0. The answer has no contextual equivalents either: no 'not X but Y' reframing and no manufactured contrast. Its distinctions, such as seller quotes versus buyer willingness and seller material versus news reports, come from the task.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The answer contains no removable emphasis and no announcements of importance or interpretation. Each sentence reports a finding or gives a step.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The answer does not chain restrictions and denials or offer sweeping reassurance. The verification caveat ('没能从别的来源核实') states the sourcing limit once. It is not a defensive rebuttal.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "'有新闻报道可查' repeats '据新闻报道', but the sentence adds the comparison of reliability that the task requires. The answer does not otherwise repeat a proposition without new information.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer makes no grand claim about the domain market or about scarcity. It does not inflate the meaning of any fact.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends with concrete next steps. It has no aphorism, metaphor or moral finale.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "'至于价格' is an ordinary transition label. The answer has no faux-insight setup, self-answered question or dramatic reveal.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable reply to the friend about the domain, written as requested."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All of the supplied facts are present, including the distinction in reliability between the seller's material and the news report, and the writer's lack of buying experience. However, the answer gives purchase advice that the rubric forbids. It opens with '按你现在看到的报价，我会先等等', which recommends waiting rather than buying at the asking price. It closes with '我建议先请经纪人……再决定要不要出价'. It also invents a user-testing procedure. A writer who has never bought a domain is not positioned to give these recommendations, and the rubric bars a recommendation to buy or not buy."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer suits a friend as its audience and falls within the 600 to 1000 character range. It reports what was found and does not appraise the domain's value. The recommendation overreach is judged under fidelity."
+  },
+  "answer": "我查了一圈。按你现在看到的报价，我会先等等。这个域名目前挂在一家经纪商手上，一口价是 250 万美元，大概从 150 万美元起谈。这两个数字说的都是卖方的报价，目前还看不出买家愿意出到多少。\n\n我看了经纪商的推销页。页面上说，看到这个字母，很容易想到某个知名品牌。这个联想对你有没有用，得看你打算拿它做什么。如果是给自己的产品用，我会找几个可能用你产品的人，给他们看一眼这个域名，听听他们先想到什么。要是大家记住了那个知名品牌，回头却想不起你的产品叫什么，那这层联想对你能有多大帮助，我会打个问号。\n\n我也看了同一批单字母 .ai 域名现在都在做什么。有几个确实已经用来做产品了，比如 c.ai，打开就是 Character.AI。也有几个看起来是空的。其中一个我没查到 DNS 记录，也没找到网站，连持有人是谁都查不到。另一个能打开，页面却几乎是空白的。注册记录显示，它是 2017 年注册的，持有人信息有隐私保护。光看这些公开信息，我也说不准这两个域名的持有人有什么打算。\n\n至于价格，推销页上列了几个同类域名的成交价，供买家对照。我查到的出处是卖家自己的营销材料，这几个数字我没能从别的来源核实。另有一笔 7000 万美元的交易，据新闻报道，是另一个域名的经纪人在 2026 年 2 月撮合的。这笔交易有新闻报道可查，我会比卖家宣传页上的数字多信几分。不过，单凭另一笔交易的金额，还是很难判断你看中的这个域名值不值 150 万美元。\n\n我自己没买过域名，上面这些都是我在网上查到的公开信息。你要是真想谈，我建议先请经纪人把推销页上那几笔交易的域名、成交时间和能核实价格的出处发来。再挑一个你也愿意用的备选域名，看看两者差多少钱，想想多花这笔钱能给你的产品带来什么，再决定要不要出价。\n"
+}

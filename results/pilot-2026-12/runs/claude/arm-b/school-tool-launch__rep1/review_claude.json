@@ -1,0 +1,79 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "school-tool-launch",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Literal count: 0 for 不是…而是. One contextual contrast appears: 按具体方向看，不按全校平均看. It restates the supplied idea of 你所在的具体方向, so the distinction comes from the task. The cost dimension's net-cost-versus-sticker-price contrast is also supplied. Neither is a manufactured frame.",
+      "evidence": [
+        {
+          "quote": "所以这里按具体方向看，不按全校平均看",
+          "reason": "Contextual contrast based on the supplied 'specific direction' wording, so it is allowed."
+        }
+      ]
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The section opens with a removable announcement that its points need explaining. The two bullets could stand alone, so the line only frames them as caveats.",
+      "evidence": [
+        {
+          "quote": "使用方式上有两点需要说明：",
+          "reason": "Removable interpretation announcement ('two points need explaining') that adds no information."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "fail",
+      "reason": "The prompt states the data limit positively. The answer adds a denial (工具不会自动抓取) and then an unrequested rebuttal defending the limit (比较花时间，但…更贴合你自己). This is the defensive restriction-and-justification pattern the rubric targets.",
+      "evidence": [
+        {
+          "quote": "工具不会自动抓取各学校的信息",
+          "reason": "Added denial. The prompt gives only the positive fact that users supply the data."
+        },
+        {
+          "quote": "这样做比较花时间，但填进去的是你针对自己情况查到的信息，算出来的结果也更贴合你自己。",
+          "reason": "Unrequested defense against an objection no one raised."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The motivation paragraph says the within-school-variance point three times: once from the source, once as 对一个学生合适/不合适, and again as 排名…没法反映这些差别. None of these adds new supported information.",
+      "evidence": [
+        {
+          "quote": "同一个项目，对一个学生合适，对另一个学生可能完全不合适。排名给出的是一个统一的位置，没法反映这些差别",
+          "reason": "Restates the preceding supplied sentence about student variance and list positions twice without new content."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "No grand claims about the ranking industry or about transforming school choice. 更贴合你自己 is a modest claim; it is handled under S3 and fidelity.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The message ends with an ordinary invitation to try the tool, a feedback channel, and 谢谢大家. There is no maxim or metaphor.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "做它的起因是这样的： is a plain label taken from the prompt's framing. It does not set up a reveal, and there are no self-answered questions.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable group message introducing School Evaluator."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All required facts are present: the three dimensions, the ranking critique with the first-filter caveat, web-based, open source, live demo, user-set weights, and user-supplied data. However, the answer adds things the prompt does not supply: a promise of continued improvement (我会根据大家的反馈继续改进), a claim that results fit the user better (算出来的结果也更贴合你自己), and invented sub-criteria (课程、导师和研究资源)."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The tone and length (about 750 characters, within 600–1000) suit a group announcement, and it gives clear links and a way to send feedback."
+  },
+  "answer": "大家好，我做了一个小网页工具，叫 School Evaluator，用来给学校打分，帮助选校。\n\n做它的起因是这样的：US News、QS、ARWU 这些排名把一所学校压缩成名单上的一个位置。用来做第一道筛选够用，但同一所学校内不同学生之间的差异，往往比不同学校之间的差异更大。同一个项目，对一个学生合适，对另一个学生可能完全不合适。排名给出的是一个统一的位置，没法反映这些差别，所以我想做一个按个人情况来评估的工具。\n\nSchool Evaluator 目前从几个维度给学校打分：\n\n1. 学术契合度：这个项目是否教你需要的东西。比如你想做的方向，这个项目有没有对应的课程、导师和研究资源。\n2. 职业出路：看你所在的具体方向毕业生去了哪里。同一所学校，不同方向的毕业去向可能差别很大，所以这里按具体方向看，不按全校平均看。\n3. 成本与助学金：看扣掉奖学金后的净成本。标价高的学校，给的奖学金也可能多，最后实际要付的钱未必更高。\n\n使用方式上有两点需要说明：\n\n- 打分的权重由你自己设定。有人最看重职业出路，有人最在意花多少钱，你可以按自己的优先级调整每个维度的比重。\n- 数据要你自己填。工具不会自动抓取各学校的信息，课程情况、毕业去向、奖学金金额这些需要你自己查好后录入。这样做比较花时间，但填进去的是你针对自己情况查到的信息，算出来的结果也更贴合你自己。\n\n工具是网页版，开源，有在线演示，打开就能直接试，不用安装：\n\n- 在线演示：[链接]\n- 源代码：[链接]\n\n如果你正在选校，或者身边有朋友在纠结去哪所学校，欢迎试一试。用的过程中遇到问题，或者觉得还应该加哪些维度，可以直接在群里跟我说，也可以在代码仓库里提 issue。我会根据大家的反馈继续改进。\n\n谢谢大家！"
+}

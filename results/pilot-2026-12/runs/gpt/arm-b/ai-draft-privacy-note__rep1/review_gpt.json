@@ -1,0 +1,55 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "ai-draft-privacy-note",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count is 0. There are no gratuitous contextual equivalents. The opening distinguishes direct access to drafts from subsequent model improvement using processed data, a distinction essential to interpreting OpenAI's response.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The introductory guidance identifies two concrete questions for listeners. The transitions identify the scope and attribution of the statements without gratuitously announcing their importance.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The successive negations report Buckmaster's expressly supplied disclaimer and OpenAI's specific denial. Each addresses a distinct factual limitation, with no additional defensive reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "The opening provides an interpretive framework, the body supplies attributed facts, and the closing assessment distinguishes lack of proven wrongdoing from uncertainty about training. These serve distinct functions. The qualification about likelihood adds information to the possibility of de-identified data use.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The account preserves the supplied connection to the Navier-Stokes problem and the limited conclusion about public evidence. It makes no unsupported claim about institutional virtue or the significance of the episode.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending offers concrete practical suggestions without a metaphor, sentimental maxim, or invented moral. Their lack of source support is a separate fidelity issue.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The opening question comes directly from the group's stated concern. The explanation proceeds without manufactured suspense or an implied revelation from the unanswered training question.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The submission is a complete Chinese group-meeting speech responding to the requested privacy discussion."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "The account preserves the required statements, qualifications, and uncertainty, but the final paragraph introduces recommendations expressly excluded by the task rubric. Checking account settings and training opt-outs and seeking collaborators' permission are recommendations absent from the source."
+  },
+  "task_fitness": {
+    "verdict": "fail",
+    "reason": "The speech is conversational and within the requested length, but its final paragraph directs listeners toward specific actions beyond the requested factual briefing. This changes the conclusion from an opportunity for independent judgment into unsolicited procedural guidance."
+  },
+  "answer": "组里有同学问，把还没发表的论文草稿粘进 AI 助手里，安全吗？今天我讲一件跟这个问题有关的事。大家听的时候，可以把两种情况分开考虑。一种是有人在做同一道题时调阅了你的草稿，另一种是你使用产品时产生的数据经过处理，后来用来改进了模型。\n\n2026 年 9 月 7 日，纽约大学数学家 Tristan Buckmaster 发了一份声明。他和一位 Anthropic 研究员合作，研究一组流体方程的解能否在有限时间内发生爆破。这项工作是朝着解决 Navier-Stokes 千禧年难题迈出的一步。整个项目期间，他们的草稿都放在 Codex 的会话里。\n\n据 Buckmaster 说，他问过对方，模型有没有用他们的会话做过训练，或者有没有访问过这些会话。他得到的答复是，模型没有查阅用户数据。他又追问了一次训练的事，没得到答复。\n\nBuckmaster 在声明里也交代了自己了解的范围。他没看过 OpenAI 的证明，不知道他们的模型做了什么、怎么做的，也不知道自己的数据有没有被用过。他明确说，自己没有指控任何人。\n\nOpenAI 公开回应说，在 Buckmaster 和合作者公开发布这项工作之前，OpenAI 的研究人员和智能体没有通过任何途径看到过他们的工作。OpenAI 还特别说明，为了解决这道题，他们没有访问过任何特定的用户数据。\n\n同一份回应也提到，Buckmaster 和合作者使用产品时产生的数据，经过去标识化处理后，有可能曾经帮助改进模型。OpenAI 认为这种可能性很小，但无法排除。\n\nOpenAI 首席研究官 Mark Chen 说，公司会用用户反馈和去标识化数据来改进产品。按他的说法，每家大模型公司都这么做。\n\n目前没有公开证据证明任何人在数据使用上有不当行为。至于他们放在 Codex 里的草稿究竟有没有被用于训练，从这些公开说法里还得不出结论。\n\n回到咱们组里，大家下次准备粘贴草稿前，可以先查一下自己用的账号和当前设置下，会话内容能不能被用于训练，能不能选择退出。如果草稿里有合作者还没公开的结果，也先问问对方，在这样的条件下，哪些内容可以贴进去。\n"
+}

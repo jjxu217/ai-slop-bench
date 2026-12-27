@@ -1,0 +1,64 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "cv-number-fix",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count is 0: there is no 不是…而是 or similar construction. Contextual equivalents are also 0. The star-count sentence states the scope directly and does not set up an opposing frame.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The answer does not announce emphasis or interpretation. 最直观的感受是 introduces a concrete observation about this site, which is normal for a spoken update. 主要是 in the opening previews the content and is not an announcement of importance.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The answer has no restriction-and-denial chains, no unrequested rebuttals and no sweeping reassurance. The closing invitation to report problems is an ordinary request for feedback.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The last paragraph repeats points already made. Paragraph three says the merge avoids 改漏 in later updates. Paragraph four says the auto-rendered list removes manual entry and prevents the list from going stale again. The last paragraph says both again (合并了, 自动渲染, 维护省心, 出错少) and adds nothing new. Then 都已经改完了 repeats the completion that the whole update already reports.",
+      "evidence": [
+        {
+          "quote": "现在把重复小节合并了，发表列表也改成了自动渲染，后面维护起来能省不少心，出错的机会也会少一些。",
+          "reason": "Repeats the maintenance benefits from 以后更新也容易改漏 and 之后不用再手动一条条补录，也能避免列表再次过期 without new information."
+        },
+        {
+          "quote": "目前这些改动都已经改完了",
+          "reason": "Repeats that the changes are finished, which the answer has already reported item by item."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer does not turn the number cleanup into a claim about rigor, credibility or institutional virtue. The stated benefits, such as easier maintenance and fewer errors, are specific and follow from the changes.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends with a practical request to report remaining errors. There is no invented life lesson, metaphor or maxim. The observation about numbers typed by hand in several places refers to this site, so it is not a portable quotable.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The answer has no faux-insight setups, no self-answered questions and no dramatic reveals. The explanation is direct.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable meeting update that addresses the writing request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive: 1,197+ and 1,096+ plus another form, the 1,300+ value from the authoritative source used site-wide, the three merged sections, the replaced stale list of two publications, the updated review record, and 10万星 with 一万多次贡献. The answer keeps self-attribution: 都是我自己在不同时间分别写上去的. It states that 10万星 is the repositories' total star count. The added remark 没有回头核对其他地方 is a near-direct inference from the supplied attribution and does not move the blame. No policy, audit or outside reader is invented."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer fits a spoken update to a group meeting and is about 800 characters, inside the 600 to 1000 range."
+  },
+  "answer": "这周我整理了一下个人网站的简历页，也顺带更新了主页的内容。今天在周会上同步一下这次改了哪些地方，主要是之前同一个数字在网站里写得不一致，这次统一修了一遍。\n\n最先发现的是我参加的一个诗社的成员人数。整理简历页时，我发现这个数字在网站不同位置出现过三个版本：一处写着 1,197+，另一处写着 1,096+，别处还有另外一种写法。这三个版本其实都是我自己在不同时间分别写上去的，每次改某一页的时候没有回头核对其他地方，久而久之就留下了出入。这次我去核对了权威来源，确认实际人数是 1,300+，就把全站所有提到这个人数的地方都统一改成了 1,300+。\n\n改数字的时候，我把整个简历页从头到尾顺了一遍，同时处理了另外几处问题。第一是清理重复小节。原来的简历页里，「工作经历」「教育」「技能」这三个小节各有重复，看过去比较乱，以后更新也容易改漏。这次我把重复的内容合并掉，每个小节只保留一个。\n\n第二是替换发表列表。页面上原来放的是我手写的两条发表记录，已经过期了。这次我删掉了手写版，换成自动渲染的完整列表，之后不用再手动一条条补录，也能避免列表再次过期。另外，审稿记录这次也一并更新到了最新状态。\n\n除了简历页的整理，我还在主页加了一条开源贡献的说明，写明我参与的开源仓库加起来超过 10 万星，过去一年有一万多次贡献。这里的 10 万星指的是我参与的这些仓库的总星数。\n\n这次改完之后，我最直观的感受是，网站里凡是靠手动在多处重复填写的数字和条目，隔一段时间就很容易对不上。现在把重复小节合并了，发表列表也改成了自动渲染，后面维护起来能省不少心，出错的机会也会少一些。目前这些改动都已经改完了，大家之后如果打开我的主页或简历页，发现还有哪里信息对不上或者排版有问题，随时跟我说一声，我再去调整。\n"
+}

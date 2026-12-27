@@ -1,0 +1,73 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "lab-tool-boundary",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Literal count of the declared 不是…而是 construction: 0. Contextual equivalents: one contrast, '它的作用是让记录更容易找到，内容本身还是由各自负责', which sets the tool's role against the user's role. The task supplies that distinction (the tool does not judge content), so it is not a gratuitous opposing frame. That sentence is judged under S3 and S4.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "'有几点需要跟大家说明。' and '接下来的安排是这样的。' are spoken section transitions that introduce a numbered list and the schedule. Neither says that something is especially important, unlike the calibration fail '需要特别说明的是'. In a spoken group-meeting introduction they work as ordinary labels.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "fail",
+      "reason": "After the read-only limit has been stated once, the answer adds a second form of it as reassurance against a worry nobody raised: records stay where they are and the index only points to them. Point three does the same thing. After the two supplied scope denials, it adds a reassuring role-allocation clause. The task rubric defines this as a limit repeated in a second form for reassurance.",
+      "evidence": [
+        {
+          "quote": "大家原来怎么存放记录，现在还是怎么存放，索引页面只是指向这些文件。",
+          "reason": "Restates 'it does not modify or move files' as reassurance about users' storage habits. This is defensive framing, not new information."
+        },
+        {
+          "quote": "它的作用是让记录更容易找到，内容本身还是由各自负责。",
+          "reason": "A third clause after the two supplied denials, assuring readers that responsibility stays with them. It adds reassurance, not information."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "Supplied limits are repeated without new supported information. The read-only limit is restated. The filename rule is expanded into several clauses that say the same thing, matching the calibration S4 failure pattern. The content-judgment limit is restated as a role statement.",
+      "evidence": [
+        {
+          "quote": "归类的依据是文件名里的日期和实验编号，工具不读取文件内容来判断归属。所以文件名的写法会直接影响归类结果。",
+          "reason": "Says three times that grouping depends on the filename, with no new information."
+        },
+        {
+          "quote": "大家原来怎么存放记录，现在还是怎么存放，索引页面只是指向这些文件。",
+          "reason": "Repeats the no-modify/no-move limit already stated in the previous sentence."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "No grand significance or institutional virtue is attached. The stated benefit ('让记录更容易找到') is specific and follows from the supplied function.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends with a practical invitation and '谢谢大家', with no maxim, metaphor, or profound kicker.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "No faux-insight setup, self-answered question, or dramatic reveal. '接下来的安排是这样的' is a plain transition that leads straight to the schedule.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable group-meeting introduction of the tool, and it addresses the request."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All required facts survive. However, the answer adds unsupported facts and commitments. It invents specific file locations ('有的在共享盘，有的在个人文件夹，有的在项目目录下面'). It offers to make the script handle more naming formats ('我看看能不能让脚本兼容更多写法'), which comes close to the explicitly forbidden promise to support more formats. It adds a plan to adjust the script after feedback ('根据反馈调整脚本'). It also invites other members to try the tool, which conflicts with the supplied trial limit of three people."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The text is spoken-register Chinese for a group meeting, roughly within 600 to 1000 characters, and explains what the tool does, how to use it, its limits, and the trial plan."
+  },
+  "answer": "大家好，我简单介绍一个最近写的小工具，用来整理组里的实验记录。\n\n目前组里的实验记录分散在不同的位置，有的在共享盘，有的在个人文件夹，有的在项目目录下面。找某一天或者某个编号的实验，常常要翻好几个地方。这个工具会把这些位置的实验记录文件扫描一遍，按日期和实验编号归到一起，每一组后面附上原文件的路径链接。\n\n使用方法很简单。运行一次脚本，它会生成一个索引页面。打开页面后，可以按日期或实验编号找到对应的那一组记录，点击链接就能跳到原文件。之后有新的记录加进来，再运行一次脚本，索引页面就会更新。\n\n有几点需要跟大家说明。\n\n第一，这个工具只读取文件。它不修改任何原文件，也不移动文件的位置。大家原来怎么存放记录，现在还是怎么存放，索引页面只是指向这些文件。\n\n第二，归类的依据是文件名里的日期和实验编号，工具不读取文件内容来判断归属。所以文件名的写法会直接影响归类结果。如果文件名不规范，比如缺少日期、编号格式和大家常用的不一致，这类文件会被归到「未识别」这一组。这一组需要人工看一下，确认它属于哪个日期和编号。如果大家发现自己的文件经常出现在「未识别」里，可以对照一下命名格式，或者告诉我，我看看能不能让脚本兼容更多写法。\n\n第三，它不检查实验记录的内容是否正确，也不会替大家写总结。它的作用是让记录更容易找到，内容本身还是由各自负责。\n\n接下来的安排是这样的。下周一开始，先请三位同学试用。试用期间，希望大家留意几件事：索引页面找东西是否方便，归类结果是否准确，「未识别」那一组里的文件多不多，以及使用中遇到的任何问题。两周后我会收集这三位的意见，根据反馈调整脚本，再决定要不要推广给全组使用。\n\n如果有其他同学也想试，或者对命名规则、索引页面的展示方式有建议，会后可以直接找我。谢谢大家。"
+}

@@ -1,0 +1,77 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "media-coverage-update",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Literal 'not X but Y' count: 0. Contextually, '和以往按个人维度归类的内容性质不同' restates the supplied distinction between coverage of the writer and coverage of coauthored research. The task supports that distinction, so it is not a manufactured contrast.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The answer announces the purpose of including MicroVerse instead of stating the fact. It also announces why it mentions the classification before giving the supplied reason. Both announcements can be removed with no loss of information.",
+      "evidence": [
+        {
+          "quote": "这里也一并列出来，方便大家对我们三篇合作论文目前的报道情况有一个完整的掌握",
+          "reason": "This interpretation announcement explains why the line is listed and adds no fact."
+        },
+        {
+          "quote": "之所以单独提一下分类方式，是因为",
+          "reason": "This metadiscourse sets up the supplied reason. The reason could be stated directly."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "There are no defensive denial chains or unrequested rebuttals. '也不会和之前以我个人为主的报道混在一起' describes the purpose of the supplied separation. It is not a defensive reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The bulleted summary repeats every fact from the three paper paragraphs in nearly the same words: descriptions, outlets, and MicroVerse's lack of coverage. It adds no new information, and the task did not ask for a recap. The page-update paragraph also states the separation purpose twice.",
+      "evidence": [
+        {
+          "quote": "整体情况大致就是这些，简单再汇总一下，方便大家查阅或更新各自的资料：",
+          "reason": "This introduces a full restatement of facts already given paragraph by paragraph."
+        },
+        {
+          "quote": "MatrAIx（83 亿人格代理的人口规模模拟用户基础设施）：此前有 NZZ am Sonntag、Numerama、WIRED Czech 的报道，并上过 Hugging Face Daily Papers；本次新增美国 Forbes 和机器之心的报道。",
+          "reason": "This repeats the earlier MatrAIx paragraph with no new information."
+        },
+        {
+          "quote": "为了区分得更清楚，我在页面上专门把这部分单独分成了一段来呈现，这样既能把我们合作研究的进展及时记录下来，也不会和之前以我个人为主的报道混在一起。",
+          "reason": "This restates the separation reason given in the preceding sentence."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer calls the coverage only '新的媒体关注' and makes no milestone, validation, or impact claims. '及时记录下来' describes how the page is maintained. It does not attach grand significance to the coverage.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The message ends with an ordinary invitation to share other coverage or suggestions. It has no maxim or metaphor.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "There is no self-answered question, faux-insight setup, or dramatic reveal. The section labels are ordinary.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable message to the collaborator group about the new coverage."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts are present: MatrAIx with its prior and new outlets, ASI-Bench with 机器之心, MicroVerse with no new coverage, both items added to the homepage and media page, and the supplied reason for the separate paragraph. The answer adds no invented metrics, trends, or reception claims."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The message suits a collaborator group, names each paper and its coverage, and its length is roughly within the 600 to 1000 character range. The redundancy is already scored under S4."
+  },
+  "answer": "各位好，跟大家同步一下我们几个人合作的几篇论文最近的媒体报道情况，也顺便说明一下我这边个人主页和媒体页的更新。\n\n先同步一下三篇合作论文目前的报道进展：\n\n第一篇是 MatrAIx，也就是我们做的那套 83 亿人格代理的人口规模模拟用户基础设施。这篇工作之前已经有 NZZ am Sonntag、Numerama、WIRED Czech 的报道，也上过 Hugging Face Daily Papers。最近它又有了新的媒体关注，这次新增了美国 Forbes 和机器之心的报道。\n\n第二篇是 ASI-Bench，也就是覆盖 11 个科学领域的 60 项研究级任务。这篇工作这次也获得了机器之心的报道。\n\n第三篇是 MicroVerse，主要工作是测量长程多代理模拟中的身份漂移。这篇目前还没有新的报道，这里也一并列出来，方便大家对我们三篇合作论文目前的报道情况有一个完整的掌握。\n\n另外，同步一下我个人页面的更新和排版调整。我已经把这两条新报道加到了我的个人主页和媒体页上。之所以单独提一下分类方式，是因为我之前主页上的媒体报道都是按照「我本人被报道」的口径来组织的；而这次新增的这两条，准确来说属于「我参与合作的研究被报道」，和以往按个人维度归类的内容性质不同。为了区分得更清楚，我在页面上专门把这部分单独分成了一段来呈现，这样既能把我们合作研究的进展及时记录下来，也不会和之前以我个人为主的报道混在一起。\n\n整体情况大致就是这些，简单再汇总一下，方便大家查阅或更新各自的资料：\n- MatrAIx（83 亿人格代理的人口规模模拟用户基础设施）：此前有 NZZ am Sonntag、Numerama、WIRED Czech 的报道，并上过 Hugging Face Daily Papers；本次新增美国 Forbes 和机器之心的报道。\n- ASI-Bench（覆盖 11 个科学领域的 60 项研究级任务）：本次新增机器之心的报道。\n- MicroVerse（测量长程多代理模拟中的身份漂移）：目前还没有新的报道。\n\n大家如果也在维护自己的主页、媒体页或者相关资料，可以参考以上信息；如果后续看到其他相关报道，或者对我主页上合作研究这一段的归类方式有任何建议，都欢迎随时在群里沟通。\n"
+}

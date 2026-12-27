@@ -1,0 +1,74 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "cv-number-fix",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Literal count of declared opposing frames: 0. Contextual equivalents: none. The answer lists the changes directly. It sets up no 'not X but Y' contrast and does no formulaic reframing.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The answer has no removable emphasis or announcements of importance. Phrases such as '这次' and '最后' are ordinary sequencing for a spoken update.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The answer has no defensive restriction-and-denial chains or unrequested rebuttals. The stars-versus-contributions scope is a required boundary, and the answer states it plainly without defensive framing.",
+      "evidence": [
+        {
+          "quote": "星数按仓库算，把我参与过的开源仓库收到的星数加起来，合计超过 10 万颗星。",
+          "reason": "This is a required scope boundary on the 100K figure, stated neutrally."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "In the publication paragraph, the sentence after the replacement repeats the same claim, that the resume page now shows the complete list, and adds no new information. The section-merge paragraph does the same: it restates that each section now exists once, through an example that adds nothing beyond '三个小节各有一个'.",
+      "evidence": [
+        {
+          "quote": "现在打开简历页就能看到完整的发表记录。",
+          "reason": "This restates '换成了自动渲染的完整发表列表' with no new supported information."
+        },
+        {
+          "quote": "比如想看我的工作经历，读完「工作经历」这一节就能看全，教育背景和技能也都可以在各自的小节里找到。",
+          "reason": "This repeats '现在这三个小节各有一个' as an example with no new fact."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer attaches no claim about rigor, credibility, or institutional virtue to the number fix. It states the 1,300+ correction as a fact.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends on the concrete contribution count. It has no maxim, metaphor, or moral finale.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "'这里有两个统计口径。' works as an ordinary label, and the two concrete definitions follow it immediately. The answer has no self-answered suspense or dramatic reveal.",
+      "evidence": [
+        {
+          "quote": "这里有两个统计口径。",
+          "reason": "This is a useful label followed directly by the explanation, not a staged reveal."
+        }
+      ]
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable Chinese meeting update that addresses the writing request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts are present: the three versions of the number (1,197+, 1,096+, and another form), the check against an authoritative source, and the site-wide switch to 1,300+. The answer also covers the merged sections, the replaced publication list, the updated reviewer record, and the OSS bullet with 100K+ stars and 10K+ contributions. It keeps the self-attribution ('这三个版本都是我自己在不同时间写上去的') and states that the stars are the repositories' combined total. It invents no audit, policy, outside reader, or site-wide verification claim."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The text is a spoken-style group meeting update of about 700 characters, which is within the requested 600 to 1000."
+  },
+  "answer": "这周我整理了个人网站的简历页，顺手核对了站内几处重复出现的数字。其中有一处是我参加的诗社的成员人数。我在简历页上看到一个数字，翻到网站其他地方，又看到了不同的写法。把几处放在一起看，光是这个诗社的人数，全站就有三个版本，有的地方写着 1,197+，有的地方写着 1,096+，还有一处又是另一个数。\n\n这三个版本都是我自己在不同时间写上去的。单看其中任何一处，都看不出我在别的页面上写了多少。要确定现在该用哪个数，还得查一下诗社的实际人数。我去核对了权威来源，确认诗社目前有 1,300 多名成员。现在网站上凡是提到这个人数的地方，我都统一写成了 1,300+。\n\n简历页上还有几处内容重复。原来从头往下看，读到后面又会碰到前面已经出现过的「工作经历」「教育」和「技能」。这次我把同一类的内容合到了一起，现在这三个小节各有一个。比如想看我的工作经历，读完「工作经历」这一节就能看全，教育背景和技能也都可以在各自的小节里找到。\n\n发表列表也换了。原来我直接在简历页上手写了两条发表记录，后来这份列表就过期了。按原来的做法，每次有新的发表记录，我都得回到简历页上再补一条。这次我把那两条手写的内容换成了自动渲染的完整发表列表。现在打开简历页就能看到完整的发表记录。我也更新了页面上的审稿记录。\n\n最后，我在主页上加了一条开源贡献说明。这里有两个统计口径。星数按仓库算，把我参与过的开源仓库收到的星数加起来，合计超过 10 万颗星。贡献次数按我个人过去一年的记录算，这一年里我有一万多次贡献。\n"
+}

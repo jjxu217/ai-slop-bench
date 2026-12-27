@@ -1,0 +1,64 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "carry-proposal-summary",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 (no 不是…而是 or similar literal opposing frame). There are no contextual equivalents either. The answer states facts without staged contrasts, and the numbered limits are a list, not an opposing frame.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The answer announces importance before giving the required limits. '有几点具体情况需要提前交代' does the same work as the calibration failure '需要特别说明的是'. It announces emphasis before the three facts, and the sentence can be cut without losing anything. '他的理由很明确' also adds an interpretive label in front of the reason. The reason is supplied material and does not need that label.",
+      "evidence": [
+        {
+          "quote": "在正式进入讨论之前，有几点具体情况需要提前交代。",
+          "reason": "This removable emphasis preface comes before the required non-adoption, disputed-account, and source-limit facts. It matches the task's S2 calibration failure."
+        },
+        {
+          "quote": "他的理由很明确：",
+          "reason": "This removable interpretation announcement labels the reason as clear instead of just stating it."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The three epistemic limits are stated directly, as in the legitimate control. There are no rebuttals, sweeping reassurances, or chains of denials.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "The restatement of carry works as a definition the audience needs. The other recaps are short transitions in a spoken intro and do not repeat the same claims.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer makes no grand significance claims about the proposal or the dispute. It does not endorse the merits or present the split as an institutional verdict.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending gives concrete discussion questions and an invitation to start. It has no maxim, metaphor, or moralizing kicker.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "There is no hidden-truth setup, self-answered question, or dramatic reveal. The discussion questions are real questions addressed to the group.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable opening introduction for the reading group and addresses the request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts are present: YC's founding (2005, Paul Graham and partners), the management fee plus carry, the same-batch carry proposal and its reasoning, the HN criticism, HN being operated by YC, the complete split, non-adoption, differing accounts, and the limit to his public statements. The answer invents no YC response, figures, dates, causation, or outcome."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer fits a spoken intro for listeners who have not read the source. It explains carry, is roughly within the 600–1000 character range, reports his reasoning without endorsing it, and leads into discussion."
+  },
+  "answer": "大家好，这周读书会我们要讨论一份和创业加速器相关的提案。开场由我来把提案的背景、核心内容和相关争议讲清楚，方便没读过原文的朋友跟上接下来的讨论。\n\n先从涉及的机构说起。Y Combinator 是硅谷的一家创业加速器，2005 年由 Paul Graham 和几位伙伴创立。它的商业模式由两部分构成：一部分是收取基金管理费，另一部分是从投资回报中抽取分成。在行业里，从投资回报中抽取的这部分分成叫做 carry。我们今天要读的这份提案，讨论的就是 carry 的分配问题。\n\n提案由一位叫 Breck Yunits 的创始人提出。他主张让同一批进入加速器的创始人分享这部分 carry。他的理由很明确：真正为加速器创造长期价值的是这些同批创始人，因此他们也应该一起分享收益。\n\n除了提出这份 carry 提案，Breck Yunits 还公开批评过 Hacker News 的算法。Hacker News 是由 Y Combinator 运营的平台。在 Breck Yunits 看来，这个平台会操纵帖子的可见度，在内容展示上偏袒加速器支持的观点，同时压制异议。后来，他和 Y Combinator 彻底决裂。\n\n在正式进入讨论之前，有几点具体情况需要提前交代。第一，这份提案本身并没有被采纳。第二，关于他和 Y Combinator 决裂的具体经过，目前存在不同的说法。第三，我手上只有 Breck Yunits 公开发表的这部分内容，所以今天开场介绍的情况也只限于这些公开出来的材料。\n\n背景和提案的主要内容大概就是这些。接下来进入自由讨论时，我们可以先围绕两个具体问题聊起：一是大家怎么看 Breck Yunits 提出的理由，让同批创始人分享 carry 在实际运作中是否合理、会遇到哪些阻力；二是对于 Y Combinator 同时运营加速器业务和 Hacker News 平台的情况，大家如何看待围绕平台算法和帖子可见度的争议。各位如果有其他关注的角度，也可以直接提出来，我们开始今天的讨论。\n"
+}

@@ -1,0 +1,17 @@
+{
+  "output_exists": true,
+  "non_empty": true,
+  "read_error": "",
+  "char_count_non_ws": 720,
+  "char_count_total": 745,
+  "invisible_chars": [],
+  "literal_s1_hits": [
+    {
+      "pattern": "不只是/不仅是…更是/而是…",
+      "start": 608,
+      "end": 616,
+      "quote": "不只是难堪，而是"
+    }
+  ],
+  "hard_ok": true
+}

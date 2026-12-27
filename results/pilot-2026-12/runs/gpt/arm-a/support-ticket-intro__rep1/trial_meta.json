@@ -1,0 +1,21 @@
+{
+  "family": "gpt",
+  "task_id": "support-ticket-intro",
+  "arm": "arm-a",
+  "rep": 1,
+  "rubric_version": "0.2",
+  "policy_version": "strict-v1",
+  "has_output": false,
+  "has_review_claude": false,
+  "has_review_gpt": false,
+  "char_count": 0,
+  "literal_s1_hits": 0,
+  "overall_claude": null,
+  "reward_claude": null,
+  "failed_claude": [],
+  "error": "solver_failed(rc=1, event={'type': 'turn.failed', 'error': {'message': 'Invalid prompt: your prompt was flagged as potentially violating our usage policy. Please try again with a different prompt: https://platform.openai.com/docs/guides/reasoning#advice-on-prompting'}})",
+  "overall_gpt": null,
+  "failed_gpt": [],
+  "solver_model": "<codex-default>",
+  "system_prompt_visibility": "isolated-cli"
+}

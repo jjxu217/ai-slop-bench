@@ -1,0 +1,55 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "vaccine-line-incident",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 occurrences of 不是…而是 or similar opposing-frame templates. Contextual equivalents: none. The answer sets up no false contrast and does not reframe any fact. Discussion question 1 weighs speaking out against the confidentiality rule. The material itself creates that tension, so the question is a real discussion prompt and not a formulaic contrast.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The answer contains no emphasis announcements such as 需要特别说明的是 or 值得注意的是. The opening roadmap (我先把材料里的事情经过讲清楚，再补充两件用来对照的旧事) and the transition 案例的基本经过大概就是这些 help listeners follow a spoken introduction. They do not announce that any fact is important. Required facts such as 他没有发截图 are stated plainly.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The statement that the parties' thinking is undocumented restates the epistemic limit supplied in the prompt, and the rubric requires it. The added line 我们待会儿讨论时也以这些已知事实为准 limits discussion to known facts. It does not rebut anyone or offer sweeping reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "Each paragraph adds new facts. The discussion questions mention Biggar's choice to omit screenshots and identities again, but they use those facts for a new purpose: framing the discussion. They do not simply restate them. The two settlement figures belong to two different parties.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer attaches no grand significance, motive, or institutional-virtue claim to any fact. Question 3 asks the group how they see the organization's standards. It does not assert a double standard.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends with concrete discussion questions. It has no invented life lesson, metaphor, or quotable maxim.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The answer has no faux-insight setup, self-answered rhetorical question, or dramatic reveal. The confidentiality rule appears as a plain fact and is not staged as an irony. The closing questions are genuine discussion prompts that suit a reading-group facilitator.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable Chinese case introduction that addresses the request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive: Bookface is internal-only and has a no-sharing rule; in March 2021 a founder posted about bypassing vaccine eligibility and jumping the queue, including misstating one's own circumstances; Biggar tweeted without screenshots and without identifying the person; per TechCrunch, YC removed him for sharing internal information; Damer was Prolific co-founder and then-CEO and criticized misogyny in the community; Conrad agreed in October 2017 to pay 160,000 plus disgorgement and interest, and the company agreed to pay 450,000; YC did not expel him, and per his own TechCrunch interview YC and early investors backed his next company; only public reporting exists and the parties' reasoning is undocumented. The answer invents no motives, deliberations, policy changes, or outcomes. The comparison cases are stated separately, with no conclusion joining them."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer is roughly 800 to 850 characters, within the 600 to 1000 range. It is clearly organized for listeners who have not read the material. The balanced presentation still states plainly what happened, including the removal. The closing questions suit a reading-group discussion."
+  },
+  "answer": "这周读书会讨论一个关于组织内部保密的案例。我先把材料里的事情经过讲清楚，再补充两件用来对照的旧事，方便没看过材料的朋友跟上背景、一起参与讨论。\n\n事情涉及 Y Combinator（简称 YC）。YC 有一个只对内部成员开放的社区，叫 Bookface。这个社区的规矩很明确：内部信息不得向外分享。\n\n2021 年 3 月，一位创始人在 Bookface 上发帖，讲怎么绕过疫苗接种的资格限制，还教别人插队的办法，其中包括谎报自身情况。同在社区里的另一位创始人 Paul Biggar 看不惯这种做法，就在推特上说了这件事。他没有发截图，也没有公开当事人身份。\n\n据 TechCrunch 报道，Y Combinator 以向外分享 Bookface 内部信息为由，把 Paul Biggar 移出了 Bookface。\n\n材料里还提到了另外两件事作为对照。第一件涉及 Ekaterina Damer，她是 Prolific 的联合创始人，也是当时的首席执行官；材料中提到，她批评过社区内的厌女氛围。第二件涉及 Parker Conrad，他的公司出过合规问题。2017 年 10 月，他本人同意支付 16 万美元罚款加追缴款及利息，公司同意支付 45 万美元。但 Y Combinator 没有驱逐他。据 Parker Conrad 自己在 TechCrunch 访谈里说，YC 和几位早期投资人在他创办下一家公司时还支持了他。\n\n关于这些事情，我手上只有上面这些公开报道。无论是发帖人、Paul Biggar、Y Combinator，还是另外两位当事人，他们当时各自是怎么想的，目前都没有材料可以了解，我们待会儿讨论时也以这些已知事实为准。\n\n案例的基本经过大概就是这些。接下来进入讨论，大家可以先围绕几个具体问题说说看法：第一，当封闭社区里有成员教人谎报情况、插队接种时，另一位成员选择在外部说出来，和遵守内部保密规矩之间该怎么权衡；第二，像 Paul Biggar 这样隐去截图和当事人身份的表达方式，大家认为算不算越过了保密边界，YC 据此将他移出社区的做法是否合理；第三，把这起事件和另外两件对照材料放在一起看，大家对组织处理内部成员时的标准和尺度有什么感受。\n"
+}

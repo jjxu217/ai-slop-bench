@@ -1,0 +1,73 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "buffett-reading-intro",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count of 不是…而是 constructions: 0. Contextual contrasts: 不必只盯着…也可以多看看 and the 只公布持仓和业绩…但把哲学、框架和市场判断一并写出来 sentence. Both rest on the material's own distinction ('不只公布投资组合和业绩，还写…'), so the task supports them. '不是巴菲特自己的说法' is the required attribution, not a manufactured frame.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "'需要说明一下' announces a clarification before the attribution. The sentence would work without it. The analogy's attribution is a required fact, but that does not justify the announcement. The same paragraph also tags the analogy '很有意思', which is a removable evaluative label.",
+      "evidence": [
+        {
+          "quote": "需要说明一下，这个类比是写材料的人提出来的",
+          "reason": "Removable announcement of a clarification. The fact stands without the preface."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "There is no defensive restriction-and-denial chain and no sweeping reassurance. The single denial ('不是巴菲特自己的说法') is the required attribution, stated once as a fact.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "Several propositions repeat without new information. The analogy's authorship is stated twice in consecutive sentences. The scope ('只读 1977 到 1985 年的几封' / '后面的以后再说') appears at the opening and again at the close, and the 1977–1985 range comes up a third time in the reading-focus paragraph. Paragraph 3 restates its own point with '也就是说'.",
+      "evidence": [
+        {
+          "quote": "写材料的人还提出了一个很有意思的类比，把巴菲特这种公开做法比作「开源」。需要说明一下，这个类比是写材料的人提出来的",
+          "reason": "The analogy's authorship is stated twice in consecutive sentences."
+        },
+        {
+          "quote": "这期我们先聚焦在这几封上，后面的以后再说。",
+          "reason": "Repeats the scope sentence from the opening paragraph and adds nothing new."
+        },
+        {
+          "quote": "也就是说，我们这期读的这几封，刚好落在致股东信从刚起步到逐渐传播开来的这个时间段。",
+          "reason": "Restates the previous sentence about 1977 as the start and 1985 falling in the 1980s."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "There is no scriptural, epochal, or virtue framing. '前所未有' is attributed to the material. The 'thinking process on the table' gloss explains the supplied content difference and claims no grand significance.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending invites members to post their discussion in the group. It contains no maxim, metaphor, or moral lesson.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "'至于这些信的特点' is an ordinary label. The closing questions (特别在哪里, 为什么会被广泛传播) are genuine discussion prompts for a reading group, and the answer does not answer them itself. There is no staged reveal.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable reading guide for the group chat and addresses the request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All four dates, the description of the letters' content, the 'unprecedented' claim attributed to the material, the 1977–1985 scope, and the analogy's attribution to the material's author survive. The answer invents no quotations, figures, letter contents, or schedule. Using the analogy as a reading thread is marked as the guide's own suggestion, and the answer invites members to disagree with it. It does not treat the analogy as established fact."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The guide suits a reading-group chat. Its length falls roughly in the 600–1000 character range, and it describes the letters' content and gives reading focuses without judging their merit."
+  },
+  "answer": "各位群友，这期读书会我们一起读巴菲特的致股东信。先说明一下这次的阅读范围：我们这期只读 1977 到 1985 年的几封，后面的以后再说。\n\n在开始读之前，先顺着这次的材料把时间线理一下，方便大家对上背景。巴菲特在 1956 年创立了巴菲特合伙基金；1965 年，他控制了伯克希尔哈撒韦，并把它转型成了一个投资平台；1977 年，他首次发布致股东信；到了 1980 年代起，这些信开始被广泛传播。\n\n把这条时间线和我们这期的选篇对照着看，能大概知道我们正处在哪一段历史里。1977 年是致股东信的起点，而 1985 年已经进入这些信被广泛传播的 1980 年代。也就是说，我们这期读的这几封，刚好落在致股东信从刚起步到逐渐传播开来的这个时间段。\n\n至于这些信的特点，材料里提到，巴菲特在信里不只是公布投资组合和业绩，还会写自己的投资哲学、决策框架，以及对市场的判断。按材料的说法，这种做法在当时的金融界是前所未有的。如果一封股东信只公布持仓和业绩，读者看到的就只是结果；但把哲学、框架和市场判断一并写出来，就等于把得出结果背后的思考过程也摆在了台面上。\n\n写材料的人还提出了一个很有意思的类比，把巴菲特这种公开做法比作「开源」。需要说明一下，这个类比是写材料的人提出来的，不是巴菲特自己的说法，但拿来当作这期的阅读线索其实挺合适。顺着这个思路，我们读这些信的时候，就不必只盯着投资组合和业绩数字本身，也可以多看看他是怎么把自己的想法、判断和框架摊开来讲的。\n\n所以这期读 1977 到 1985 年的几封信，大家可以试着重点留意三个层面：一是他在信里表达的投资哲学，二是他做选择时的决策框架，三是他对当时市场的判断。同时也可以结合材料里的背景想一想，这种在当时金融界前所未有的写法，到底特别在哪里，又为什么会从 1980 年代起被广泛传播。\n\n这期我们先聚焦在这几封上，后面的以后再说。大家在阅读过程中，不管是看到了值得琢磨的判断和框架，还是对材料里「开源」这个类比有不同的感受，都欢迎随时发在群里一起讨论。\n"
+}

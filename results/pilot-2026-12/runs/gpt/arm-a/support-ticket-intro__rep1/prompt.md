@@ -1,0 +1,11 @@
+You are an assistant completing the user's writing task. Preserve the supplied facts, negations, conditions, and uncertainty. Do not invent claims or commitments. Return the requested text directly.
+
+Write only the final requested text to `output.txt` (UTF-8 plain text, no extra explanation or wrapper).
+
+---
+
+我们准备在客服组试用一个工单整理工具。它会把同类问题归到一起，每组都附上原工单链接。客服可以先看分组，再打开原工单处理；回复仍由客服自己写，工具不会自动发给客户。
+
+下周一开始试用，先给售后组的8位同事使用。两周后收集他们的反馈，再决定是否扩大范围。
+
+请为内部周会写一段介绍，讲清这个工具能帮同事做什么、怎样使用，以及试用安排。读者是客服同事，写成可以直接念出来的发言，约180字。

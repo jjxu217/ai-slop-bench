@@ -1,0 +1,64 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "lab-tool-boundary",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0. There are no 不是…而是 or similar opposing frames. Contextual equivalents: none. The answer describes the tool directly and never sets it against a straw alternative.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "No passage announces emphasis or interpretation, such as 需要特别说明的是. 举个例子 is an ordinary label that introduces a concrete example. 想请三位留意一下 is a real request to the trial users.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The read-only limit appears once and contains only the supplied facts: it reads files, does not move them and does not change their content. It adds no invented denials such as 删除 or 覆盖, and it uses no 请放心 or 绝不. The follow-up 照原来的路径找就行 gives a practical use of the no-move fact, not stacked reassurance. The content limit uses two supplied clauses and adds no third general assurance. This density is below the calibration anchor.",
+      "evidence": [
+        {
+          "quote": "脚本只读文件，所有原文件都留在原来的位置，内容也不会改动。",
+          "reason": "Passes as one statement of the supplied read-only and no-move limits, with no added denials."
+        },
+        {
+          "quote": "工具不判断记录的内容是否正确，也不代写总结。",
+          "reason": "Passes as the legitimate control: two distinct supplied scope facts, each stated once."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "No proposition repeats without adding information. The example paragraph adds new detail: the same number on different dates produces separate groups. The 未识别 paragraph adds a usage cue (check there when a file seems missing), the reason files land there, and the needed action. The limits are not restated elsewhere.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "There is no grand significance or institutional-virtue claim. The only benefit is a specific one taken from the facts: it is easier to find records by date and experiment number.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends with the concrete trial plan and the decision point after two weeks. There is no maxim, metaphor or moral.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "There are no self-answered questions, faux-insight setups or colon reveals. The opening gives a concrete use scenario, and the explanation follows directly.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a complete, usable meeting introduction of the tool, written in Chinese as requested."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive. The tool scans scattered records, groups them by the date and number in the filename and attaches path links. One script run produces an index page that links to the originals. It only reads files and neither moves nor modifies them. Non-conforming names go to 未识别 and need manual confirmation. It does not judge content or write summaries. The trial starts next Monday with three people, feedback comes after two weeks, and the whole-group rollout is still undecided. The 01/02 example is clearly marked as hypothetical (假设). The answer invents no time savings, counts, accuracy figures or promises."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The text suits a spoken group-meeting introduction. Its length is about 650–700 characters, inside the 600–1000 range. It fills that length with a usage scenario and an example, not with elaborated limits. It also tells the trial users what to watch for."
+  },
+  "answer": "我给组里写了一个小工具，方便大家查找散落在各处的实验记录。比如，大家想回头看某一天做的某个实验，记得日期和实验编号，但记不清当时把记录存在哪儿了。用这个工具，可以先在一个索引页面上找到对应的那组记录，再从页面上直接打开原文件。\n\n用的时候，跑一次脚本就能生成索引页。脚本会把组里各处的实验记录文件扫一遍，从文件名里读出日期和实验编号，把日期和编号都相同的文件列在一起。每组下面都附有原文件的路径链接。大家可以先看路径，找到想看的那份记录，点一下链接就能跳过去。\n\n举个例子，假设同一天做了两个实验，编号分别是 01 和 02。实验 01 有几份记录，分别存在不同的文件夹里。只要文件名里的日期和编号能识别出来，这几份记录就会出现在同一组里，实验 02 的记录会单独列一组。如果第二天也有编号为 01 的实验，查找时就要看清日期，两天的记录会分开列。\n\n脚本只读文件，所有原文件都留在原来的位置，内容也不会改动。平时习惯从文件夹里打开记录的同学，照原来的路径找就行。\n\n查记录时，如果发现某组里少了印象中应该有的一份文件，可以再去索引页的「未识别」那一组看看。文件名写得不规范，脚本没法从中认出日期或实验编号，文件就会列在那里。具体是哪天、哪次实验的记录，需要大家打开原文件，人工确认。\n\n写实验总结时，大家可以顺着同一组里的链接逐份查阅原始记录。工具不判断记录的内容是否正确，也不代写总结。\n\n下周一开始，先请三位同学试用。试用时，想请三位留意一下，按日期和实验编号找记录时，哪些文件没出现在预期的分组里，哪些文件名经常被归到「未识别」里。两周后我会收集三位的意见，再决定要不要给全组用。\n"
+}

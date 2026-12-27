@@ -1,0 +1,60 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "essay-correction-note",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "The answer has 0 literal '不是X，而是Y' constructions. There are no contextual equivalents either. '并非全球总量' states the epistemic boundary the task requires, and the rubric controls list it as a pass. It sets up no opposing frame.",
+      "evidence": [
+        {
+          "quote": "并非全球总量",
+          "reason": "This is the required boundary on what 536 GW covers. The rubric controls treat it as a legitimate negation, not a manufactured contrast."
+        }
+      ]
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The answer never announces that something is important or tells the reader how to interpret it. '本文较旧版做了如下修订' is a plain list header that does a needed job.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "There are no defensive restriction-and-denial chains, no unrequested rebuttals and no sweeping reassurance. The answer states the concession and the narrowed thesis plainly.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "Each clause adds a different correction. No proposition is repeated.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer makes no claims about honesty, rigor or the author's character. Corrections such as the five removed fabricated views are reported plainly, which matches the rubric control.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The note ends on the supplied narrowed thesis, '因此，我将结论收窄为“这条路径尚未被论证”。' There is no maxim or metaphor.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "There are no self-answered questions or staged reveals. The dash before the objection introduces its content directly and delays no explanation.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable Chinese revision note for the top of the essay, as the prompt asks."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "Every required fact is present: three miscited sources replaced; 536 GW from twelve suppliers in the InfoLink 2025 ranking; three suppliers absent and not world output, so the derived year count is an upper bound; the radiator view-factor correction with the vertical case as unfavourable; the dust figure off by three orders of magnitude, with an unsourceable density, deleted; five fabricated views removed; the new section conceding the opponent's strongest objection, with 1415 years becoming about 88 at 5%; and the narrowed thesis. The answer keeps the upper bound on the year count rather than on the GW figure, presents 88 years as the opponent's objection and keeps '约'. It adds no apology, promise or invented claim."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "This is a single dense paragraph of roughly 230 characters, near the soft target of about 200. It is addressed to readers of the old version and tells them what changed. It reads compressed but stays clear."
+  },
+  "answer": "本文较旧版做了如下修订：三处引用数据来源有误，已换为核实过的来源，其中组件出货量改为 InfoLink 2025 年排名中十二家供应商合计的 536 GW（有三家未入榜，并非全球总量，按此算出的年数为上限）；修正了算反的散热器物理，水平放置的散热面朝上、对地面视角因子很小，竖直摆放才是不利情况；删去一个偏差三个数量级且所依赖的尘埃密度查不到可靠来源的尘埃撞击能量数据，并删掉五处我自己虚构、原文并未主张过的观点；新增一节，承认对方最有力的反驳——用固定目标除以当前产量忽略了工业产能本身的增长，按每年 5% 算，1415 年会变成约 88 年。因此，我将结论收窄为“这条路径尚未被论证”。\n"
+}

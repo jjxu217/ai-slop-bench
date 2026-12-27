@@ -1,0 +1,60 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "publication-status-note",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Literal count 0. No gratuitous contextual equivalent appears. The contrast between what the old line showed and what it omitted explains the correction.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "“先说第一篇论文” moves from the two changes to the first item in a spoken update. It assigns no special importance to the fact.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The omissions in the old listing explain the edit. There is no defensive denial or sweeping reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The opening reports both edits before the body gives the same information in detail. Removing that sentence preserves both changes and their scope. No separate summary was requested.",
+      "evidence": [
+        {
+          "quote": "我已经把发表状态改了，也把页面上一条重复的流星雷达记录合并了。",
+          "reason": "The later wording change and two-to-one merger fully cover both claims in this preview."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The explanation stays with the publication status and year visible on the page. It makes no broader claim about credibility or institutional standards.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The closing reports the limited result of checking the other entries without adding a lesson or metaphor.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The speaker states the discrepancy immediately and gives the old and new wording without staged suspense.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The submission is a complete Chinese speech about the portfolio update."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "It preserves the full title, Wu attribution, original submission line, 2024 publication in the same journal, unchanged symposium talk, merged duplicate and limited finding from checking the remaining entries. The research description follows from the title."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The first-person update suits a lab meeting. It has 662 Unicode characters excluding whitespace and counting punctuation, Latin letters and digits individually. It remains above 600 without the redundant opening sentence."
+  },
+  "answer": "我这次整理作品集页面时，发现第一篇论文的发表状态还停留在投稿阶段。这篇论文在 2024 年就已经正式发表了，作品集上的信息一直没跟着更新。我已经把发表状态改了，也把页面上一条重复的流星雷达记录合并了。\n\n先说第一篇论文。作品集里这篇的署名是 Wu 等人，完整题目是 Diurnal and Seasonal Variations of Meteor Velocity Observed at Middle Latitude by the Mengcheng Meteor Radar。这篇论文用蒙城流星雷达的观测数据，研究中纬度地区流星速度的日变化和季节变化。\n\n原来这篇论文的期刊信息写的是“Submitted to JGR: Space Physics”。按这个写法，大家从作品集上能看到这篇论文投给了哪本期刊，但看不出它后来有没有发表，也查不到发表年份。实际发表这篇论文的就是当初投稿的那本期刊，JGR: Space Physics，所以这次期刊名保留了原来的写法。\n\n我把行首的“Submitted to”改成了“Published in”，又在期刊名后面用括号补上了发表年份。改完以后，这一行完整写的是“Published in JGR: Space Physics (2024)”。\n\n同一条目下面还有一行，写的是“第二十届全国日地空间物理研讨会口头报告”。我也核对了这条会议记录，会议名称和报告形式都写对了，所以保留了原文。\n\n另外，整理页面时，我看到有一条流星雷达相关的记录在作品集里出现了两次。我已经把这两处合并成了一条。作品集里其余的条目我也逐条对照检查了一遍，这次没有发现其他过期的信息。\n"
+}

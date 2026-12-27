@@ -1,0 +1,65 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "carry-proposal-summary",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Literal count of the declared 'not X but Y' construction: 0. No contextual equivalents either. The line '大家分的是 YC 从投资回报中拿到的那一份，至于那家公司本身的股权怎么分，是另一个问题' draws a real distinction between carry and company equity that helps listeners follow the proposal. The line '管理费不在提案的范围内' scopes the proposal. Neither one is a manufactured opposing frame.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The sentence '这里有个容易混淆的地方' only announces that a clarification is coming. The clarification about carry versus company equity works without it, so the announcement is removable.",
+      "evidence": [
+        {
+          "quote": "这里有个容易混淆的地方。",
+          "reason": "This standalone sentence announces how to read the next point and adds no information. It is removable metadiscourse."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The epistemic limits match what the prompt supplied: the proposal was not adopted, accounts differ, and only his public statements are available. The note '我手上的材料不足以独立核实' scopes an allegation and does not pile up defensive denials. There are no unrequested rebuttals and no sweeping reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "'回到开头的例子' applies the opening hypothetical to the proposal, so it adds the concrete mechanism. The closing questions return to Breck's reasoning, but they serve the requested discussion-opening function. No proposition repeats without new information.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer claims no grand significance, institutional verdict, or endorsement of the proposal's merits. It reports Breck's reasoning as his own view ('在 Breck 看来').",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending poses concrete discussion questions about the proposal. That suits a reading-group opener. There is no maxim, metaphor, or moralizing kicker.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "fail",
+      "reason": "The answer asks '为什么要把同一期的其他创始人也算进来？' and answers it right away with Breck's stated reason. The question seeks no missing information, and a direct statement ('Breck 的理由是…') would give the same content. This is the rhetorical-setup pattern. The opening hypothetical and the closing questions pass: they pose real discussion questions to the audience.",
+      "evidence": [
+        {
+          "quote": "为什么要把同一期的其他创始人也算进来？在 Breck 看来，真正为加速器创造长期价值的，正是这批一起进入加速器的创始人。",
+          "reason": "A self-answered question stages a plain statement of Breck's reason. It is unnecessary suspense before a straightforward explanation."
+        }
+      ]
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable, complete opening introduction in Chinese for the reading group."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts are present: YC is a Silicon Valley accelerator, founded in 2005 by Paul Graham and partners; it earns a management fee plus carry; Breck proposed sharing carry with same-batch founders, for his stated reason; he criticized the Hacker News algorithm, and YC runs Hacker News; the two sides broke completely. The answer states non-adoption, that accounts of the split differ, and that only his public statements are available, and it does not assert causation for the split. It invents no YC response, dollar figures, or dates. The carry-versus-equity clarification and the management-fee scoping follow from the source."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer is about 850–900 characters, within the 600–1000 range. It explains carry for listeners who have not read the source, stays balanced, and ends with prompts for discussion. That fits a spoken reading-group opener."
+  },
+  "answer": "大家好，今天我们讨论的这份提案，问的是一个跟创业加速器怎么分钱有关的问题。假如你和一群创始人同一期进了加速器，几年后，其中一家公司的投资给加速器带来了一笔分成。你作为同期的创始人，有没有理由也分到一份？\n\n提出这个问题的人叫 Breck Yunits，他自己也是一位创始人。他的提案涉及硅谷的创业加速器 Y Combinator，下面我们就简称它为 YC。\n\nYC 是 Paul Graham 和几位伙伴在 2005 年创立的。要弄清楚 Breck 提议把哪笔钱拿出来分，得先了解 YC 怎么赚钱。YC 有两项收入，一项是管理基金收取的管理费，另一项是从投资回报中提取的分成。后一项在投资行业里叫 carry。今天我们谈的就是这笔分成，管理费不在提案的范围内。\n\nBreck 主张，YC 应该让同一批进入加速器的创始人共同分享这部分 carry。回到开头的例子，按他的提议，即使给 YC 带来这笔回报的是同一期里另一位创始人的公司，你也能参与分配。这里有个容易混淆的地方。大家分的是 YC 从投资回报中拿到的那一份，至于那家公司本身的股权怎么分，是另一个问题。\n\n为什么要把同一期的其他创始人也算进来？在 Breck 看来，真正为加速器创造长期价值的，正是这批一起进入加速器的创始人。既然这份价值是大家共同创造的，那么等 YC 从投资中获得收益时，这批人也应该有份。\n\n介绍这份提案，还需要交代一下 Breck 和 YC 之间的争议。YC 运营着一个叫 Hacker News 的网站。Breck 曾公开批评它的算法。他认为，平台会操纵帖子的可见度，让 YC 支持的观点更容易被人看到，同时压制不同意见。这是 Breck 公开提出的指控，我手上的材料不足以独立核实。\n\n这份分享 carry 的提案没有被采纳。后来，Breck 和 YC 彻底决裂。关于双方究竟是怎么走到这一步的，有不同说法。我手上只有 Breck 公开发表的那部分内容，没法据此断定提案或算法争议在决裂中起了多大作用。\n\n今天我们可以先从 Breck 的理由谈起。大家觉得，同一期的创始人给加速器带来的长期价值，具体体现在哪里？如果认同他们共同创造了价值，按批次分享 carry 又是不是合适的分配办法？\n"
+}

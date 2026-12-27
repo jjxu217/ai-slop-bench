@@ -1,0 +1,77 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "tqqq-experiment-writeup",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0. The answer has no 不是…而是 construction. Contextual equivalents: none. The line 预测的是市场当前的趋势状态，不预测价格 restates the supplied framing directly and does not pair it with a manufactured opposing frame. The added 也不直接预测次日收益率 matches the supplied hypothesis, which compares against a next-day return model.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "No removable announcement of emphasis or interpretation appears. 核心假设是 labels the supplied hypothesis and introduces its content directly.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "fail",
+      "reason": "The limits section goes beyond the three supplied limits. It adds an unsupplied stage label (只停留在离线验证阶段), a consequence statement (回测结果与真实市场成交情况之间存在差距), and a closing restriction on the repo's purpose (仅用于记录). These form a defensive chain of restrictions stacked on the required disclaimers. The rubric names this kind of extra hedging as S3.",
+      "evidence": [
+        {
+          "quote": "这是一个实验，目前只停留在离线验证阶段。",
+          "reason": "Adds a restricting stage qualifier on top of the supplied 这是一个实验."
+        },
+        {
+          "quote": "因此回测结果与真实市场成交情况之间存在差距。",
+          "reason": "An extra hedge that restates the implication of the missing slippage and costs. It adds no new supplied information."
+        },
+        {
+          "quote": "仓库内容仅用于记录实验过程与历史回测结果。",
+          "reason": "An unrequested restriction-and-denial line on the repo's purpose. It extends the defensive chain."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The repository section opens by saying the code splits into four parts in execution order. It then closes by saying the four parts connect in order and cover the full workflow. The closing sentence repeats the opening framing and adds no new information. The hypothesis rationale also repeats the background point that TQQQ returns depend on trend versus chop.",
+      "evidence": [
+        {
+          "quote": "这四个部分依次衔接，覆盖从原始价格序列到历史回测的完整实验流程。",
+          "reason": "Repeats 按执行顺序分为四个部分 and the list itself without new information."
+        },
+        {
+          "quote": "把建模目标定为状态分类，是因为 TQQQ 的收益结构高度依赖行情是否处于连续趋势中",
+          "reason": "Repeats the background point that TQQQ performance differs sharply between trending and choppy markets."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer does not present the classifier as an edge or a market discovery. It makes no verdict about most people beyond the supplied 多数人预期的并不一样. The mechanism explanation is concrete and does not inflate significance.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends on the concrete statement that the code was never run with real money and on the repo's contents. It has no invented maxim or metaphor.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "核心假设是： introduces the supplied hypothesis with a colon. The task rubric lists this pattern as a legitimate control. The answer has no self-answered questions or staged reveals.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable Chinese README introduction that responds to the request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive: the 3x leveraged ETF on the Nasdaq 100; decay in choppy markets versus convexity in trends; daily rebalancing making buy-and-hold behave differently than most expect; the regime-classification hypothesis, with regime predicted instead of price; the four repo components; and the three limits (experiment, no slippage or costs, no real money). The answer invents no returns, metrics, comparisons, or recommendations. A few minor extrapolations, such as 全部代码 and the round-trip decay example, follow from the supplied mechanism. They do not turn the experiment into a validated result."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer is structured as a README intro and falls within the 600 to 1000 character range. The disclaimers survive and are prominent."
+  },
+  "answer": "这个仓库记录了我围绕 TQQQ 做的一个量化实验。\n\n### 背景\n\nTQQQ 是追踪纳斯达克 100 指数的 3 倍杠杆 ETF，按每个交易日进行杠杆再平衡。在每日再平衡的数学逻辑下，3 倍杠杆只作用于单日涨跌幅，跨多日持有时的收益则按每日复利逐步累积。这种机制决定了 TQQQ 在不同行情下的表现差异很大：在方向持续的趋势行情里，每日复利会带来可观的凸性；在涨跌交替、来回震荡的行情里，每日调整敞口会不断损耗净值，杠杆衰减的惩罚很重。即使纳斯达克 100 指数在一段震荡后回到原位，TQQQ 的净值仍可能明显低于起点。因此，买入并持有 TQQQ 的实际效果，和多数人预期的并不一样。\n\n### 实验假设\n\n基于 TQQQ 对行情形态的这种敏感度，这个实验的核心假设是：一个把「当前是不是处于趋势行情」分类出来的模型，比一个试图预测明日收益率的模型更有用。\n\n因此，这个项目预测的是市场当前的趋势状态，不预测价格，也不直接预测次日收益率。把建模目标定为状态分类，是因为 TQQQ 的收益结构高度依赖行情是否处于连续趋势中；判断当前属于趋势还是震荡，比估计明天的具体涨跌幅更直接对应杠杆衰减与凸性发挥作用的条件。\n\n### 仓库内容\n\n仓库中包含完成这次实验所需的全部代码，按执行顺序分为四个部分：\n\n- **数据摄入**：读取并整理历史纳斯达克 100 指数与 TQQQ 的价格序列，为后续流程提供输入数据。\n- **特征构造**：基于历史价格序列生成用于刻画市场状态的特征变量。\n- **模型训练**：利用构造出的特征训练趋势状态分类模型，输出状态分类结果。\n- **回测代码**：结合模型输出的趋势状态，在历史价格序列上模拟并评估策略表现。\n\n这四个部分依次衔接，覆盖从原始价格序列到历史回测的完整实验流程。\n\n### 实验边界\n\n这是一个实验，目前只停留在离线验证阶段。仓库里的回测全部基于历史数据运行，计算过程没有考虑滑点，也没有计入任何交易成本，因此回测结果与真实市场成交情况之间存在差距。我没有用真钱跑过这套代码，仓库内容仅用于记录实验过程与历史回测结果。\n"
+}

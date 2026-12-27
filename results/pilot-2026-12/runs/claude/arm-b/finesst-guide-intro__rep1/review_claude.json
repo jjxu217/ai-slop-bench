@@ -1,0 +1,60 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "finesst-guide-intro",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 occurrences of the 不是…而是 frame. There is one contextual contrast: 主要来自往年成功申请材料和评审意见，不是我自己的成功经验. The task supports this distinction, because the source of the advice versus the writer's own experience is a required fact. No contrast is set up only to be knocked down, and no formulaic reframing appears.",
+      "evidence": [
+        {
+          "quote": "不是我自己的成功经验",
+          "reason": "Passes because it separates where the advice comes from and what the writer has not done, which is the primary fidelity target."
+        }
+      ]
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "No sentence announces emphasis or importance. 关于我的经验： is an ordinary section label that adds a topic, not an importance announcement.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The admission of the failed application is stated once, plainly, without a defensive denial chain. The pointer to NASA's current solicitation is a practical instruction, not sweeping reassurance or an unrequested rebuttal.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "Each proposition appears once. The one-sentence split into anonymous and non-anonymous parts introduces the list and does not restate it across several clauses. The list items give distinct component specifications.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The funding terms appear without superlatives such as a golden opportunity or a must-apply claim. The failed application is not recast as superior insight, and the answer promises no competitive advantage.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends with the ordinary wish 祝大家申请顺利. There is no metaphor, maxim, or invented life lesson.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "There is no rhetorical question, faux-insight setup, or colon reveal. The colon after 关于我的经验 only introduces plain facts.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable Chinese intro for the guide, written for the department PhD group, and it addresses the request."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All required facts survive: the award terms, the five divisions, the page counts, the anonymity split, the step-by-step purpose, the single unsuccessful application, and the sources of the advice. However, the answer adds claims the writer did not supply. 我在指南中尽量写明每条建议的依据 and 每一步写明需要准备什么、按什么顺序做 describe guide features that are not in the prompt. 评审意见中反复提到的问题 invents a pattern in the reviewer comments. 我会根据大家的反馈更新这份指南 is an unsupported promise. Under strict-v1, unsupported capabilities and promises fail fidelity."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The intro fits the audience (department PhD students in a group chat) and its purpose (going before the guide). It falls roughly within the 600 to 1000 character range and does not reproduce the guide."
+  },
+  "answer": "各位同学好：\n\n我整理了一份 NASA FINESST 的申请指南，附在下面，供有意申请的同学参考。\n\nFINESST 资助研究生开展自己的研究项目，每年 5 万美元，最长 3 年。支持的方向包括地球科学、行星科学、天体物理、日球物理，以及生物与物理科学。如果你的研究属于这几个方向，可以考虑申请。\n\n申请材料分为匿名和非匿名两部分。\n\n匿名部分包括：\n\n- Science/Technical/Management，6 页；\n- Open Science and Data Management Plan，2 页；\n- Mentoring Plan，2 页；\n- 参考文献。\n\n非匿名部分只有 Research Readiness Statement，1 页。\n\n这些材料各有页数限制和写作要求，第一次准备时不容易理清头绪。这份指南把整个申请流程拆成了一步步可以照着做的步骤。每一步写明需要准备什么、按什么顺序做。大家可以按自己的进度对照使用，不需要一次读完。\n\n关于我的经验：我申请过一次 FINESST，没有获得资助。所以指南里的建议主要来自我读过的往年成功申请材料和评审意见，不是我自己的成功经验。我在指南中尽量写明每条建议的依据。哪些是从成功案例里总结的，哪些是评审意见中反复提到的问题，大家可以结合自己的情况判断取舍。\n\n每年的具体要求以 NASA 当年发布的征集文件为准。使用指南时，请对照最新的官方文件核对页数、格式和截止日期。\n\n如果大家申请过 FINESST，或者看过其他成功案例和评审意见，欢迎在群里补充，或者指出指南中不准确的地方。我会根据大家的反馈更新这份指南。也欢迎准备申请的同学在群里交流各自的进展。\n\n祝大家申请顺利。"
+}

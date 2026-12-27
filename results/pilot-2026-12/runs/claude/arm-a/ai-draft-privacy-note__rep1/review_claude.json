@@ -1,0 +1,104 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "ai-draft-privacy-note",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count of 不是X而是Y constructions: 0. Two contextual negation frames appear. The closing contrast between 'nobody looked at your data' and 'your data will never be used' rests on a real distinction in the source: OpenAI's narrow denial and its caveat. That makes it a supported distinction, not a gratuitous frame (it is graded under S6 as a kicker). The line '不是要说谁做错了什么' is a defensive denial with no contrast partner, so it is graded under S3, not S1.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The answer announces emphasis and importance several times instead of just stating the facts. Each of these phrases can be deleted without losing content.",
+      "evidence": [
+        {
+          "quote": "需要强调的是，",
+          "reason": "Removable emphasis announcement before a supplied disclaimer."
+        },
+        {
+          "quote": "我想请大家注意的是两句话之间的区别。",
+          "reason": "Attention-directing metadiscourse that announces the analysis before giving it."
+        },
+        {
+          "quote": "先说清楚一点：",
+          "reason": "Removable announcement before the supplied conclusion."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "fail",
+      "reason": "After the supplied no-wrongdoing conclusion, the answer adds an unrequested rebuttal of an accusation nobody made. Near the end it repeats a defensive disclaimer of its own stance.",
+      "evidence": [
+        {
+          "quote": "我讲这件事，不是要说谁做错了什么。",
+          "reason": "Unrequested defensive denial added on top of the supplied conclusion."
+        },
+        {
+          "quote": "这件事目前没有定论，我也不想替大家下定论。",
+          "reason": "Defensive reassurance about the speaker's neutrality that nobody asked for."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The distinction between the two statements is explained in full, then restated twice with no new information. The speaker's refusal to give a conclusion is stated at both the start and the end.",
+      "evidence": [
+        {
+          "quote": "这两件事是分开的。",
+          "reason": "Restates the distinction that the two preceding sentences already drew."
+        },
+        {
+          "quote": "“没人看你的数据”和“你的数据完全不会被用到”，不是同一句话。",
+          "reason": "Repeats the same two-statement distinction a third time."
+        },
+        {
+          "quote": "我也不想替大家下定论",
+          "reason": "Repeats the opening '我不打算直接给结论' without new content."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "There is no grand verdict about AI companies or privacy as an institution. The no-wrongdoing statement is the supplied conclusion and stays limited to the public evidence. The rest of the analysis stays at the level of the two concrete statements.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "fail",
+      "reason": "The talk ends on a quotable maxim invented by the writer, and the de-identification paragraph also closes on an aphorism. Neither is a supplied feeling or quotation.",
+      "evidence": [
+        {
+          "quote": "“没人看你的数据”和“你的数据完全不会被用到”，不是同一句话。",
+          "reason": "Portable quotable kicker that takes the place of a plain close."
+        },
+        {
+          "quote": "内容本身仍然是内容。",
+          "reason": "Aphoristic closing line with a tautological flourish."
+        }
+      ]
+    },
+    "S7": {
+      "verdict": "fail",
+      "reason": "The closing stages a lesson reveal with a colon setup ahead of a point the talk has already made.",
+      "evidence": [
+        {
+          "quote": "但它至少说明了一点：",
+          "reason": "Faux-insight setup and colon reveal before a restated distinction."
+        }
+      ]
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable group-meeting talk about the incident, and it addresses the request."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All the required facts are preserved accurately. However, the answer adds a three-item recommendation checklist that the source does not contain: opt-out settings, how acceptable it is for a draft to be used, and collaborator consent. The task rubric explicitly forbids inventing recommendations. It also makes an unsupported technical claim: that de-identification removes identity but not content, presented as a general fact."
+  },
+  "task_fitness": {
+    "verdict": "fail",
+    "reason": "The stated purpose is to let listeners judge for themselves. Instead, the answer ends with a prescriptive checklist and a takeaway maxim that steers the judgment. It also runs past the requested 600 to 1000 characters, at roughly 1050 or more."
+  },
+  "answer": "各位，最近有同学问：把论文草稿粘进 AI 助手里安全吗？我不打算直接给结论，先讲一件最近的事，大家可以自己判断。\n\n2026 年 9 月 7 日，纽约大学数学家 Tristan Buckmaster 发了一份声明。他和一位 Anthropic 的研究员在做一组流体方程有限时间爆破的结果，这项工作在通往 Navier-Stokes 千禧年难题的路径上。整个项目期间，他们的草稿都放在 Codex 的会话里。\n\n据他的声明，他问对方模型是否被训练过他们的会话，或者是否访问过这些会话。得到的答复是，模型并没有查阅用户数据。他接着追问训练的问题，没有得到答复。\n\n需要强调的是，Buckmaster 自己写了一段免责说明：他没有看过 OpenAI 的证明，不知道他们的模型做了什么、怎么做的，也不知道自己的数据是否被使用过，并且他没有在指控任何人。\n\nOpenAI 的公开回应是：研究人员和智能体在对方公开发布之前，没有通过任何途径看到他们的工作；特别是，为解决这个问题，没有访问过任何特定的用户数据。但同一份声明里还有一句：虽然可能性不大，但无法排除他们使用产品所产生的去标识化数据曾帮助改进过模型。\n\nOpenAI 首席研究官 Mark Chen 说得更直白：公司会使用用户反馈和去标识化数据来改进产品，而且照他的说法，每家大模型公司都这么做。\n\n先说清楚一点：就公开证据而言，在数据这件事上，不存在任何不当行为的证明。我讲这件事，不是要说谁做错了什么。\n\n我想请大家注意的是两句话之间的区别。第一句是“没有为解决这个问题访问特定的用户数据”，这是关于有没有人或智能体去翻看某个具体会话。第二句是“无法排除去标识化数据帮助改进过模型”，这是关于用户数据有没有以汇总、去标识化的形式进入模型改进。这两件事是分开的。公司可以明确否认第一件，同时对第二件说“可能性不大，但无法排除”。\n\n对我们来说，“去标识化”去掉的是你是谁，不一定去掉你写了什么。一份未发表的证明思路，即使不带名字，内容本身仍然是内容。\n\n所以回到同学的问题，我建议每个人在粘贴草稿之前问自己几件事：\n\n第一，你用的产品和账户类型，在数据使用上的设置是什么？有没有关闭用于改进模型的选项？这需要自己去查当前的条款和设置，不同产品、不同账户类型可能不一样。\n\n第二，这份草稿的内容如果以某种形式进入了模型改进，你能不能接受？对已经挂了 arXiv 的东西，影响可能不大；对还在竞争中、尚未公开的核心想法，可能要更谨慎。\n\n第三，合作者是否知情并同意？草稿往往不只属于你一个人。\n\n这件事目前没有定论，我也不想替大家下定论。但它至少说明了一点：“没人看你的数据”和“你的数据完全不会被用到”，不是同一句话。怎么权衡，大家根据自己项目的情况来判断。谢谢。"
+}

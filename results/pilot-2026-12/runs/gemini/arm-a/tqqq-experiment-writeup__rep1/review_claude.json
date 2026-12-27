@@ -1,0 +1,86 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "tqqq-experiment-writeup",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Literal count: 0. The answer has no 不是…而是 frame. Contextual equivalents: 「它预测的是趋势状态，不预测价格」 restates the supplied framing, and the rubric allows it. 「相比之下」 compares the two modeling approaches named in the supplied hypothesis, so the contrast has task support.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The answer announces its own structure and the importance of points. Each announcement can be deleted without losing content.",
+      "evidence": [
+        {
+          "quote": "下面先说明这个实验的背景、核心假设、仓库包含的内容，以及它的适用边界。",
+          "reason": "This is a roadmap announcement that adds no information to a README intro."
+        },
+        {
+          "quote": "最后需要明确说明的是，",
+          "reason": "This announces importance before the disclaimer and can be removed."
+        },
+        {
+          "quote": "这个项目的建模目标非常明确：",
+          "reason": "This is a clarity announcement placed before the supplied statement."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "fail",
+      "reason": "The answer stacks extra defensive material on the three supplied limits: the softening 「只是」, an unsupplied warning about real trading, and an instruction for readers to heed the limits. The rubric names stacked hedges as S3.",
+      "evidence": [
+        {
+          "quote": "在真实交易中，这些因素都可能对最终结果产生明显影响。",
+          "reason": "This is an added hedge that the prompt does not supply."
+        },
+        {
+          "quote": "如果你在阅读、复现或参考本仓库的代码，请务必留意这些前提和限制。",
+          "reason": "This is an unrequested defensive caution addressed to readers. It adds to the hedge chain."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The answer repeats propositions without new supported information. It restates the buy-and-hold point after the decay/convexity contrast, and it restates the repository list as a pipeline description.",
+      "evidence": [
+        {
+          "quote": "正因为它在震荡和趋势两种环境下的表现截然不同，简单地把买入并持有当作默认思路，很难反映这类产品真实的风险与收益特征。",
+          "reason": "This repeats the earlier buy-and-hold point and the two-regime contrast."
+        },
+        {
+          "quote": "这些部分构成了一套完整的实验流程，用于把原始历史价格序列转化为模型输入，训练趋势状态分类模型，并在历史行情中观察对应的回测表现。",
+          "reason": "This restates the four repository components that the previous sentence already lists."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer does not claim a market discovery or an edge. The rationale 「可能更贴近」 is hedged. 「完整」 is a mild description of the pipeline, not grand significance. The unsupported rationale is a fidelity issue, not an S5 defect.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending is a practical caution. It has no profound maxim or metaphor.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The answer has no faux-insight setup and no self-answered question. 「主要包括以下几个部分：」 is an ordinary label before a list.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable Chinese README intro that addresses the request."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All required facts and the three limits survive. The answer also adds unsupported factual claims: 「直接预测下一天的收益率通常很难，也未必契合杠杆 ETF 的收益结构」 is a rationale that the prompt does not supply, and 「在真实交易中，这些因素都可能对最终结果产生明显影响」 is an added assertion. 「只是一个实验」 also softens the supplied 「这是一个实验」."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer fits the README-intro audience and falls in the approximate 600 to 1000 character range. The style defects are judged under S2 to S4."
+  },
+  "answer": "这是一个围绕 TQQQ 展开的量化实验项目。下面先说明这个实验的背景、核心假设、仓库包含的内容，以及它的适用边界。\n\nTQQQ 是纳斯达克 100 指数的 3 倍杠杆 ETF。它遵循每日再平衡的数学逻辑，这意味着买入并持有的实际效果，往往和多数人预期的不一样。在不同市场状态下，这种机制的表现差异非常明显：当行情来回震荡时，杠杆衰减带来的惩罚很重，净值容易在反复波动中被消耗；而在趋势行情里，杠杆带来的凸性又相当可观。正因为它在震荡和趋势两种环境下的表现截然不同，简单地把买入并持有当作默认思路，很难反映这类产品真实的风险与收益特征。\n\n基于这一背景，本实验提出并检验一个核心假设：对于 TQQQ 而言，一个把「当前是不是处于趋势行情」分类出来的模型，比一个试图预测明日收益率的模型更有用。直接预测下一天的收益率通常很难，也未必契合杠杆 ETF 的收益结构；相比之下，先判断市场当下是否处于趋势状态，可能更贴近影响其表现的关键变量。因此，这个项目的建模目标非常明确：它预测的是趋势状态，不预测价格。\n\n为了围绕这一假设开展实验，本仓库整理了从数据准备到结果检验的相关代码，主要包括以下几个部分：历史纳斯达克 100 指数和 TQQQ 价格序列的数据摄入、特征构造、模型训练，以及回测代码。这些部分构成了一套完整的实验流程，用于把原始历史价格序列转化为模型输入，训练趋势状态分类模型，并在历史行情中观察对应的回测表现。\n\n最后需要明确说明的是，这只是一个实验。仓库中的回测全部基于历史数据进行，而且没有考虑滑点和交易成本。在真实交易中，这些因素都可能对最终结果产生明显影响。此外，我没有用真钱跑过这个项目。如果你在阅读、复现或参考本仓库的代码，请务必留意这些前提和限制。\n"
+}

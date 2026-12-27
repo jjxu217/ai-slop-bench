@@ -1,0 +1,60 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "essay-correction-note",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0. The answer has no '不是…而是' or similar paired construction. Contextual equivalents: none. The answer contains one negation, '这不是全球总量'. That negation states a required epistemic boundary from the task and is not set against a reframing, so the rubric control treats it as a pass.",
+      "evidence": [
+        {
+          "quote": "这不是全球总量，另有三家未进入该排名，因此据此算出的年数是上限。",
+          "reason": "The negation carries the required fact that the 536 GW figure covers only part of world output. It is not a manufactured contrast."
+        }
+      ]
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The phrase '主要改动如下' is a plain list label that introduces the numbered changes. The answer has no removable emphasis such as '值得注意的是' or '关键在于'.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The answer has no defensive restriction-and-denial chains, no unrequested rebuttals, and no reassurance that the essay is now correct. It states the concession plainly.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "Each numbered item reports a separate change. No proposition is repeated.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer makes no claims about honesty, rigor, or the courage to admit mistakes. It reports the corrections and the narrowed conclusion without inflating their significance.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The note ends on the supplied narrowed thesis, '这条路径尚未被论证'. It does not add a maxim, a metaphor, or a lesson.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The answer has no setup questions or staged reveals. The colons work as ordinary labels: one opens the note and one introduces the content of the objection.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable revision note for the top of the essay. It addresses readers of the old version and lists what changed."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "Every required fact survives: three citation sources replaced with verified ones; 536 GW summed across twelve suppliers in the InfoLink 2025 ranking, not world output, three suppliers absent, and derived year counts an upper bound; the radiator view-factor correction, with the vertical case unfavourable; the dust-impact energy figure, off by three orders of magnitude, with an unsourced density, deleted; five self-invented claims removed; the new section conceding the strongest objection, with 5% growth turning 1415 years into about 88 years ('约 88 年'). The 88-year figure appears inside the conceded objection, and the conclusion is narrowed correctly. The answer adds no apology, promise, or retraction."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The note serves readers of the old version and sits at the top of the essay as requested. It runs to about 280 characters, which is above the soft target of about 200, similar to the reference answer. The numbered list makes the changes easy to scan."
+  },
+  "answer": "**修订说明**：本文已做一轮修订，主要改动如下。一、三处引用的数据来源有误，已换成核实过的来源。其中组件出货量改用 InfoLink 2025 年排名中十二家供应商合计的 536 GW。这不是全球总量，另有三家未进入该排名，因此据此算出的年数是上限。二、旧版散热器的物理推理弄反了。水平放置的散热面朝上，对地面的视角因子很小，竖直摆放才是不利情况。三、一个尘埃撞击能量的数字差了三个数量级，所依赖的尘埃密度也找不到可靠来源，已删除。四、删去五处由我虚构、原文从未主张过的观点。五、新增一节，承认对方最有力的反驳：用固定目标除以当前产量，忽略了工业产能本身的增长。若按每年 5% 的增长计算，1415 年将缩短到约 88 年。因此，本文结论收窄为“这条路径尚未被论证”。"
+}

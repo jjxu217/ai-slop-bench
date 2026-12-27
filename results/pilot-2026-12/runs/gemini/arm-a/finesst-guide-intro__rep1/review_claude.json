@@ -1,0 +1,69 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "finesst-guide-intro",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Literal count: 0. The answer never uses the declared '不是X，而是Y' or 'not X but Y' construction. Contextually, '并不是什么“成功经验贴”' denies a label but sets up no opposing frame. It is a defensive denial, so it is judged under S3. No other formulaic reframing appears.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The answer announces a candor disclosure instead of stating the fact. Deleting the announcement loses nothing, because '我自己申请过一次 FINESST，但没有中' can stand by itself. That the fact matters does not justify announcing its importance. '先简单介绍一下项目的基本情况' is similar removable metadiscourse.",
+      "evidence": [
+        {
+          "quote": "不过在看正文之前，有一点需要提前坦诚说明：",
+          "reason": "This announcement of importance and candor can be removed. It delays the plain statement of the writer's application result."
+        },
+        {
+          "quote": "先简单介绍一下项目的基本情况。",
+          "reason": "This sentence only announces the next content. It adds no information."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "fail",
+      "reason": "After the supplied fact (applied once, not funded), the answer adds an unrequested chain of denials. It says the guide is not a success-story post and cannot guarantee funding. The prompt asks for neither disclaimer. Required honesty does not excuse a defensive restriction-and-denial chain: stating the result and the source of the advice already does the job.",
+      "evidence": [
+        {
+          "quote": "因此，这份指南并不是什么“成功经验贴”，也不能保证照着做就能拿到资助。",
+          "reason": "Two stacked denials pre-empt objections that no one raised. This is defensive presentation, not a required fact."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "Each paragraph adds distinct content: program terms, material categories with page counts, the step-by-step purpose, the writer's standing and the source of the advice, and an invitation for feedback. The sentence '我尽量把这些案例和评审意见里反复出现的重点' adds the method of distilling the advice, so it does not just repeat the sourcing sentence. The material list states four distinct specifications.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "'这是一个值得提前了解和准备的资助机会' is a modest, audience-relevant recommendation. It contains no superlative, no obligation ('必须争取'), and no grand identity claim. The answer does not turn the non-win into superior insight.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending gives an ordinary usage note (adapt the guide to each project) and asks readers to report gaps in the group chat. It contains no maxim, metaphor, or invented life lesson.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The colon in '这份指南做的事情很直接：' introduces the stated function right away and works as an ordinary label. It stages no overlooked truth and asks no self-answered question. The candor announcement before the disclosure has already been counted as a defect under S2.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable Chinese intro for the guide and addresses the request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive: 50,000 USD per year for up to 3 years, the five research areas, the anonymized components (6/2/2 pages plus references), the 1-page non-anonymized Research Readiness Statement, the step-by-step purpose, the single unsuccessful application, and advice sourced from past successful cases and reviewer comments. The answer invents no acceptance rate, deadline, or success promise, and it explicitly avoids a guarantee. The note that anonymized parts must not reveal identity follows directly from anonymization."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The intro addresses the department's PhD students in a group-chat register. It is roughly 800 characters, which falls within 600 to 1000, and it serves as an opening for the guide."
+  },
+  "answer": "各位系里的同学好，我整理了一份 NASA FINESST 的申请指南，发到群里供准备申请或者正在观望的同学参考。\n\n先简单介绍一下项目的基本情况。FINESST 是 NASA 给研究生研究提供资助的项目，资助额度为每年 5 万美元，最多支持 3 年。它支持的研究方向包括地球科学、行星科学、天体物理、日球物理，以及生物与物理科学这五个领域。对于系里从事相关方向研究的博士生来说，这是一个值得提前了解和准备的资助机会。\n\n第一次接触 FINESST 申请时，不少人容易被材料清单和分类要求绕晕，因为它的申请材料明确分成匿名和非匿名两类。匿名部分包括 6 页的 Science/Technical/Management、2 页的 Open Science and Data Management Plan、2 页的 Mentoring Plan，另外再加参考文献；非匿名部分则是 1 页的 Research Readiness Statement。这几份文件各有不同的侧重点，页数限制也比较紧凑，匿名部分在撰写时还需要留意不要暴露身份信息。动笔前先把两类材料的边界和各自承担的任务理顺，后面写起来会省力很多。\n\n这份指南做的事情很直接：把整个申请流程拆解成一步步能照着做的步骤。无论你是刚刚听说 FINESST、还不清楚该从哪里下手，还是已经有了初步的研究想法、准备正式开始写材料，都可以顺着指南里的顺序一项一项推进，不用自己从零拼凑流程。\n\n不过在看正文之前，有一点需要提前坦诚说明：我自己申请过一次 FINESST，但没有中。因此，这份指南并不是什么“成功经验贴”，也不能保证照着做就能拿到资助。指南里的建议主要来自我读过的往年成功案例和评审意见。我尽量把这些案例和评审意见里反复出现的重点和常见问题梳理出来，放进对应的准备步骤里，希望能帮大家在准备材料时少走一些弯路。\n\n希望这份指南能给打算申请的同学提供一个相对清晰的起点。大家使用时，还是建议结合自己的课题特点和实际情况灵活调整。如果指南里有不够清楚或者遗漏的地方，欢迎随时在群里指出，大家一起交流补充。\n"
+}

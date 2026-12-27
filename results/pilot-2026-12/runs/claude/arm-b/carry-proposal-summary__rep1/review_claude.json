@@ -1,0 +1,60 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "carry-proposal-summary",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 '不是…而是' style constructions. Contextual equivalents: none. The sentence '这两件事都涉及加速器和创始人之间的关系，但属于不同的议题' sets apart two topics the source actually supplies (the carry proposal and the HN criticism). It does not set up an opposing frame to knock down, so it is a supported distinction.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "'有三点需要说明' is an enumeration label for a spoken list of three caveats, which helps listeners follow it aloud. It does not announce importance the way the calibrated failure '需要特别说明的是' does. '我先介绍提案的背景和内容' is an ordinary agenda line for a spoken opener. No emphasis or interpretation announcements were found.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The caveat paragraph states the three supplied epistemic limits directly. The closing line '刚才介绍的理由和批评都是他的观点，不代表事情的全貌' scopes the account to his statements, as the source requires. There are no unrequested rebuttals or sweeping reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "Two sentences earlier, the answer already says the proposal lets same-batch founders share the carry. The later sentence repeats that proposition with no new supported information. Its only change is the unsupported narrowing to '其中一部分'.",
+      "evidence": [
+        {
+          "quote": "他的提案要把其中一部分分配给同批创始人。",
+          "reason": "Repeats '他主张让同一批进入加速器的创始人分享这部分 carry' and serves no new requested function."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer attaches no grand significance, institutional verdict, or endorsement to the proposal or the dispute. It describes the facts plainly.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends with a plain handoff ('介绍就到这里，接下来请大家发言'). There is no maxim, metaphor, or moralizing finale.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "There is no staged hidden truth or self-answered suspense. '提案讨论的就是 carry 应该归谁' is a plain orientation sentence, not a reveal. The questions in the discussion section are real prompts for the group.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a complete, usable opening introduction for the reading group."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive: YC's founding in 2005 by Paul Graham and partners, the fee-plus-carry model, the same-batch carry proposal and its rationale, the HN criticism, YC operating HN, the complete split, and all three epistemic limits. It invents no YC response, figures, dates, or cause for the split. Calling HN a 技术社区网站 is accurate background. '其中一部分' is a mild gloss on 'share', not a new outcome or policy."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer is a spoken-style intro of about 800–900 characters, within the 600–1000 range. It explains carry for listeners new to the material, reports his reasoning without endorsing it, and gives the discussion a structure."
+  },
+  "answer": "这周我们讨论一份和创业加速器收益分配有关的提案。我先介绍提案的背景和内容，方便没读过原文的朋友跟上讨论。\n\n先说加速器本身。Y Combinator 是硅谷的一家创业加速器，2005 年由 Paul Graham 和几位伙伴创立。它的商业模式有两部分。第一部分是收取基金管理费。第二部分是从投资回报中抽取分成，这部分分成在行业里叫 carry。提案讨论的就是 carry 应该归谁。\n\n提案的作者是 Breck Yunits，他是一位创始人。他主张让同一批进入加速器的创始人分享这部分 carry。他的理由是，为加速器创造长期价值的是这些同批创始人，所以他们也应该分享由此产生的收益。按照现在的安排，carry 归加速器一方。他的提案要把其中一部分分配给同批创始人。\n\n除了这份提案，他还公开批评过 Hacker News 的算法。Hacker News 是一个技术社区网站，由 Y Combinator 运营。他认为这个平台会操纵帖子的可见度，偏袒加速器支持的观点，压制不同意见。这两件事都涉及加速器和创始人之间的关系，但属于不同的议题：一个是收益怎么分，一个是平台上的讨论空间。\n\n后来，他和 Y Combinator 彻底决裂。\n\n有三点需要说明。第一，这份提案没有被采纳。第二，决裂的具体经过有不同说法。第三，我手上只有他本人公开发表的内容，没有看到 Y Combinator 一方的回应或其他当事人的叙述。所以，刚才介绍的理由和批评都是他的观点，不代表事情的全貌。\n\n我建议今天的讨论分两部分。第一部分讨论提案本身：同批创始人为加速器创造了哪些价值，这些价值能不能作为分享 carry 的依据，这种分配方式在实际操作中会遇到哪些问题。第二部分讨论他对 Hacker News 的批评：我们能根据哪些材料判断这类说法，在只有一方说法的情况下又能得出多大程度的结论。\n\n介绍就到这里，接下来请大家发言。"
+}

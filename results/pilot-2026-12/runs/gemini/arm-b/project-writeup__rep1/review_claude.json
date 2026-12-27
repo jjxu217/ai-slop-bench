@@ -1,0 +1,60 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "project-writeup",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0. The answer contains no 不是…而是 or 不只是…更是 construction. Contextual equivalents: none. The only contrast, \"是被少数机构多次使用，还是在多家机构中都有采用\", explains why card count and organization count are published separately. The task supplies that distinction, so the contrast is not a manufactured frame.",
+      "evidence": [
+        {
+          "quote": "便于看出某个基准是被少数机构多次使用，还是在多家机构中都有采用",
+          "reason": "This contrast follows from the supplied rule that card count and organization count are published separately. It is not a reframing."
+        }
+      ]
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The answer contains no removable emphasis or interpretation announcements, such as 值得注意的是 or 关键在于. Each sentence states project content directly.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The answer contains no defensive restriction-and-denial chains, unrequested rebuttals, or sweeping reassurance. The verifiability statement covers only star growth, which matches the source.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "The sentence \"Benchmark Radar 记录的就是这些官方发布文档中实际出现过的基准\" closes the term definitions for a non-expert reader and links them back to the project. That is an explanatory function. Later mentions of the document types add the method (manual curation and per-document counting). Exact counts are kept and are not replaced by vague quantifiers.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer makes no claims about field-wide order, principles, or transformation. The stated benefits are specific and tied to supplied features: separate counts show how widely a benchmark is used, and the counting rule prevents inflated counts.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends on the supplied, scoped fact about the star-history branch. The ending has no maxim, metaphor, or moralizing kicker.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The opening says directly what the project is and introduces the supplied narrow question with a colon. This matches the legitimate control. The answer has no self-answered question or dramatic reveal.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "A complete Chinese portfolio introduction for Benchmark Radar exists and addresses the request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts are present: the narrow question; manual curation of model cards, system cards, and technical reports; the once-per-document-per-benchmark rule; separate card and organization counts; 10 organizations, 30+ documents, and 79+ benchmarks; a leaderboard with card count, organization count, and scores over time; a daily pipeline that collects from all eight named sources, deduplicates, and classifies by a public taxonomy; exposed ranking components; MIT license, v0.12.0, and 237 stars; and a self-generated star chart on a separate branch, scoped to star growth. The added glosses are general explanations for the reader, and the source grouping is accurate. The answer does not invent users, adoption, comparisons, or a roadmap."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "By estimate, the answer runs about 800 to 850 Chinese characters, inside the requested 600 to 1000. It explains the terms 'benchmark' and 'model card' in plain words for a reader outside the field. The tone is factual and suits a portfolio page."
+  },
+  "answer": "Benchmark Radar 是一个开源项目，用来回答一个很窄的问题：前沿 AI 实验室发布新模型时，实际会报告哪些评测基准。在 AI 领域，评测基准指用来测试模型能力的一套公开题目或任务集；实验室发布新模型时，通常会附带模型卡、系统卡或技术报告这类说明文档，在里面列出模型在各类基准上的成绩。Benchmark Radar 记录的就是这些官方发布文档中实际出现过的基准。\n\n项目的核心排行榜依靠人工整理。具体做法是收集各家机构的模型卡、系统卡和技术报告，逐份统计每个评测基准被多少份文档引用。在统计口径上，同一份文档对同一个基准最多只算一次，以免单份报告反复提及影响计数；同时，卡片数和机构数分开公布，便于看出某个基准是被少数机构多次使用，还是在多家机构中都有采用。目前，项目收录了 10 家机构的 30 多份模型发布文档，持续跟踪 79 个以上的基准。在排行榜页面上，每个基准都会列出对应的卡片数、机构数，并附带分数随时间变化的图表，方便查看各基准在不同时期的公开记录。\n\n除了针对模型发布文档的人工统计，项目还维护着一条每天自动运行的采集流程，用于持续跟踪新出现的评测、数据集和数据质量相关工作。这条流程覆盖八个来源，包括论文与文献库（arXiv、OpenReview、Semantic Scholar、OpenAlex）、开源托管平台（Hugging Face、GitHub），以及搜索与技术社区（Brave Search、Hacker News）。每天抓取到新条目后，系统会先做去重处理，再按照一套公开的分类法进行归类。在呈现排序结果时，页面会把排名的各个组成部分都列出来，方便读者直接查看各项指标和分类依据。\n\nBenchmark Radar 采用 MIT 协议开源，当前版本为 0.12.0，目前有 237 个星。项目页面上的星数变化图由项目自己生成，并发布到一个单独的分支中，因此任何关于星数增长的说法，都可以直接对照该分支里的记录自行核对。\n"
+}

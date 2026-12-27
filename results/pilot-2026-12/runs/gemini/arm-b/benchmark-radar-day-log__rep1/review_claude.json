@@ -1,0 +1,68 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "benchmark-radar-day-log",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 occurrences of 不是…而是 or similar declared contrast frames. Contextual equivalents: none. The '原来的交互和入口都没有砍掉' clause states that features were kept, which the source supports. It does not set up an opposing frame.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The opening sentence lists the three topics and '先说页面结构' labels the first section. A daily log can use this kind of short roadmap, and neither one announces importance or tells the reader how to interpret anything. '真正的排名数据' adds slight emphasis but is not an announcement of importance.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The negations carry design information that the source supplies: no diagonals, and no line for third-party rows. The retained-features sentence repeats itself (judged under S4), but it does not deny objections nobody raised and does not reassure in sweeping terms.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "Several propositions are restated without new supported information. 'Leaves the site' is immediately restated as 'cannot go back to the previous page'. A general claim that nothing was cut is followed by the specific list of retained features. 'No comparable metric' is restated as 'forcing a line has no basis'. The task rubric flags exactly this restating pattern as the secondary target.",
+      "evidence": [
+        {
+          "quote": "就会直接离开本站，退不回刚才的页面",
+          "reason": "'退不回刚才的页面' restates '直接离开本站' and adds no new information."
+        },
+        {
+          "quote": "原来的交互和入口都没有砍掉，筛选、展开全部、默认收起这些功能都原样保留",
+          "reason": "A general statement that nothing was cut, followed by the concrete list that says the same thing."
+        },
+        {
+          "quote": "那些数据行之间连可比的度量标准都没有，强行连线没有任何依据",
+          "reason": "The second clause restates the first in general terms and adds no new fact."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer makes no grand claims about user experience, honest visualization, or project values. Benefits stay concrete, such as '进页面就能先看榜单' and back/forward returning to the right state, and the supplied facts support them.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends on a concrete explanation of why third-party rows get no line. It contains no maxim, metaphor, or moral, and the '撒谎' line comes from the supplied reasoning about this dataset.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "There are no self-answered questions, staged reveals, or colon reveals. The colons introduce plain lists or descriptions.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "A complete daily dev log in Chinese that covers the requested change."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts are present: the leaderboard was sixth, behind five named blocks including the 480px chart; it now shows five summary rows and then the 80-row table; filters, expand-all, and default-collapsed are kept and old links work; history was overwritten so back left the site; eight navigation kinds now add history and six overwrite, with examples; a listener re-renders; no cost data exists, so an invented axis would be lying; the line is stepwise and jumps only on new records, with no diagonals; scraped third-party rows get no line. The answer adds explanations not in the source, such as avoiding one history entry per keystroke. These are inferences from the given examples, not invented metrics, feedback, or plans."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer is about 770 characters, within the 600–1000 range. It is a plain dev log written for people who follow the project."
+  },
+  "answer": "今天的开发日志主要交代排行榜页面的一次改动，涉及页面结构、返回导航和图表三个部分。\n\n先说页面结构。以前排行榜页面把排名放在第六块，前面依次压着方法说明、证据条、发现面板、搜索框和一张 480 像素高的图。读者打开这个页面，得先往下划过这五块内容，才能看到真正的排名数据。今天把排名直接放到了最前面：最上方先是五行摘要，紧接着就是完整的 80 行表格，进页面就能先看榜单。原来的交互和入口都没有砍掉，筛选、展开全部、默认收起这些功能都原样保留，之前发出去的旧链接也依然能正常打开。\n\n第二处修了浏览器的返回导航。之前页面里每次修改地址，走的都是覆盖当前历史记录的方式，不会新增记录。带来的直接问题是，用户在页面里搜过内容、点开某一项查看之后，一旦按浏览器返回键，就会直接离开本站，退不回刚才的页面。这次把会改动地址的操作拆成了两类：八类导航操作会新增历史记录，比如切换视图、点击某一项，让浏览器能记住浏览轨迹；另外六类操作仍然覆盖当前历史记录，比如在筛选框里打字，避免每输入一个字就往历史栈里塞一条记录。同时给页面加了监听，在历史记录变化时触发重新渲染，现在点击浏览器的返回和前进都能准确回到对应状态。\n\n第三处改动在图表上。之前有人想要一条成本对准确率的前沿线，但这份数据里任何分数都没有成本数据，为它编一个轴就是撒谎，因此没有按这个方向做。现在的图表改成画阶段式最好成绩：线条横着走一段，再竖着跳上去，而且竖向跳动只发生在后面的模型真的破了纪录时。两个纪录点之间不画斜线，因为斜线会暗示中间存在实际并不存在的数值。至于抓来的第三方分数，图上干脆不画这条线，因为那些数据行之间连可比的度量标准都没有，强行连线没有任何依据。\n"
+}

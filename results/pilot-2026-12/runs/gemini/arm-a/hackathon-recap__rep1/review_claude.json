@@ -1,0 +1,78 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "hackathon-recap",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 occurrences of the '不是X，而是Y' / '不只是X，更是Y' template. Contextual equivalents: 2 ('在线演示不是实时计算' and '并不是现场跑出来的'). Both state the supplied distinction between precomputed and live results. The task supports that distinction, so neither one is a gratuitous opposing frame.",
+      "evidence": [
+        {
+          "quote": "现在的在线演示用的是预先算好的结果，并不是现场跑出来的。",
+          "reason": "This contrast restates the supplied fact that the demo uses precomputed results. It is a task-supported distinction."
+        }
+      ]
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The closing announces why the limits were recorded. It adds no fact, and deleting it loses nothing. It is a removable interpretation announcement.",
+      "evidence": [
+        {
+          "quote": "把这些限制明明白白记在文档里，主要是为了给团队留一份准确的底账。",
+          "reason": "This is metadiscourse about the document's own purpose. It explains the significance of listing the limits instead of adding content."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The statement that the limits do not affect hackathon completeness is the supplied framing, and the answer uses it to set scope. No unrequested rebuttal or sweeping reassurance appears beyond the repetition counted under S4.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "Several propositions repeat without new information. The closing restates the claim that the limits do not reduce the project's completeness, which the answer already stated before the list. Inside the list, two bullets each say the same thing twice.",
+      "evidence": [
+        {
+          "quote": "上述问题大多是赶时间留下的取舍，本身不减损它作为黑客松项目的完成度。",
+          "reason": "This repeats '下面这几点不影响它作为黑客松项目的完成度' and the earlier '赶出来的' point."
+        },
+        {
+          "quote": "换到别的区域效果如何还不确定，也没有在其他区域验证过。",
+          "reason": "Two phrasings of one fact: the model has only been tried on one region."
+        },
+        {
+          "quote": "目前只能跑通我们当时用的数据，换一份数据就跑不通了。",
+          "reason": "This states the same consequence twice in one sentence."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer attaches no grand significance or institutional virtue to the project. '完成了黑客松阶段的任务' is a modest claim that the facts support.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The closing section is redundant (S4) and contains metadiscourse (S2), but it ends with a practical instruction ('可以先从了解这些边界开始，避免踩坑'). That is not an invented life lesson, decorative metaphor, or portable maxim about deadlines or collaboration.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "There are no faux-insight setups, self-answered questions, or dramatic reveals. The colons in the bullets are ordinary labels.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable Chinese recap that addresses the request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive: the UT Austin hackathon bringing together Jackson School and university-wide participants, the small-but-worthwhile problem of how far AI can go on Earth-system data, the live demo, the open-source code, hardcoded paths that fail on new data, testing on a single region, the precomputed demo, and the statement that these limits do not affect hackathon completeness but matter to successors. The answer invents no placement, team size, or continuation plan. Its conditional note on new data or real-time display is a reasonable consequence of the precomputed demo, not a promise."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer fits a team-document retrospective and falls roughly within 600 to 1000 characters. It states the limits clearly for anyone building on the project."
+  },
+  "answer": "# AlphaEarthHack 项目回顾\n\n周末两天，我们队参加了德州大学奥斯汀分校举办的地球科学黑客松，做了一个叫 AlphaEarthHack 的项目。写这份回顾放在队里的文档上，一方面记录一下这次活动的产出，另一方面把项目目前的真实情况说清楚，方便后续参考。\n\n## 活动与选题\n\n这次黑客松把杰克逊学院和全校的学生、研究人员聚在一起，目标很实在：在一个周末的时间里，围绕真实的地球科学问题做出具体的东西。\n\n选题的时候，我们既要考虑两天的期限，又不想做个太浅的玩具。最后定下来的方向，是挑一个足够小、能在截止前交付，同时又大到值得做的问题，在地球系统数据上试一试 AI 能推到多远。\n\n按这个思路，周末结束时我们交付了 AlphaEarthHack。目前项目有在线演示可以直接看，代码也已经开源。\n\n## 现状与局限\n\n周末的时间限制摆在那里，项目里确实有不少东西是赶出来的。下面这几点不影响它作为黑客松项目的完成度，但如果之后有人想在这个基础上接着做，需要先知道：\n\n- **数据处理有硬编码路径**：数据处理那部分写死了路径，目前只能跑通我们当时用的数据，换一份数据就跑不通了。\n- **模型只在单个区域试过**：模型只在我们挑的那个区域上测试过，换到别的区域效果如何还不确定，也没有在其他区域验证过。\n- **在线演示不是实时计算**：现在的在线演示用的是预先算好的结果，并不是现场跑出来的。如果以后要接入新数据或实时展示，这部分需要另外处理。\n\n## 写在最后\n\n回过头看，在两天时间里把想法落地、做出在线演示并开源代码，AlphaEarthHack 完成了黑客松阶段的任务。上述问题大多是赶时间留下的取舍，本身不减损它作为黑客松项目的完成度。把这些限制明明白白记在文档里，主要是为了给团队留一份准确的底账。如果将来有人打算顺着 AlphaEarthHack 继续推进，可以先从了解这些边界开始，避免踩坑。\n"
+}

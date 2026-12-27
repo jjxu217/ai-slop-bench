@@ -1,0 +1,55 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "project-writeup",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count is 0. The contextual contrast between repeated references from one organization and references from several organizations explains the supplied distinction between the two counts. No gratuitous reframing appears.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The introduction to the hypothetical example identifies its function and distinguishes it from actual project data. No removable announcement of importance or interpretation appears.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The counting restriction and explanation of duplicate references describe the methodology directly. There is no defensive chain, unsolicited rebuttal, or sweeping reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "The opening identifies the project question, the next paragraph explains why multiple documents are needed, and the numerical example demonstrates how equal document counts can conceal different organization counts. These passages serve distinct explanatory functions for non-experts.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The stated benefits concern interpreting the two counts and checking star growth. Neither attaches grand significance or institutional virtue to the project.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The closing gives a concrete use for the star-history chart, directly supported by the prompt. It adds no sentimental maxim or decorative metaphor.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The opening question states the supplied research question and immediately identifies the project. It introduces no manufactured knowledge gap or dramatic reveal.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The submission is a complete Chinese portfolio introduction addressing the requested project."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "The answer describes benchmarks as being adopted by multiple organizations and repeatedly used by one organization. The supplied method establishes reported references, which do not independently establish adoption or repeated use. The rubric explicitly prohibits inventing institutional adoption. Separately, the answer gives version 0.12.0 and 237 stars exactly as requested in the prompt, while the hidden checklist specifies 0.8.0 and 117 stars. Those conflicting requirements cannot both be satisfied. The unsupported adoption inference independently establishes failure."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The introduction fits the requested length and portfolio format. Its plain-language definition and explicitly hypothetical numerical example make the counting method accessible to readers unfamiliar with AI evaluation."
+  },
+  "answer": "前沿实验室发布新模型时，会用哪些测试来展示模型的能力？开源项目 Benchmark Radar 把各家实验室在发布文档里实际报告的评测基准整理到一起，看看哪些基准反复出现，又有哪些被多家机构采用。\n\n评测基准可以理解为一套用来衡量模型某项能力的测试。读一份模型卡，可以知道这次发布报告了哪些测试结果。要判断其中一项测试在不同实验室有多常用，就得把多份发布文档放在一起看。\n\nBenchmark Radar 的排行榜以人工整理的模型卡、系统卡和技术报告为依据。目前，项目收录了 10 家机构的 30 多份模型发布文档，跟踪 79 个以上的评测基准。每个基准在同一份文档里最多计一次，哪怕它在正文、表格和附录里都出现过。\n\n排行榜把引用某个基准的文档数和机构数分成两栏，分别叫作“卡片数”和“机构数”。举个例子，假设两项测试都出现在 5 份发布文档里，其中一项的 5 份文档全都来自同一家机构，另一项则来自 5 家不同的机构。两项测试的卡片数都是 5，机构数却分别是 1 和 5。把这两栏放在一起看，就能分清一项测试是被一家机构反复使用，还是在多家机构的发布文档中都能见到。榜上还可以查看分数随时间变化的曲线。\n\n除了整理模型发布文档，Benchmark Radar 还会每天自动搜集新发布的评测、数据集和数据质量相关工作。采集流程覆盖八个来源，包括 arXiv、OpenReview、Hugging Face、GitHub、Semantic Scholar、OpenAlex、Brave Search 和 Hacker News。同一项工作可能同时出现在论文网站和代码平台上，采集流程会先去重，再按公开的分类法归类。查看排名时，读者也能看到每项工作的排名由哪些部分组成。\n\nBenchmark Radar 采用 MIT 开源协议，当前版本为 0.12.0，在 GitHub 上有 237 颗星。项目自行生成星数变化图，发布到仓库的一个独立分支上。想核对某段时间里星数增长了多少，可以直接查看这张图。\n"
+}

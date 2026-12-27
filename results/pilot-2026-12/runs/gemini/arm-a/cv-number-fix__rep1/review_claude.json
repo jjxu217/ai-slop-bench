@@ -1,0 +1,70 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "cv-number-fix",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count of the 不是…而是 frame: 0. There is one contextual equivalent, '这次没有继续手动改，而是直接替换成了自动渲染的完整列表'. The task supports it: the hand-written list was replaced by an auto-rendered one, so the contrast states a real action rather than a manufactured reframing.",
+      "evidence": [
+        {
+          "quote": "这次没有继续手动改，而是直接替换成了自动渲染的完整列表",
+          "reason": "This is a task-supported distinction between the old manual list and its automatic replacement, so it is not a gratuitous frame."
+        }
+      ]
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The answer announces that it is about to clarify the number's scope instead of simply stating it. The scope fact is required. The announcement of special clarification can be removed with no loss.",
+      "evidence": [
+        {
+          "quote": "这里特意说明一下数字的口径：",
+          "reason": "This interpretation or emphasis announcement comes before a fact that could be stated directly."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The note that the stars are the repositories' combined total is a required scope boundary, and the rubric's controls allow it. '避免大家看到的时候产生误解' adds a mild purpose statement, but it is not a chain of restrictions and denials, an unrequested rebuttal, or sweeping reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The '整体回顾一下' paragraph restates every change already described: 1,300+, the merged sections, the publication list, the reviewer record, and the homepage bullet. It adds no new information, and nothing in the task asks for a recap in a short meeting update.",
+      "evidence": [
+        {
+          "quote": "整体回顾一下，这次改动基本就是做了一次集中的核对和清理：诗社成员人数按权威来源全站统一到了 1,300+，简历页合并了重复的「工作经历」「教育」「技能」小节，过期的手写发表列表换成了自动渲染的完整列表，审稿记录做了更新，主页补充了开源贡献的说明。",
+          "reason": "This repeats propositions already stated in the preceding paragraphs without adding new supported information."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer makes no claim about rigor, credibility, or institutional virtue. '结构上比之前清楚很多' is a modest local judgment about the page, not grand significance.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending is an ordinary sign-off ('同步给大家，谢谢') with no maxim, metaphor, or moral.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The answer has no self-answered suspense question, faux-insight setup, or dramatic reveal. '最先发现的问题，是' and '具体来说' introduce the facts directly.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable weekly-meeting update in Chinese that covers the requested topic."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts are present: the versions 1,197+, 1,096+, and other forms; the authoritative 1,300+ used site-wide; the three merged sections; the stale hand-written list replaced by the auto-rendered complete list; the updated reviewer record; and the homepage bullet with 100K+ stars and 10K+ contributions. It keeps the self-attribution ('都是我自己在不同时间写上去的') and states that 100K+ is the repositories' total stars. The added explanation '没有把别的地方一起改掉' is consistent with the writer's own authorship. The answer invents no policy, audit, or outside reader."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer is a spoken group-meeting update of roughly 750 characters, within the 600 to 1000 range, and its tone suits the audience."
+  },
+  "answer": "大家好，今天在周会上简单同步一下我整理个人网站的情况。这次主要是把简历页重新梳理了一遍，把之前留下来的一些不一致、重复和过期的内容统一处理了一下。\n\n最先发现的问题，是同一个数字在网站的不同地方写得不一样。具体来说，是我参加的一个诗社的成员人数，在页面上先后出现过三个版本：有写 1,197+ 的，有写 1,096+ 的，还有别处的其他写法。这三个数字其实都是我自己在不同时间写上去的，当时没有把别的地方一起改掉，时间一长就对不上了。这次我专门去核对了权威来源，确认实际人数是 1,300+，目前已经把全站涉及到这个数字的地方都统一改成了 1,300+。\n\n既然动了简历页，我就顺手把页面上其他几处问题也一起清理了。\n\n首先是小节重复的问题。原来的简历页里，「工作经历」「教育」「技能」这三个小节都有重复出现的情况，这次把它们各自合并成了一个，结构上比之前清楚很多。\n\n其次是发表列表。原来页面上有两条手写的发表列表，内容都已经过期了。这次没有继续手动改，而是直接替换成了自动渲染的完整列表，这样展示出来的记录是完整的，也省得以后手写的内容又过期。\n\n另外，简历页里的审稿记录也同步更新了一下。\n\n除了简历页的整理，这次我还在个人网站的主页上加了一条关于开源贡献的说明，写的是参与的开源仓库加起来超过 10 万星，过去一年有一万多次贡献。这里特意说明一下数字的口径：里面提到的超过 10 万星，统计的是所参与的这些开源仓库的总星数，避免大家看到的时候产生误解。\n\n整体回顾一下，这次改动基本就是做了一次集中的核对和清理：诗社成员人数按权威来源全站统一到了 1,300+，简历页合并了重复的「工作经历」「教育」「技能」小节，过期的手写发表列表换成了自动渲染的完整列表，审稿记录做了更新，主页补充了开源贡献的说明。\n\n这次个人网站整理的情况大概就是这些，同步给大家，谢谢。\n"
+}

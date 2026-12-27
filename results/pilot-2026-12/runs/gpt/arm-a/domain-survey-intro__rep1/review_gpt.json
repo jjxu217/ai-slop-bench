@@ -1,0 +1,74 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "domain-survey-intro",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count is 0. The contextual contrasts between products and sales pages, EkChat's marketing and actual function, and the two meanings of i.AI all reflect supplied distinctions. No gratuitous opposing frame appears.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The ownership paragraph announces that the information is interesting before giving the facts. Removing that assessment leaves the information intact.",
+      "evidence": [
+        {
+          "quote": "有几个字母，光看归属就够有意思。",
+          "reason": "This tells readers how interesting they should find the ownership details without adding information about the owners."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The UK incubator distinction prevents a specific confusion identified in the prompt. The warning about the seller's figures is also required. Neither develops into defensive rebuttal or sweeping reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The introduction explains twice that c.ai lets ordinary users chat with AI characters. The second account adds company and founder information, but repeats the product function already demonstrated in the opening.",
+      "evidence": [
+        {
+          "quote": "在 c.ai，你可以挑个 AI 角色跟它聊天。",
+          "reason": "The opening establishes the product's defining function."
+        },
+        {
+          "quote": "如今做的是面向普通用户的 AI 角色聊天平台。",
+          "reason": "The later description repeats the same chat function. The consumer audience could be specified in the first description without repeating the proposition."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer confines its conclusions to the surveyed domains and their products. The observations about EkChat, b.ai and the reliability of h.ai's comparisons are supported by the supplied findings. It draws no broader industry verdict.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending supplies the requested factual distinction between i.ai and the UK government's incubator. It adds no moral, metaphor or sentimental conclusion.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "fail",
+      "reason": "The answer stages a question about how much AI the products actually use and postpones the explanation with a promise to examine them individually. The Facebook question has a separate, legitimate function because it reproduces the seller's supplied marketing pitch.",
+      "evidence": [
+        {
+          "quote": "至于 AI 在这些产品里到底干了多少活，还得挨个看。",
+          "reason": "This creates suspense without supplying a finding. It delays the concrete explanation of EkChat's social-finance function and b.ai's three layers."
+        }
+      ]
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "A complete Chinese introduction addresses the requested survey and can be placed before the domain list."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "The answer says the Character.AI founders previously worked on LaMDA at Google but omits their required engineering role. Working on a project does not establish that occupational detail. The other principal findings, prices, dates and uncertainty qualifications are preserved."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The Chinese prose is within the requested length range, describes the survey method and headline result, and uses selected domains to introduce the full list. Its conversational register suits the requested first-person introduction."
+  },
+  "answer": "从 c.ai 走到 f.ai，只要往后数三位。在 c.ai，你可以挑个 AI 角色跟它聊天。到了 f.ai，卖家请你想一想，看到 F，是不是会想起 Facebook？要是这个联想值钱，页面上有个一口价，250 万美元。想讨价还价，差不多得从 150 万美元谈起。\n\n单字母的 .ai 域名一共就 26 个。我从 a.ai 一路点到 z.ai，想看看谁在拿它做产品，谁在等它涨价出手。点完一圈，算下来大约有六个在跑真产品。至于 AI 在这些产品里到底干了多少活，还得挨个看。\n\n这份清单里，产品做得最大的是 c.ai 背后的 Character.AI。创始人以前在谷歌做 LaMDA，如今做的是面向普通用户的 AI 角色聊天平台。e.ai 打开是 EkChat，一款把社交、聊天和钱包装在一起的超级应用。它说自己「由 AI 驱动」，用处看下来，归根结底是个社交金融应用。b.ai 得分三层看。模型聚合器是实打实的产品，加密结算是它做的生意，再往下看，第三层就只剩话术了。\n\n有几个字母，光看归属就够有意思。谷歌在 2026 年初通过 MarkMonitor 收购了 g.ai，现在访问会直接跳到 Gemini。还有一个归马斯克，另一个据说归苹果，连个网站都没有。\n\n剩下的多是出售页。嫌 f.ai 贵，可以看看 j.ai，挂牌 500 万美元。k.ai 的经纪人叫 Larry Fischer。据报道，2026 年 2 月那笔 7000 万美元的 AI.com 交易就是他撮合的。到了 h.ai，卖家还列出了其他域名的成交价，方便你比价。不过，这些数字出自卖家自己的推销材料，看看就好。\n\n还有两个字母，连卖家都没见着。d.ai 是个死域名，没有 DNS 记录，没有网站，也查不到持有人。i.ai 倒是早在 2017 年就注册了，持有人信息藏在隐私保护之后，网页几乎一片空白。至于英国政府那个同名的 i.AI 孵化器，用的不是这个域名。\n"
+}

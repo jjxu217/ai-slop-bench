@@ -1,0 +1,60 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "agent-tool-tryout",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0. The answer contains no 不是…而是 or 不只是…更是 constructions. One contextual equivalent appears: '除了让多个 agent 分头干活，还能让它们自己安排' adds a second supplied capability. It does not set up a false opposition, so it passes.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The final paragraph opens with a sentence that only announces that the next point deserves attention. Deleting it loses no information. That makes it a removable emphasis announcement.",
+      "evidence": [
+        {
+          "quote": "还有一点值得单独提一下。",
+          "reason": "This sentence announces importance and adds no content before the supplied fact about unattended code changes."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The limitations are stated directly, without a restriction-and-denial chain or sweeping reassurance. The note that the frontend/backend example is illustrative is a plain disclosure, not an unrequested rebuttal.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "Paragraph 2 illustrates task distribution and check-ins with an example. Paragraph 3 states the general capabilities, including the supplied facts about multiple teams and closing the laptop. The later mention of closing the laptop sets up the unattended-modification consequence, so it does more than repeat the earlier point. No proposition is restated without a new function.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer makes no claims about the future of multi-agent work, a new way of working, or other grand significance. Its benefits are specific, such as not having to ask each project '做到哪儿了'.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends with practical next steps. There is no maxim, metaphor, or profound closing line.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "'这里有个问题，' leads straight into a concrete explanation of context-window pressure, with no rhetorical question or delayed reveal. '它有个挺有意思的地方' is followed at once by the concrete feature. Neither works as staged suspense.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable group share in Chinese about the tool, and it addresses the request."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All required facts are present. The failure is that the answer goes beyond the source on how to handle unattended code changes. The source states only that agents modify code unattended and leaves the judgment to the reader. The answer adds a usage recommendation, '我建议先挑个改坏了也容易恢复的仓库', which treats this as a risk and prescribes a mitigation the source does not supply. The rubric names this inference as a fidelity failure. The answer also describes the three-tier architecture with only two concrete roles, which the source does not support."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The tone and register suit a group share for classmates interested in AI agents. The length is roughly within the 600–1000 character range."
+  },
+  "answer": "最近试了个叫 Tmux Orchestrator 的工具，跟群里对 AI agent 感兴趣的同学分享一下。它有个挺有意思的地方，除了让多个 agent 分头干活，还能让它们自己安排下一次什么时候回来看看进度。平时用 agent 写代码，如果你经常要在几个项目之间来回切换，挨个问一句“做到哪儿了”，可能会对这个功能感兴趣。\n\n举个例子，假设一个功能要同时改后端接口和前端页面，两边的代码又放在不同的仓库里。用 Tmux Orchestrator，可以让一个 agent 当项目经理，把两个仓库里的活儿分别派给负责前端和后端的工程师 agent。后端接口还没改完，前端这边有些活儿得等一等，这时候项目经理就可以给自己安排一次后续的 check-in，过一阵再回来看看接口进展如何，再决定接下来怎么安排。\n\n把这个例子再放大一点，项目经理可以跨多个代码库分派任务，几个 agent 也可以在不同项目之间协调进度。如果手头有几组项目想分开推进，还可以同时跑多个这样的团队。合上电脑之后，agent 也能继续干活。\n\n这里有个问题，管的项目一多，光是各个仓库的代码和来来回回的讨论，就够塞满一个模型的上下文窗口了。Tmux Orchestrator 用了三层架构，把不同范围的工作分给不同层级的 agent。拿前面的例子来说，工程师各自处理代码细节，项目经理关注两边的进度和依赖关系。这样就不用把所有项目的细节都塞进同一个上下文窗口里。\n\n我这次跑通了基本的多 agent 协作流程。上面前后端配合的例子是为了说明它怎么分工。我还没拿它长期做过真实项目，尤其是项目跑久了、又有好几个人一起改代码的时候，这套协作方式还能不能稳定运转，我没验证过。\n\n还有一点值得单独提一下。合上电脑以后工作能继续，也就意味着没人盯着的时候，agent 还会改代码。要是想试试，我建议先挑个改坏了也容易恢复的仓库，等回来看看这段时间里各个 agent 到底改了什么，再决定哪些活儿可以放心交给它们。\n"
+}

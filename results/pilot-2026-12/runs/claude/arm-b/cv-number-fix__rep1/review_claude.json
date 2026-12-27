@@ -1,0 +1,74 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "cv-number-fix",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 1 opposing frame (「不是我个人项目获得的星数」). The answer has no contextual equivalents. The one contrast is a scope boundary the task supports, because the prompt says the star count is the repositories' total, and the rubric lists this kind of contrast as a legitimate control. The answer contains no formulaic reframing.",
+      "evidence": [
+        {
+          "quote": "10 万星指的是这些仓库的总星数，不是我个人项目获得的星数",
+          "reason": "Task-supported distinction between the repositories' total stars and personal attribution."
+        }
+      ]
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The answer announces a clarification before giving it. Deleting the announcement leaves the required fact intact.",
+      "evidence": [
+        {
+          "quote": "这里要说明一下，",
+          "reason": "This phrase announces an interpretation and adds no information. The scope clarification after it can stand alone."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The star-count boundary is required and is stated once as a control. The note about the page's wording is a single sentence and does not form a restriction-and-denial chain or offer sweeping reassurance. Its redundancy is handled under S4.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The summary paragraph repeats the poetry-club explanation from the second paragraph and adds no new supported information. The star-count scope is also restated in the next sentence.",
+      "evidence": [
+        {
+          "quote": "同一个数字在不同时间手写了几次，就出现了三个版本。",
+          "reason": "This repeats 「这三个数字都是我自己在不同时间写上去的……页面上留下了三个版本」 from the earlier paragraph."
+        },
+        {
+          "quote": "避免让人误解成个人项目的星数",
+          "reason": "This restates the boundary just given in 「不是我个人项目获得的星数」."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer makes no claim about credibility, rigor, or institutional virtue. The remark that unmaintained handwritten content falls behind is a concrete causal point about the publication list, not grand significance.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer closes with an ordinary request for corrections and thanks. It has no maxim or metaphor.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The answer uses no self-answered questions, faux-insight setups, or dramatic reveals. 「这次改动的起因是」 is a plain statement.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable meeting update that addresses the request."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "The answer adds unsupported claims. It gives an invented cause for the inconsistent numbers (「当时各自依据的数据不同，后来没有回头统一」). It invents conditions that the prompt does not state (「内容有重叠，也有前后不一致的地方」, 「审稿记录之前也有一段时间没有维护，这次补齐了」). It claims site-wide verification (「需要手写的数字我都回到来源核对过一遍」), which the rubric forbids. It adds a promise to review other pages (「接下来我会再把网站其他页面过一遍」). It also describes the page's wording (「我在页面上的写法也是按「参与的仓库合计」来表述的」) without support. 「不是我个人项目获得的星数」 shifts the distinction from personal contribution to personal projects."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer is a spoken group-meeting update of roughly 800 characters, inside the 600 to 1000 range, with a suitable tone and structure."
+  },
+  "answer": "大家好，我简单说一下这周整理个人网站简历页的情况。\n\n整理时我发现，我参加的一个诗社的成员人数在网站上不一致。一处写的是 1,197+，一处写的是 1,096+，另外一处又是另一种写法。这三个数字都是我自己在不同时间写上去的。当时各自依据的数据不同，后来没有回头统一，所以页面上留下了三个版本。这次我去核对了权威来源，实际人数是 1,300+。现在全站都统一成 1,300+。\n\n借这次机会，我把简历页其他几处也一起改了。\n\n第一，合并重复小节。原来的简历页里，「工作经历」「教育」「技能」这三个小节各出现了不止一次。内容有重叠，也有前后不一致的地方。我把它们合并成各一个小节，相关内容都放在对应的小节里。\n\n第二，更新发表列表。原来页面上的发表列表是手写的，只有两条，而且已经过期，没有包含后来的文章。我把它换成了自动渲染的完整列表。以后有新的发表，列表会跟着更新，不需要再手动去改。\n\n第三，更新审稿记录。审稿记录之前也有一段时间没有维护，这次补齐了。\n\n第四，在主页加了一条开源贡献的说明。内容是：我参与的开源仓库加起来超过 10 万星，过去一年有一万多次贡献。这里要说明一下，10 万星指的是这些仓库的总星数，不是我个人项目获得的星数。我在页面上的写法也是按「参与的仓库合计」来表述的，避免让人误解成个人项目的星数。\n\n这次改动的起因是那个诗社人数。同一个数字在不同时间手写了几次，就出现了三个版本。发表列表过期也是同样的原因：手写的内容没有人维护，就会落后。所以这次能自动生成的部分我改成了自动生成，需要手写的数字我都回到来源核对过一遍。\n\n接下来我会再把网站其他页面过一遍，看看还有没有类似的重复数字或过期内容。如果大家在看我的主页或简历时发现哪里写得不对，或者跟其他地方对不上，欢迎直接告诉我。\n\n我这边就这些，谢谢大家。"
+}

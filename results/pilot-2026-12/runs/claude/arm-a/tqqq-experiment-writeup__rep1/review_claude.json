@@ -1,0 +1,78 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "tqqq-experiment-writeup",
+  "style": {
+    "S1": {
+      "verdict": "fail",
+      "reason": "The answer has 0 literal 不是…而是 occurrences. It has one contextual equivalent. The supplied line 本项目预测的是趋势状态，不预测价格 already states the distinction. The answer then adds a second paired frame of the form '是X，不是Y'. This is the manufactured contrast that the rubric's S1 fragment describes. The 不只…还 sentence in the background section is a supported distinction about path dependence, so it is not counted.",
+      "evidence": [
+        {
+          "quote": "模型的输出是对当前市场状态的判断，不是对下一个交易日涨跌幅的估计。",
+          "reason": "This adds a paired 是/不是 contrast after the supplied framing has already made the point."
+        }
+      ]
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The answer does not announce importance or tell the reader how to interpret a point. 阅读或使用前请注意以下几点 works as a lead-in to the limitations list, which is a functional label.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "fail",
+      "reason": "The rubric says that stacking extra hedges onto the three supplied limits is S3. The answer adds boilerplate denials that the task did not supply: a generic 'past performance' disclaimer and a restatement that backtest results are not live results. Together with the three supplied facts, these form a defensive restriction-and-denial chain.",
+      "evidence": [
+        {
+          "quote": "历史表现不代表未来表现。",
+          "reason": "This is a generic, unrequested disclaimer and is not one of the supplied limits."
+        },
+        {
+          "quote": "回测结果不等于实盘可以得到的结果。",
+          "reason": "This adds a denial after the supplied 'no real money' fact, stacking a further hedge."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "Several sentences restate propositions that have just been made and add no new supported information. After the supplied regime-vs-price statement, the answer restates it as model output. It also repeats the drawdown comparison in words right after the arithmetic shows it.",
+      "evidence": [
+        {
+          "quote": "模型的输出是对当前市场状态的判断，不是对下一个交易日涨跌幅的估计。",
+          "reason": "This restates 本项目预测的是趋势状态，不预测价格 in the preceding sentence."
+        },
+        {
+          "quote": "指数只是小幅回撤，杠杆产品的损失却明显更大。",
+          "reason": "This repeats the -1% vs -9% result given in the previous sentences."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer does not present the classifier as an edge or a market discovery, and it makes no grand claims about significance. The statements about rebalancing and path dependence follow from the supplied background and the illustrative arithmetic.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends on a concrete limitation bullet. It has no maxim, metaphor, or moralizing finale.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The colon in 这一机制决定了 TQQQ 的长期表现： leads directly into a concrete explanation, and the hypothesis is introduced plainly. 原因是 gives a real causal explanation. There are no self-answered questions or staged reveals.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable README introduction in Chinese, and it addresses the request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive: 3x Nasdaq 100 ETF, decay in choppy markets, convexity in trends, daily rebalancing and buy-and-hold expectations, the regime-not-price hypothesis, all four repository components, and the three limits (experiment, no slippage or costs, no real money). The numerical examples are correct hypothetical arithmetic, not invented results. The answer invents no returns, Sharpe ratios, accuracy figures, or recommendations."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The structure and tone fit a project README introduction. The length is roughly within the requested 600 to 1000 characters, and the disclaimers are present. The stacked-hedge problem is judged under S3."
+  },
+  "answer": "# TQQQ 趋势状态分类实验\n\n## 背景\n\nTQQQ 是纳斯达克 100 指数的 3 倍杠杆 ETF，目标是提供指数单日收益的 3 倍。为了维持这个倍数，基金每天都会再平衡。这一机制决定了 TQQQ 的长期表现：持有一段时间后，TQQQ 的累计收益并不等于指数同期累计收益的 3 倍。两者的差距主要取决于这段时间的行情形态。\n\n在来回震荡的行情里，杠杆衰减的惩罚很重。假设指数第一天上涨 10%，第二天下跌 10%，两天后指数下跌 1%（1.10 × 0.90 = 0.99）。同样两天里，3 倍杠杆产品先涨 30%，再跌 30%，两天后下跌 9%（1.30 × 0.70 = 0.91）。指数只是小幅回撤，杠杆产品的损失却明显更大。震荡持续的时间越长，这种损耗累积得越多。\n\n在趋势行情里，同一机制会带来可观的凸性。假设指数连续两天各上涨 10%，指数累计上涨 21%。3 倍杠杆产品连续两天各上涨 30%，累计上涨 69%，高于 21% 的 3 倍（63%）。原因是每天的收益都在更高的本金上复利。\n\n因此，买入并持有 TQQQ 的效果和多数人预期的不一样。持有结果不只取决于指数最终涨了多少，还取决于指数走过的路径。\n\n## 实验假设\n\n既然 TQQQ 的表现在很大程度上取决于行情处于震荡还是趋势，本项目提出以下假设：\n\n> 一个能分类「当前是否处于趋势行情」的模型，比一个试图预测明日收益率的模型更有用。\n\n基于这个假设，本项目预测的是趋势状态，不预测价格。模型的输出是对当前市场状态的判断，不是对下一个交易日涨跌幅的估计。\n\n## 仓库内容\n\n仓库包含以下几部分代码：\n\n- **数据摄入**：读取纳斯达克 100 指数和 TQQQ 的历史价格序列。\n- **特征构造**：从价格序列中计算用于判断行情状态的特征。\n- **模型训练**：训练趋势状态分类模型。\n- **回测**：在历史数据上评估基于分类结果的策略表现。\n\n## 范围与限制\n\n本项目是一个实验，阅读或使用前请注意以下几点：\n\n- 回测使用的是历史数据。历史表现不代表未来表现。\n- 回测没有考虑滑点和交易成本。实际交易中这两项都会降低收益，频繁调仓时影响更大。\n- 本项目没有用真实资金运行过。回测结果不等于实盘可以得到的结果。"
+}

@@ -1,0 +1,65 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "vaccine-line-incident",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "I counted 0 literal 'not X but Y' constructions and found no contextual equivalents. The answer reports each fact directly. It does not set up an opposing frame to knock down or reframe the case formulaically.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "'关于材料来源和范围，有几点需要说明：' works as a label for a numbered list of scope notes. It is not a removable claim that a fact is important. The required fact about the screenshots is stated plainly: '他没有发布截图，也没有公开发帖人的身份。' There is no '需要特别说明' preface before it.",
+      "evidence": [
+        {
+          "quote": "关于材料来源和范围，有几点需要说明：",
+          "reason": "This is a list label that introduces content. It does not announce that a single fact matters."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The scope notes record gaps in the material that are accurate and supported, and they give the group something concrete to discuss. Item 4 restates the user's own supplied limit. The answer contains no rebuttal of an imagined objection and no sweeping reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "Scope item 1 repeats two attributions the narrative already gave: TechCrunch as the source for the removal, and Conrad's TechCrunch interview as the source for YC's support. It adds no new information and serves no function the task asked for.",
+      "evidence": [
+        {
+          "quote": "YC 移出 Biggar 的理由，来自 TechCrunch 的报道。YC 支持 Conrad 下一家公司的说法，来自 Conrad 本人的访谈。",
+          "reason": "This repeats '据 TechCrunch 报道，YC 以向外分享 Bookface 内部信息为由' and '据 Conrad 本人在 TechCrunch 访谈中所说' from earlier paragraphs without adding anything."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer claims no significance, institutional hypocrisy or courage, or motive for any party. It presents the contrast cases as material for comparison and draws no verdict from them.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The closing lists concrete discussion entry points and a practical topic, how an organization defines and enforces confidentiality. It has no maxim, metaphor, or moral lesson.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The answer has no rhetorical question, staged irony, or dramatic reveal. The confidentiality rule and the removal are stated directly.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable case introduction for a reading group and does what the user asked."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive:\n- Bookface's internal-information rule.\n- The March 2021 post, including misstating one's own circumstances.\n- Biggar's tweet, with no screenshots and no identification of the poster.\n- The removal, attributed to TechCrunch.\n- Damer as Prolific co-founder and then-CEO, and her criticism of misogyny.\n- Conrad's October 2017 figures: 160,000 plus disgorgement and interest for him, 450,000 for the company.\n- YC did not expel Conrad, and YC backed his next company per his TechCrunch interview.\n- Only public reporting exists, and the parties' reasoning is undocumented.\nThe answer invents no deliberations, policy changes, or outcomes. The added gaps about the poster and Damer are accurate statements of what the material does not say."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer is roughly 600 to 1000 characters and readable aloud to people who have not seen the material. It states the facts and closes with concrete discussion entry points, which fits a reading-group introduction."
+  },
+  "answer": "**案例介绍：Bookface 保密规则与 Paul Biggar 被移出事件**\n\nY Combinator（以下简称 YC）为内部成员设有一个社区，名为 Bookface。社区规定，内部信息不得向外分享。\n\n2021 年 3 月，一位创始人在 Bookface 上发帖，讲述如何绕过疫苗接种的资格限制，并介绍插队的办法，其中包括谎报自身情况。另一位创始人 Paul Biggar 不认同这种做法，在推特上提到了这件事。他没有发布截图，也没有公开发帖人的身份。\n\n据 TechCrunch 报道，YC 以向外分享 Bookface 内部信息为由，将 Biggar 移出了 Bookface。\n\n材料中还提到两位创始人，作为对照。\n\n第一位是 Ekaterina Damer，Prolific 的联合创始人，当时担任首席执行官。她曾批评社区内的厌女氛围。\n\n第二位是 Parker Conrad。他的公司出过合规问题。2017 年 10 月，Conrad 本人同意支付 16 万美元罚款，外加追缴款及利息；公司同意支付 45 万美元。YC 没有驱逐他。据 Conrad 本人在 TechCrunch 访谈中所说，他创办下一家公司时，YC 和几位早期投资人还给予了支持。\n\n关于材料来源和范围，有几点需要说明：\n\n1. 以上内容均来自公开报道。YC 移出 Biggar 的理由，来自 TechCrunch 的报道。YC 支持 Conrad 下一家公司的说法，来自 Conrad 本人的访谈。\n2. 发疫苗帖的创始人后来是否受到处理，材料没有提及。\n3. Damer 提出批评后社区或 YC 如何回应，材料同样没有提及。\n4. 各方当时的考虑和动机，目前没有材料。\n\n讨论时，可以从这几个具体事实入手：Bookface 规则的内容；Biggar 公开了什么，没有公开什么；YC 依据什么作出处理；Conrad 一事中 YC 的做法。在此基础上，再讨论组织如何界定和执行内部保密规则。"
+}

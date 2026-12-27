@@ -1,0 +1,55 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "finesst-guide-intro",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 (no 不是…而是 or 'not X but Y' construction). Contextual equivalents: 0. The text never sets up an opposing frame to reject; every sentence states a fact or a concrete step.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "There are no emphasis or interpretation announcements such as 值得注意的是 or 关键在于. The advice is phrased as direct suggestions (建议先…, 可以…) and none of them announce importance.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The admission 我自己申请过一次 FINESST，那次没中 is stated once and plainly, with no defensive hedging chain. The sentence 可以结合自己的课题来判断哪些做法适用 is an ordinary scope note. It is not a rebuttal or a sweeping reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "其中，科学问题、技术方案和项目管理共用 6 页 follows the STM page count, but it adds supported information: the three sections share one 6-page limit. Each paragraph covers a different component or stage, and no proposition is repeated without new content.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The award is described only by its terms (5 万美元, 3 年, the five directions). It is not called a golden opportunity, a must-apply, or a competitive edge. The non-win is not turned into superior insight.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The text ends with a concrete step: reread the anonymized materials to check for identity leaks. There is no maxim, metaphor, or moral at the close.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "There are no self-answered questions, no colon reveals, and no staged 'overlooked truth' setups. Each explanation is given directly.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable Chinese opening section for the FINESST guide and addresses the request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive. These are: research funding for graduate students at 5 万美元 per year for up to 3 years; the five directions; the anonymized parts (STM 6 pages, OSDMP 2 pages, Mentoring Plan 2 pages, plus references); the non-anonymized 1-page Research Readiness Statement; the step-by-step structure of the guide; one application without an award; and advice sourced from past successful cases and reviewer comments. The text invents no acceptance rate, deadline, success story, or promise of better odds. The writer does not claim authority from personal experience. The anonymity check follows from the anonymized category."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer suits departmental PhD students as an introduction placed before the guide. It is about 750 characters, inside the 600–1000 range. It orients readers to the components and how to use the guide without reproducing the whole guide."
+  },
+  "answer": "系里准备申请 NASA FINESST 的同学，可以用这份指南对照着准备申请材料。FINESST 为研究生开展研究提供资助，每年 5 万美元，最多资助 3 年，支持的研究方向包括地球科学、行星科学、天体物理、日球物理、生物与物理科学。\n\n我自己申请过一次 FINESST，那次没中。指南里的建议来自我读过的往年成功案例和评审意见。大家读到这些建议时，可以结合自己的课题来判断哪些做法适用。我也把申请流程拆成了可以一步步照着做的步骤，方便大家从着手准备一直用到提交前检查。\n\n开始动笔前，建议先按是否匿名把材料分成两组，建好文档，在每份文档的标题旁记下页数，起草时可以对照提纲，看看每一节实际写了多少，还能给后面的内容留出多少篇幅。\n\n匿名部分包括 Science/Technical/Management（6 页）、Open Science and Data Management Plan（2 页）、Mentoring Plan（2 页），另附参考文献。其中，科学问题、技术方案和项目管理共用 6 页。列提纲时，可以先用几句话写清楚你想解决什么问题、打算怎么做、准备如何安排研究进度，再看哪一步最需要展开说明，给它多留些篇幅。\n\n另外两份各占 2 页的计划，可以对照研究方案来写。比如，写到某一步要用哪些数据、会产生哪些研究成果时，就顺手记下这些数据和成果准备怎么管理和共享。写到需要学习的新方法时，也可以先记下希望导师在哪个环节提供什么指导，留到写 Mentoring Plan 时和导师讨论。\n\n非匿名部分是 1 页的 Research Readiness Statement。准备这一页时，可以回到前面列出的研究步骤，挑出与拟开展的工作最相关的经历，具体写清楚自己做过什么、掌握了哪些方法，以及这些准备能用在课题的哪一步。\n\n如果已经有了初稿，可以直接从指南里对应的步骤看起。提交前再把匿名材料单独拿出来通读一遍，检查正文和参考文献里的表述有没有透露申请人的身份。\n"
+}

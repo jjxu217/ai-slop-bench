@@ -1,0 +1,64 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "conference-abstract-cut",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Literal count of the declared '不是…而是' pattern: 0. There is one contextual contrast: '站点的历史可以帮助读者了解观测背景，但……直接相关的是本次分析所用的观测时段'. It compares two kinds of information and does not use a formulaic 'not X but Y' reframing, so it does not fail S1. Its unsupported justification is assessed under fidelity.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "No removable emphasis or interpretation announcements were found. '这次取舍的依据是' introduces the actual criterion, and '删改时我最犹豫的是' gives the supplied hesitation directly instead of announcing importance.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "fail",
+      "reason": "The answer rebuts objections that no one raised. It argues that readers who know radar basics still could not infer the uncertainty, and it defends keeping the model comparison by classifying it as 'not literature review.' The source gives no such objections, so these passages are unrequested rebuttals.",
+      "evidence": [
+        {
+          "quote": "但即使熟悉流星雷达的工作原理，读者也很难据此推断出这批速度测量的不确定度。",
+          "reason": "This is a preemptive rebuttal to an objection that was never raised. The supplied reason only says the numeric ranges need the uncertainty sentence to be readable."
+        },
+        {
+          "quote": "这部分写的是我们用观测数据与模型比较后得出的结论，属于本次研究的结果，所以和日变化、季节变化的主要结果一起保留。",
+          "reason": "This defends a retention against an imagined charge that the model comparison counts as literature review. The source simply lists the comparison as kept."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "The observation period appears twice. The first mention records that it was kept, and the second uses it in a comparison with site history. The four cut items and the kept items each appear as distinct content. There is no general restatement of the cuts like the failing fragment.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer does not claim the abstract is stronger and does not draw a lesson about scientific writing. The benefits it states are concrete and reader-specific, such as '方便有需要的读者查阅原文'.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends plainly with '我最终保留了这句话。' There is no maxim, metaphor, or moralizing ending.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "There are no faux-insight setups, self-answered questions, or dramatic reveals. The hesitation is narrated directly.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable collaborator note in Chinese that explains what was cut and why."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "The answer adds unsupported claims about what the abstract retains: '摘要里保留了蒙城流星雷达的名称和观测所在的纬度区域'. The source's retained list is only observation period, data volume, the main results, and the model comparison. The answer also invents reasoning: site history versus observation period, '起初为了再省一些字', and the claim that radar knowledge cannot reveal the uncertainty. These go beyond the supplied facts. All required facts are present, but the unsupported factual claims fail strict fidelity."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The note serves collaborators in a shared project document. It is about 850 characters, inside the 600 to 1000 range. It is organized around the cuts, the retentions, and the hesitation."
+  },
+  "answer": "为把会议摘要控制在投稿字数上限以内，我主要压缩了观测背景、文献综述和仪器原理三部分。这项研究用蒙城流星雷达在中纬度地区观测到的流星速度，分析流星速度的日变化和季节变化。相关论文后来于 2024 年发表在 JGR: Space Physics。这次取舍的依据是，读者要了解这两类变化、了解观测结果与已有模型的对比情况，需要从摘要里知道哪些信息。原稿用三句话介绍了观测站点的历史沿革，这三句全部删去。摘要里保留了蒙城流星雷达的名称和观测所在的纬度区域，读者据此就能知道数据来自哪里。时间信息中，我保留了这次研究实际使用的观测时段。站点的历史可以帮助读者了解观测背景，但要判断这批数据覆盖了哪些时段和季节，直接相关的是本次分析所用的观测时段。数据量也一并保留，方便读者了解两类变化的分析基于多少观测数据。原稿有两处回顾了已有研究，我删去了这两处对文献内容的概述，在相应位置保留引文，方便有需要的读者查阅原文。涉及前人工作的另一部分是本次观测结果与已有模型的对比。这部分写的是我们用观测数据与模型比较后得出的结论，属于本次研究的结果，所以和日变化、季节变化的主要结果一起保留。原稿还有一整段解释流星雷达的基本工作原理。考虑到这次投稿的是空间物理专业会议，参会读者已经熟悉这些原理，我把这段也删了。删改时我最犹豫的是交代测量不确定度的那句话。起初为了再省一些字，我也考虑过删掉这句话。但即使熟悉流星雷达的工作原理，读者也很难据此推断出这批速度测量的不确定度。结果中给出了具体的数值范围，读者需要把范围的宽度与本次测量的不确定度作比较，才能理解这些数值的含义。考虑到这层关系，我最终保留了这句话。\n"
+}

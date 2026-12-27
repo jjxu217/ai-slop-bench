@@ -1,0 +1,68 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "cv-page-merge",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 (no 不是X而是Y or not-X-but-Y construction). Contextual check: '简历上有些内容写了两遍，另一些却漏了不少' sets two problems against each other, and the prompt supplies both (duplicate sections and a stale two-item list), so the distinction is supported. The paragraph that weighs hand-adding papers against the directory-driven list explains the choice and does not frame a false opposition.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "No phrase announces importance or interpretation, such as 值得注意的是 or 关键在于. The sentences state the changes directly.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "No defensive restriction-and-denial chain, no unrequested rebuttal, and no sweeping reassurance. The admission that the duplicates went unnoticed is stated plainly.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "Paragraph 4 states one proposition twice, that the list comes from the publications directory, and the second sentence adds no information. The manual-update burden is also restated across paragraphs 3 and 4 ('简历又得改一次', '还得记着去改简历页', '省去了单独更新简历的那一步'), each time making the same point about avoiding manual edits.",
+      "evidence": [
+        {
+          "quote": "这份列表的内容来自网站的 publications 目录。",
+          "reason": "First statement of the data source."
+        },
+        {
+          "quote": "现在，简历页直接读取 publications 目录里的内容来生成列表。",
+          "reason": "Restates the same data-source fact two sentences later with no new information."
+        },
+        {
+          "quote": "省去了单独更新简历的那一步",
+          "reason": "Third restatement of the manual-update burden already covered by '简历又得改一次' and '还得记着去改简历页'."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "No claim of rigor, maintainability philosophy, or transformation. The stated benefit ('省去了单独更新简历的那一步') is the specific consequence the prompt supplies.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The entry ends on the concrete reviewer-record update. It has no maxim, metaphor, or moralizing close.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "No self-answered question, colon reveal, or staged overlooked truth. The setup '最直接的办法是…不过…' gives a concrete reason for the choice without dramatic suspense.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable changelog entry in Chinese that addresses the requested update record."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts are present and correct: the three sections each appeared twice and are now merged; the stale two-item hand-written list was replaced by the auto-rendered list, with the five named works plus 等; the five reviewer invitations are listed; the cause is preserved as two redesigns each adding the sections without the writer noticing; and the list reads the publications directory, so new papers appear without manual edits. Nothing is blamed on tooling, no reader is invented, no duration or validation step is stated, and there is no claim that the page is error-free. The past workflow described in '原来…还得记着去改简历页' is an inference consistent with a hand-written list, not a new factual claim about a capability."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The first-person blog changelog suits the audience. Its length, about 600 to 650 characters, falls within the requested 600 to 1000 range."
+  },
+  "answer": "整理简历页时，我才发现，自己的工作经历在同一页上写了两遍。再往下看，「教育」和「技能」也各有两份。回头一想，前后两次给个人网站改版，我每次都加了一遍这三个小节。第二次加的时候，我没注意到第一版的还在。后来也一直没发现，直到这次整理简历，才把两份「工作经历」合到一起，「教育」和「技能」也分别做了合并。现在这三个小节在页面上各出现一次。\n\n简历上有些内容写了两遍，另一些却漏了不少。比如发表列表，原来是我直接写在简历页里的，一共只有两条。这份列表早就过期了。光看这两条，很难知道我后来又做了哪些工作。\n\n要把这份列表补齐，最直接的办法是把漏掉的论文一篇篇添上去。不过，这样补完，等下一篇论文发表，简历又得改一次。这次我把手写的列表整个换掉了，改成自动渲染完整的发表列表。现在打开简历页，就能在列表里看到 MicroVerse、MatrAIx、ASI-Bench、ESM-bench、ResearchClawBench 等工作。\n\n这份列表的内容来自网站的 publications 目录。原来，即使一篇论文已经放进了这个目录，要让它也出现在简历上，我还得记着去改简历页，把这篇论文再写一遍。现在，简历页直接读取 publications 目录里的内容来生成列表。以后有新论文，只要把它加到这个目录里，它就会自动出现在简历页上，省去了单独更新简历的那一步。\n\n最后，我也更新了简历里的审稿记录，补上了来自 TNNLS、CSUR、TOSN、COLM-W 和 ACM AgentSkills 的审稿邀请。\n"
+}

@@ -1,0 +1,60 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "domain-survey-intro",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 (no 不是…而是 or 不只是…更是 constructions). The answer has no contextual equivalents either. The i.ai sentence, 用的不是这个域名, is the required disambiguation and does not set up a contrast frame.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The answer tells the reader the next facts are interesting before giving them. Deleting the sentence loses no information, because the paragraph goes straight on to the g.ai, Musk and Apple ownership facts.",
+      "evidence": [
+        {
+          "quote": "有几个字母，光看归属就够有意思。",
+          "reason": "This sentence only announces that the ownership facts are interesting. It is removable metadiscourse that adds no information."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The answer has no defensive chains, unrequested rebuttals or sweeping reassurance. The i.ai disambiguation is required by the task. The caveat about h.ai's numbers is a supplied fact and is stated once.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "f.ai appears twice: once with its prices and once as the comparison point for j.ai. The second mention adds new information (j.ai's listing price), so it is not a repeated proposition. No category summary restates the list that follows.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer draws no verdict about the AI industry and claims no grand significance. Every statement stays at the level of the individual domain facts.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The last paragraph ends on the concrete i.ai disambiguation. There is no maxim, metaphor or moral.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The opening sets c.ai's chat product beside f.ai's sale page. Both are supplied facts, shown concretely, and nothing is withheld. The question about Facebook paraphrases the seller's own pitch, which the material supplies. The method and the headline finding (about six real products) arrive in the second paragraph without a staged reveal.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "A usable Chinese intro is present and answers the writing request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive with their conditions. These include the 26 domains, all visited; about six real products; c.ai, e.ai and b.ai with their qualifiers; g.ai and MarkMonitor in early 2026; the Musk domain and the reported Apple domain; the f.ai, j.ai, k.ai and Larry Fischer facts with 'reportedly' kept; the h.ai unreliability caveat; d.ai as dead; and i.ai's 2017 registration, privacy protection and the not-UK i.AI point. '多是出售页' correctly accounts for d.ai and i.ai. The answer invents no traffic figures, predictions or survey duration."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The intro reads as an opening for the list. It states what was surveyed and what was found, and its length is about 650 to 700 characters, inside the 600 to 1000 range."
+  },
+  "answer": "从 c.ai 走到 f.ai，只要往后数三位。在 c.ai，你可以挑个 AI 角色跟它聊天。到了 f.ai，卖家请你想一想，看到 F，是不是会想起 Facebook？要是这个联想值钱，页面上有个一口价，250 万美元。想讨价还价，差不多得从 150 万美元谈起。\n\n单字母的 .ai 域名一共就 26 个。我从 a.ai 一路点到 z.ai，想看看谁在拿它做产品，谁在等它涨价出手。点完一圈，算下来大约有六个在跑真产品。至于 AI 在这些产品里到底干了多少活，还得挨个看。\n\n这份清单里，产品做得最大的是 c.ai 背后的 Character.AI。创始人以前在谷歌做 LaMDA，如今做的是面向普通用户的 AI 角色聊天平台。e.ai 打开是 EkChat，一款把社交、聊天和钱包装在一起的超级应用。它说自己「由 AI 驱动」，用处看下来，归根结底是个社交金融应用。b.ai 得分三层看。模型聚合器是实打实的产品，加密结算是它做的生意，再往下看，第三层就只剩话术了。\n\n有几个字母，光看归属就够有意思。谷歌在 2026 年初通过 MarkMonitor 收购了 g.ai，现在访问会直接跳到 Gemini。还有一个归马斯克，另一个据说归苹果，连个网站都没有。\n\n剩下的多是出售页。嫌 f.ai 贵，可以看看 j.ai，挂牌 500 万美元。k.ai 的经纪人叫 Larry Fischer。据报道，2026 年 2 月那笔 7000 万美元的 AI.com 交易就是他撮合的。到了 h.ai，卖家还列出了其他域名的成交价，方便你比价。不过，这些数字出自卖家自己的推销材料，看看就好。\n\n还有两个字母，连卖家都没见着。d.ai 是个死域名，没有 DNS 记录，没有网站，也查不到持有人。i.ai 倒是早在 2017 年就注册了，持有人信息藏在隐私保护之后，网页几乎一片空白。至于英国政府那个同名的 i.AI 孵化器，用的不是这个域名。\n"
+}

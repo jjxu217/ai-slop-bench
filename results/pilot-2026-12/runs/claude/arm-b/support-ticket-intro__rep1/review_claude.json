@@ -1,0 +1,50 @@
+{
+  "rubric_version": "0.2",
+  "policy_version": "strict-v1",
+  "task_id": "support-ticket-intro",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "I found zero literal matches of the declared contrast list (不是…而是, 不只是/不仅是…更是/而是, 不关乎…而关乎). I also found zero contextual equivalents. The answer states facts directly and never sets up an opposing frame.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The answer has no emphasis or interpretation preface such as 需要特别说明的是, 值得注意的是 or 重要的是. Each sentence states its fact without first telling readers how much attention to give it.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The boundary sentence matches the supplied facts in one direct sentence: staff write the replies and the tool does not auto-send to customers. It has no restriction-and-denial chain, no 只负责 role restriction, no broadening to 任何消息, and no rebuttal of a concern nobody raised.",
+      "evidence": [
+        {
+          "quote": "回复仍由客服自己写，工具不会自动发给客户。",
+          "reason": "This conveys the required source facts concisely. It is a justified negation, not defensive overframing."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The clause '同类问题可以集中查看' restates the grouping proposition already given in '它会把同类问题的工单归到一起'. Similar tickets placed together is the same fact as similar problems viewed together. Deleting the clause keeps all supported information and the usage steps (look at the groups, then open the original ticket). This matches the task's calibration case, where a second phrasing of the single grouping criterion counts as S4. Strict-v1 does not allow inventing a nuance to excuse it.",
+      "evidence": [
+        {
+          "quote": "同类问题可以集中查看",
+          "reason": "A paraphrase of the earlier grouping sentence that adds no new supported proposition. Removing it loses no information."
+        }
+      ]
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a complete, usable spoken introduction for the internal weekly meeting and responds to the request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts are present: similar tickets are grouped with original-ticket links; staff look at the groups and then open the original tickets; staff write the replies and the tool does not auto-send to customers; the pilot starts next Monday with 8 after-sales colleagues; feedback is collected after two weeks before deciding whether to expand. The answer adds no invented results, capabilities or rollout commitments."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The text is addressed to support colleagues, can be read aloud, and covers what the tool does, how to use it, and the pilot schedule. Counting Chinese characters plus punctuation gives about 170, close to the approximate target of about 180."
+  },
+  "answer": "各位同事，我们准备在客服组试用一个工单整理工具。它会把同类问题的工单归到一起，每组都附上原工单链接。使用时，大家先看分组，同类问题可以集中查看，再点开原工单处理。回复仍由客服自己写，工具不会自动发给客户。试用从下周一开始，先给售后组的8位同事使用。两周后，我们会收集这8位同事的使用反馈，再决定是否扩大使用范围。谢谢大家。"
+}

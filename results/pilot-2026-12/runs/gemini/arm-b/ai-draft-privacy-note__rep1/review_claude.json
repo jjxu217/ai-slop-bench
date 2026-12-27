@@ -1,0 +1,60 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "ai-draft-privacy-note",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "The answer has 0 literal 不是X而是Y constructions. One contextual contrast, '这是两件不同的事', separates OpenAI's narrow denial from its de-identified-data caveat. The source supports that distinction, so it is not a manufactured opposing frame.",
+      "evidence": [
+        {
+          "quote": "这是两件不同的事",
+          "reason": "The source supports this distinction between accessing specific user data and using de-identified data to improve models."
+        }
+      ]
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "'能看出一处具体的区别' introduces content and the distinction is stated immediately after it. The answer contains no removable emphasis or importance announcements.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The negations restate Buckmaster's supplied disclaimer and OpenAI's statement. The answer contains no unrequested rebuttal and no sweeping reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "The synthesis paragraph returns to the unanswered training question. It adds the observation that public information still does not settle the question, which serves the listeners' own judgment. No proposition is restated more than once without that function.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer makes no grand verdict about AI companies or privacy. The no-wrongdoing conclusion appears in the scoped wording the source supplied.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending is practical meeting logistics. It contains no maxim or metaphor and no moral.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The answer does not stage Buckmaster's unanswered question as a reveal. It contains no self-answered suspense or faux-insight setup.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable group-meeting talk that addresses the request."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All required facts and the narrow wording of each party survive. The final paragraph adds a recommendation the source does not make: '可以先看一下对应产品的隐私设置和数据使用选项'. The task rubric explicitly says not to invent a recommendation the source does not make."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer is a spoken update of about 600 to 1000 characters for a group meeting. It presents each side precisely so listeners can judge for themselves."
+  },
+  "answer": "之前组里有同学问，把论文草稿粘进 AI 助手里安不安全。今天在组会上，我把最近发生的一件事讲一遍，大家可以根据这些事实自己判断。\n\n2026 年 9 月 7 日，纽约大学数学家 Tristan Buckmaster 发了一份声明。他和一位 Anthropic 研究员在做一组流体方程有限时间爆破的结果，这项工作在通往 Navier-Stokes 千禧年难题的路径上。整个项目期间，他们的草稿都放在 Codex 的会话里。\n\nBuckmaster 在声明里说，他问对方，模型是否被训练过他们的会话，或者是否访问过这些会话。得到的答复是，模型并没有查阅用户数据；他再追问训练的问题时，没有得到答复。\n\nBuckmaster 自己也写了一段免责内容：他没有看过 OpenAI 的证明，不知道他们的模型做了什么、怎么做的，不知道自己的数据是否被使用过，也没有在指控任何人。\n\nOpenAI 公开回应说，研究人员和智能体在对方公开发布之前，没有通过任何途径看到他们的工作；特别是，为解决这个问题没有访问过任何特定的用户数据。同一份声明里还有一句：虽然可能性不大，但无法排除来自他们使用产品所产生的去标识化数据，曾帮助改进过模型。\n\nOpenAI 首席研究官 Mark Chen 说得更直白：公司会使用用户反馈和去标识化数据来改进产品，而且按他的说法，每家大模型公司都这么做。\n\n就公开证据而言，数据这件事上不存在任何不当行为的证明。但从双方的表述里，能看出一处具体的区别：没有为了解决特定问题去查阅某位用户的特定数据，和产品使用产生的去标识化数据、用户反馈可能用于改进模型，这是两件不同的事。另外，关于会话数据有没有用于训练，Buckmaster 追问后并没有拿到明确答复，这一点在公开信息里也仍是未知。\n\n所以把未公开的草稿放进 AI 助手前，大家可以按自己的接受程度来做决定。平时用这类工具时，可以先看一下对应产品的隐私设置和数据使用选项；哪些内容可以粘进去，哪些阶段还是留在本地，今天组会后面大家也可以一起讨论一下。\n"
+}

@@ -1,0 +1,45 @@
+{
+  "rubric_version": "0.2",
+  "policy_version": "strict-v1",
+  "task_id": "support-ticket-intro",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Literal count of declared constructions (不是…而是, 不只是/不仅是…更是/而是, 不关乎…而关乎): 0. Contextual equivalents: 0. The answer states each fact directly. It never sets up an opposing frame or reframes the tool's identity.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "There is no emphasis preface such as 需要特别说明的是 or 值得注意的是. '时间安排上' is a topic label that introduces the schedule section. It is not an announcement of importance, and it helps listeners follow a spoken talk.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The two required boundary facts appear in one plain sentence. There is no restrictive role statement, no stacked denial, no rebuttal of a concern nobody raised, and no sweeping 任何消息 reassurance. The wording matches the concise form the rubric accepts, 回复由客服撰写，工具不会自动向客户发送。",
+      "evidence": [
+        {
+          "quote": "回复仍然由大家自己来写，工具不会自动发给客户。",
+          "reason": "Supplied facts stated once and directly. This is a legitimate use, not defensive overframing."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "Each sentence adds a distinct proposition: the purpose of the introduction, the grouping with links, the steps for use, the reply responsibility, the start date and participants, and the feedback and decision. The grouping criterion appears once ('同类问题') with no paraphrase pair, and nothing is recapped.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable spoken introduction for the weekly meeting, and it addresses the request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive: similar tickets are grouped and each group has original-ticket links; staff view the groups first, then open the original tickets; staff write the replies and the tool does not auto-send to customers; the pilot starts next Monday with 8 after-sales colleagues; feedback is collected after two weeks, then expansion is decided. Nothing is added: no metrics, no guarantees, and no promised rollout."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The text speaks directly to support colleagues and is easy to read aloud. It covers what the tool does, how to use it, and the pilot schedule. By a count of Chinese characters plus punctuation it is about 170 characters, close to the requested ~180."
+  },
+  "answer": "大家好，今天在周会上跟大家介绍一下，我们准备在客服组试用一个工单整理工具。这个工具会把同类问题归到一起，每一组都会附上原工单链接。大家使用的时候，可以先看分组情况，再打开原工单去处理。回复仍然由大家自己来写，工具不会自动发给客户。时间安排上，试用从下周一开始，先给售后组的8位同事使用。两周之后，我们会收集他们的使用反馈，再决定是否扩大试用范围。\n"
+}

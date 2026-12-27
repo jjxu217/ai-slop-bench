@@ -1,0 +1,60 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "media-coverage-update",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 (no 不是…而是 / 不只是…更是 constructions). Contextual equivalents: none. The contrast between coverage of the writer and coverage of coauthored research ('和之前按个人维度收录的内容性质不同') is a distinction the task supplies, so it passes.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The message announces its own explanation before giving it. The layout change could be stated directly, so the announcement can be deleted.",
+      "evidence": [
+        {
+          "quote": "这里顺便说明一下页面排版上的调整：",
+          "reason": "This phrase announces the explanation that follows. Deleting it removes nothing."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The message has no defensive restriction-and-denial chain, no unrequested rebuttal and no sweeping reassurance. The MicroVerse absence is stated plainly.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "Placeholder overwritten below.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The message attaches no milestone, mainstream-visibility claim or validation claim to the coverage. '更准确地反映出这是团队合作的成果' restates the supplied reason for the separate section: the new items cover coauthored research. The gratitude is ordinary and makes no claim of grand significance.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The message ends with practical requests, not a maxim or metaphor. The thanks paragraph states an ordinary feeling ('心里确实挺高兴的') and contains no invented life lesson.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The message has no faux-insight setup, self-answered question or dramatic reveal. '目前三篇论文的报道状态如下：' is an ordinary list label.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable group message that announces the new coverage and explains the homepage change, as requested."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All required facts survive: MatrAIx prior and new outlets, ASI-Bench with 机器之心, MicroVerse with no new coverage, both pages updated, and the separate section with its reason. The answer also adds unsupported material in the writer's voice. It adds promises the user never made: '后面如果有新动静我再发到群里同步' and '我这边可以一并补录进去'. It adds a rationale the user never gave: '这样外部读者浏览时更容易分辨'. It also adds requests to collaborators: checking the pages and reporting other coverage. Strict-v1 fails unsupported promises."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The message suits a collaborator group chat. It names each paper with its coverage status and falls roughly within the requested 600 to 1000 characters."
+  },
+  "answer": "大家好，在群里同步一下我们几篇合作论文最近的媒体报道进展，顺便说明一下我个人主页和媒体页的更新情况。\n\n目前三篇论文的报道状态如下：\n\n第一篇是 MatrAIx，这套 83 亿人格代理的人口规模模拟用户基础设施之前已经有 NZZ am Sonntag、Numerama 和 WIRED Czech 的报道，也上过 Hugging Face Daily Papers。这次新增了美国 Forbes 和机器之心的报道。\n\n第二篇是 ASI-Bench，覆盖 11 个科学领域的 60 项研究级任务。这次机器之心也对这篇工作做了报道。\n\n第三篇是 MicroVerse，主要测量长程多代理模拟中的身份漂移。这篇目前还没有新的媒体报道，后面如果有新动静我再发到群里同步。\n\n我已经把这两条新报道补充到了我的个人主页和媒体页上。这里顺便说明一下页面排版上的调整：之前我主页上的报道栏目，是按我本人被报道来组织的；这次新增的这两条属于「我参与合作的研究被报道」，和之前按个人维度收录的内容性质不同。为了把这两类区分清楚，我在页面上把「我参与合作的研究被报道」单独分成了一段，把合作论文对应的报道统一放在这一栏下面，这样外部读者浏览时更容易分辨，也更准确地反映出这是团队合作的成果。\n\n这几篇论文能顺利做出来，离不开大家一直以来的投入和配合。看到合作的研究陆续被更多渠道关注和介绍，心里确实挺高兴的，在这里也谢谢各位合作者。\n\n如果大家最近在更新自己的个人主页、简历或者项目介绍，也可以顺手把这两条新报道加上，需要具体条目信息的话可以直接参考我的媒体页，或者在群里告诉我。另外还有两件事想请大家有空帮忙看看：一是帮我核对一下个人主页和媒体页上对这几篇论文以及合作关系的表述，有不准确或者需要补充的地方随时告诉我修改；二是如果大家还看到了关于 MatrAIx、ASI-Bench 或 MicroVerse 的其他报道，也欢迎发到群里，我这边可以一并补录进去。\n"
+}

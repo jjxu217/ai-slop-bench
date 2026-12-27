@@ -1,0 +1,60 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "image-essay-summary",
+  "style": {
+    "S1": {
+      "verdict": "fail",
+      "reason": "Declared literal count: 0 occurrences of 不是…而是 / 不只是…而是. Contextual equivalents: 1. The answer grants a simpler case (picking between similar résumés by feeling is 'easy to understand') and then puts the writer's 'real' point above it. This is formulaic reframing. The essay material gives no basis for the distinction. The phrase '以为自己在用理性思考，其实还在用基因做决策' closely follows the supplied wording, so it is not counted. The first-paragraph tension between data and feeling is also supported by the material.",
+      "evidence": [
+        {
+          "quote": "两份履历差不多，面试官凭感觉选了其中一个人，这种情形容易理解。我琢磨的是，感觉起作用的时间可能更早",
+          "reason": "This sets up an easy case to dismiss so that an escalated claim can follow. The contrast is a rhetorical frame the answer adds; it does not come from the supplied essay."
+        }
+      ]
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "No sentence announces importance or tells the reader how to interpret what follows. Labels such as '我有了个猜想' and '这是我给那点说不清的感觉找的一个解释' describe the content directly and are not removable emphasis.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The evidence disclaimer appears once, as the prompt supplies it. The answer has no restriction-and-denial chain, no unrequested rebuttal, and no sweeping reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "Each paragraph advances to a new step: the observation, the interviewer's view, timing, the hypothesis, the candidate's view. 'Feeling' recurs as a thread, but no proposition is restated without new information.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "No grand significance or 'reveals the truth' framing is present. The brain claim is hedged as a guess (兴许, 猜想), not presented as established.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The final sentence makes a concrete, hedged observation about a first impression affecting how the interviewer listens. It is not an aphorism, metaphor, or moral maxim.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The opening question states the essay's own topic, and the question in paragraph 2 is a genuine reflective uncertainty that stays unresolved. Neither works as a staged reveal. The S1 setup is already counted under S1.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "A usable Chinese text exists and addresses the request for an opening passage about the essay."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "The required facts survive: résumés, portfolios, AI screening, the hard-to-articulate feeling, the pre-modern brain and genes, and the absence of cited data. However, the answer invents material the essay is not said to contain. It adds an imagined scenario of questioning a résumé, a new claim that feeling shapes how the written résumé is read, and ancestors being skilled at reading faces. It also adds a closing grooming plan (照照镜子, ordering portfolio pieces), which the rubric explicitly forbids as an invented grooming recommendation. It also never states that the piece is a 随笔."
+  },
+  "task_fitness": {
+    "verdict": "fail",
+    "reason": "The length (about 780 characters) is within range. But the text reads as a new first-person essay draft, with imagined scenes and personal plans, rather than an abstract that summarizes the essay for readers at its head. It does not serve the requested purpose of summarizing."
+  },
+  "answer": "我一直在琢磨，今天去面试，为什么还值得花心思打理一下自己的形象？简历上写着一个人做过什么，作品集里能看出他做得怎么样。面试官甚至可以请 AI 帮忙，把这些材料和岗位要求一条条对照。等到两个人坐下来，判断这个人能不能胜任的依据，早就有不少摆在眼前了。可到了拿主意的时候，面试官的决定却往往受见面时那点说不清道不明的感觉左右。\n\n我试着把自己放在面试官的位置上。假如我读完一份简历，对其中一段经历有些疑问，见面时自然要问一问。对方讲完了，我觉得这个解释挺可信。这里头有多少是因为他把事情的来龙去脉讲清楚了，又有多少是因为从他走进来、坐下来跟我说话的那一刻起，我就觉得这个人挺可信？等我回头去想自己为什么接受了他的解释，恐怕连我自己也分不清。\n\n两份履历差不多，面试官凭感觉选了其中一个人，这种情形容易理解。我琢磨的是，感觉起作用的时间可能更早，连我怎么理解简历上白纸黑字写着的那几行字，都会受它影响。\n\n顺着这个念头想下去，我有了个猜想。我们用来判断一个人的工具已经进化到可以请 AI 代劳一部分的地步，做判断的那颗脑子，兴许还停留在前现代。怎么从眼前这个人的样子、神情和举止里揣摩他，决定愿不愿意相信他，远在我们有简历和作品集可看以前，祖先们大概就已经很熟练了。我有时甚至怀疑，我们以为自己在用理性思考，其实还在用基因做决策。这是我给那点说不清的感觉找的一个解释，文中没有引用实验或数据来支持这个猜想。\n\n再换个位置，假如明天去面试的是我，我想我会花点时间照照镜子，看看这一身给人的感觉。我也会反复斟酌，作品集里先放哪件作品，讲一段经历时从哪里讲起，好让对方看明白我的本事。等我坐到面试官跟前，开口讲那段经历的时候，我给他的第一印象，或许已经在影响他怎么听我讲了。\n"
+}

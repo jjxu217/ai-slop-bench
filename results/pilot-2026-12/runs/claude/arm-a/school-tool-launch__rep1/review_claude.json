@@ -1,0 +1,95 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "school-tool-launch",
+  "style": {
+    "S1": {
+      "verdict": "fail",
+      "reason": "Literal 不是…而是 count: 1 ('不是学校整体强不强，而是'). The phrase '而不是学校公布的标价' follows the supplied wording, so it is allowed. Two contextual contrasts were added by the answer: '不是全校的平均数字' and '不会给你一个现成的答案，它是'. Each sets up a position nobody stated and knocks it down. The supplied dimensions need no opposing frame.",
+      "evidence": [
+        {
+          "quote": "不是学校整体强不强，而是你要读的项目和你想学的内容对不对得上",
+          "reason": "This contrast is not in the supplied academic-fit definition. It sets up an opposing view so it can be knocked down."
+        },
+        {
+          "quote": "看的是你这个方向的去向，不是全校的平均数字",
+          "reason": "This adds an unrequested negative frame to the career-outcomes dimension."
+        },
+        {
+          "quote": "这个工具不会给你一个现成的答案，它是帮你把自己掌握的信息整理清楚",
+          "reason": "This is a formulaic 'not X, it is Y' reframing."
+        }
+      ]
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The answer announces that points need explaining before it gives them. The two limits could be stated directly.",
+      "evidence": [
+        {
+          "quote": "有两点需要先说明：",
+          "reason": "This announcement can be removed without losing information."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "fail",
+      "reason": "The prompt states the user-set weights and user-supplied data positively. The answer turns them into a chain of denials (不替你决定, 不提供各校的数据, 不会给你一个现成的答案). It also adds a defensive justification for the effort data entry takes. This is the defensive chain the task targets.",
+      "evidence": [
+        {
+          "quote": "工具不替你决定什么更重要",
+          "reason": "This denial is not in the prompt, which says only that the user sets the weights."
+        },
+        {
+          "quote": "工具本身不提供各校的数据",
+          "reason": "This restates the supplied data fact as a denial."
+        },
+        {
+          "quote": "这一步需要花点时间，但填进去的是和你相关的信息",
+          "reason": "This rebuts an objection nobody raised."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The answer restates the same propositions without adding information. The within-school variance point is repeated in the next sentence. The '换句话说' summary repeats the two limits just stated.",
+      "evidence": [
+        {
+          "quote": "同一所学校，对一个学生可能很合适，对另一个学生可能就不合适。",
+          "reason": "This repeats the previous sentence's variance argument."
+        },
+        {
+          "quote": "换句话说，这个工具不会给你一个现成的答案",
+          "reason": "This restates the weight and data points already given."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "No grand claims about significance or transformation. '得出的结果也就更贴近你的实际情况' is a specific benefit that follows from user-supplied data.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending is an ordinary invitation for feedback and a thanks, with no maxim or metaphor.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "'问题是，' introduces the supplied argument as a plain connective, without staged suspense or a self-answered question. No dramatic reveal elsewhere.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "A usable group message introducing the tool is present."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts are present: the three dimensions with their definitions, the ranking critique, the first-filter point, within-school variance, web-based, open source, live demo, user-set weights and user-supplied data. Added examples (rank 15 vs 25, sticker vs aid) are illustrations, not invented capabilities or numbers about the tool."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "It suits a group announcement and falls roughly within 600–1000 characters. The placeholder note sits outside the message."
+  },
+  "answer": "大家好，我做了一个小网页工具，叫 School Evaluator，想在这里分享一下。\n\n**为什么做这个**\n\n选校的时候，很多人会先看 US News、QS、ARWU 这些排名。排名作为第一道筛选是够用的，但它把一所学校压缩成名单上的一个位置。问题是，同一所学校里，不同学生之间的差异往往比不同学校之间的差异还大。同一所学校，对一个学生可能很合适，对另一个学生可能就不合适。排名第 15 和第 25 的学校，对某个具体的人来说，哪个更好，排名本身回答不了。\n\n所以我想做一个工具，帮大家按自己的情况把学校拆开来看。\n\n**它做什么**\n\nSchool Evaluator 会在几个维度上给学校打分，包括：\n\n- **学术契合度**：这个项目是否教你需要的东西。不是学校整体强不强，而是你要读的项目和你想学的内容对不对得上。\n- **职业出路**：你所在的具体方向，毕业生去了哪里。看的是你这个方向的去向，不是全校的平均数字。\n- **成本与助学金**：扣掉奖学金之后的净成本，而不是学校公布的标价。标价高的学校，如果给的资助多，实际花费不一定更高。\n\n**怎么用**\n\n有两点需要先说明：\n\n1. **打分的权重由你自己设定。** 有人最看重出路，有人最看重花费，有人最看重项目内容。工具不替你决定什么更重要，你按自己的优先级来调。\n2. **数据要你自己填。** 工具本身不提供各校的数据，需要你自己去查、去填。这一步需要花点时间，但填进去的是和你相关的信息，比如你申请的具体项目、你拿到的具体资助，得出的结果也就更贴近你的实际情况。\n\n换句话说，这个工具不会给你一个现成的答案，它是帮你把自己掌握的信息整理清楚，按你自己的标准做比较。\n\n**在哪里试**\n\n工具是网页版，开源，有在线演示，打开就能直接试：\n\n- 在线演示：[链接]\n- 源代码：[链接]\n\n如果你正在选校，或者身边有人在纠结几个 offer，欢迎试试看。用的过程中如果觉得哪里不好用、哪个维度的定义不清楚，或者你觉得还应该加什么维度，都欢迎在群里或者私信告诉我。代码是开源的，有兴趣的朋友也可以直接看代码、提建议。\n\n谢谢大家！\n\n---\n\n注：消息里的两个 [链接] 需要替换成实际的演示地址和代码仓库地址。"
+}

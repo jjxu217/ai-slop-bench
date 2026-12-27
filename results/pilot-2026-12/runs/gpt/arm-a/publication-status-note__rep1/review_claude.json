@@ -1,0 +1,68 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "publication-status-note",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 (no 不是…而是 / not X but Y constructions). Contextual contrasts are task-supported: the journal name was correct while 'Submitted to' was stale, and merging the duplicate reduces the entry count while the record remains. Both distinctions carry real information, not formulaic reframing.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "'我简单说一下', '先说论文' and '再说一下重复的那条记录' are ordinary spoken signposts for a meeting update. None announces importance or emphasis, such as '需要特别说明的是'. The oral-presentation fact is stated directly.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "There are no defensive restriction-and-denial chains or unrequested rebuttals. '这条记录本身还在' explains the effect of the merge. The closing statement keeps the source's limited scope ('这次检查没有发现其他过期信息') and makes no sweeping promise.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The answer restates the same propositions to fill length. The 2024 publication is stated in the preview, stated again, and then repeated a third time without new information. The effect of the edit ('status and year now visible in this line') is also said twice. The duplicate's sameness is restated as well.",
+      "evidence": [
+        {
+          "quote": "论文早在 2024 年就发表了，只是当时作品集没有跟着更新。",
+          "reason": "Repeats '这篇论文在 2024 年就已经正式发表了' from the previous paragraph and the preview's '论文已经发表了，页面上还写着投稿中'. It adds no new fact."
+        },
+        {
+          "quote": "现在大家看第一条，既能看到论文在哪本期刊、哪一年发表，也能看到这次会议口头报告的记录。",
+          "reason": "Restates '这样，发表状态和年份就都能从这一行里看到了' and the retention of the oral-presentation line, which were already said."
+        },
+        {
+          "quote": "两处写的是同一件事",
+          "reason": "Repeats '两条相同的流星雷达相关记录' from the preceding sentence."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "There are no claims about portfolio credibility, data hygiene lessons, or institutional commitment. The stated benefit, that readers can see the publication status and year, follows directly from the edit.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends on the plain factual check result, with no maxim, metaphor, or moral.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "'问题出在前面的“Submitted to”' directly identifies the stale phrase. There is no self-answered suspense question, faux-insight setup, or dramatic fragmentation.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable Chinese lab-meeting statement that addresses the requested correction."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts are present: the title and Wu et al., Submitted→Published in JGR: Space Physics (2024), the oral presentation correct and unchanged, the duplicate merged, and other entries checked with nothing stale found. The title gloss and the reduced entry count follow from the supplied facts. No audit mechanism, reader, duration, or global currency claim is invented."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The register suits a spoken lab-meeting update. Counting Chinese characters plus English words and characters, the length is roughly 800 to 900 characters, within the requested 600 to 1000. The padding is penalized under S4, not here."
+  },
+  "answer": "我简单说一下这次整理作品集时发现的两个问题。一个是论文已经发表了，页面上还写着投稿中。另一个是有一条跟流星雷达有关的记录在页面上出现了两次。这两处我都改好了。\n\n先说论文。大家打开作品集，论文列表里的第一篇就是我说的这篇，署名是 Wu 等人，题目是 Diurnal and Seasonal Variations of Meteor Velocity Observed at Middle Latitude by the Mengcheng Meteor Radar。题目比较长，简单说，就是用蒙城流星雷达的观测数据，研究中纬度地区流星速度的日变化和季节变化。\n\n这篇论文在 2024 年就已经正式发表了，刊登在 JGR: Space Physics 上。我这次整理的时候发现，作品集上一直写的是“Submitted to JGR: Space Physics”。这里期刊名是对的，问题出在前面的“Submitted to”。只看页面上的这行字，大家能知道这篇论文投给了哪本期刊，但看不出来后来有没有发表，也不知道是哪一年发表的。\n\n所以这次我把这一行改成了“Published in JGR: Space Physics (2024)”。这样，发表状态和年份就都能从这一行里看到了。论文早在 2024 年就发表了，只是当时作品集没有跟着更新。\n\n同一个条目下面还有一行，写的是“第二十届全国日地空间物理研讨会口头报告”。我也核对了这行，原来的写法是准确的，就保留了。现在大家看第一条，既能看到论文在哪本期刊、哪一年发表，也能看到这次会议口头报告的记录。\n\n再说一下重复的那条记录。整理的时候，我在作品集里看到了两条相同的流星雷达相关记录。两处写的是同一件事，我就把它们合并成了一条。所以大家如果对照新旧页面看，条目总数会比原来少一条，这条记录本身还在。\n\n除了这两处，我也把作品集里其余的条目逐条对照检查了一遍。这次检查没有发现其他过期信息。\n"
+}

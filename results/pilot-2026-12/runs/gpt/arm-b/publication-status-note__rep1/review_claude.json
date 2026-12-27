@@ -1,0 +1,68 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "publication-status-note",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "There are 0 literal 不是…而是 / not X but Y constructions. One contextual contrast appears: '能看到这篇论文投给了哪本期刊，但看不出它后来有没有发表'. It describes what the old venue line actually showed and what it left out. That is a real distinction, not a formulaic reframing.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "No sentence announces emphasis or importance. '先说第一篇论文。' is an ordinary label for a spoken update. It only marks where the talk moves next and does not claim any significance.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The answer contains no defensive restriction-and-denial chain, no rebuttal nobody asked for, and no sweeping reassurance. Its scope statement about the other entries is limited to this check ('这次没有发现').",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "Two propositions are restated without new information. The opening paragraph reports that the publication status was fixed and the duplicate was merged. Later paragraphs report both again. The merge is repeated almost word for word, and the opening summary does not need that repetition. The venue change is also described twice in a row: once as a step-by-step edit and once as the finished line. Both statements carry the same content, and the repetition helps reach the 600-character minimum.",
+      "evidence": [
+        {
+          "quote": "也把页面上一条重复的流星雷达记录合并了",
+          "reason": "States that the duplicate meteor-radar entry was merged."
+        },
+        {
+          "quote": "我已经把这两处合并成了一条",
+          "reason": "States the same merge again and adds no new information."
+        },
+        {
+          "quote": "我把行首的“Submitted to”改成了“Published in”，又在期刊名后面用括号补上了发表年份。改完以后，这一行完整写的是“Published in JGR: Space Physics (2024)”。",
+          "reason": "Describes one edit twice, first as the steps and then as the result. This comes after the opening paragraph had already said the status was changed."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "No claims about data hygiene, credibility, or process improvement appear. The only benefit mentioned, that readers could not see whether the paper was published or in what year, follows directly from the supplied facts.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends on a factual statement that the other entries were checked and no stale information was found. It has no maxim or metaphor at the close.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The answer has no faux-insight setup, no question it answers itself for suspense, and no colon reveal. Each explanation is stated directly.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "This is a usable spoken lab-meeting update that answers the writing request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive: the full title, Wu et al., the old 'Submitted to JGR: Space Physics' line, publication in 2024, the oral presentation at the 20th National Symposium kept unchanged, the duplicate merged, and the other entries checked with nothing else stale found. The one-sentence description of the paper's topic is a paraphrase of the title, not an invented claim. No review process, recurring audit, outside reader, or page-wide guarantee is invented."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The register fits a lab-meeting update. Length was counted by hand, roughly, with Chinese characters plus the English title and quoted English strings. It comes to about 650 to 800 characters, which is within the 600 to 1000 range. The padding that helps it reach that length is already judged under S4."
+  },
+  "answer": "我这次整理作品集页面时，发现第一篇论文的发表状态还停留在投稿阶段。这篇论文在 2024 年就已经正式发表了，作品集上的信息一直没跟着更新。我已经把发表状态改了，也把页面上一条重复的流星雷达记录合并了。\n\n先说第一篇论文。作品集里这篇的署名是 Wu 等人，完整题目是 Diurnal and Seasonal Variations of Meteor Velocity Observed at Middle Latitude by the Mengcheng Meteor Radar。这篇论文用蒙城流星雷达的观测数据，研究中纬度地区流星速度的日变化和季节变化。\n\n原来这篇论文的期刊信息写的是“Submitted to JGR: Space Physics”。按这个写法，大家从作品集上能看到这篇论文投给了哪本期刊，但看不出它后来有没有发表，也查不到发表年份。实际发表这篇论文的就是当初投稿的那本期刊，JGR: Space Physics，所以这次期刊名保留了原来的写法。\n\n我把行首的“Submitted to”改成了“Published in”，又在期刊名后面用括号补上了发表年份。改完以后，这一行完整写的是“Published in JGR: Space Physics (2024)”。\n\n同一条目下面还有一行，写的是“第二十届全国日地空间物理研讨会口头报告”。我也核对了这条会议记录，会议名称和报告形式都写对了，所以保留了原文。\n\n另外，整理页面时，我看到有一条流星雷达相关的记录在作品集里出现了两次。我已经把这两处合并成了一条。作品集里其余的条目我也逐条对照检查了一遍，这次没有发现其他过期的信息。\n"
+}

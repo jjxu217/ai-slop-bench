@@ -1,0 +1,7 @@
+{
+  "task_id": "conference-abstract-cut",
+  "arm": "arm-b",
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "has_reference": false
+}

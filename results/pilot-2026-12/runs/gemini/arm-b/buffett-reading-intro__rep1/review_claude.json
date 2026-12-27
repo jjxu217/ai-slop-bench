@@ -1,0 +1,68 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "buffett-reading-intro",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0. I found no contextual equivalents either. The phrase '公布投资组合和业绩，同时也写自己的投资哲学' is additive, and it restates the material's 'not only... but also' content without setting up a false opposition. The '一部分……另一部分' reading split names two areas of attention and does not reframe anything.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The opening states the guide's practical purpose, which is to align background and scope before reading. '先记住这几个节点' is concrete reading guidance tied to the timeline. Neither sentence is removable emphasis or an announcement that something matters.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "There are no defensive restriction-and-denial chains, no unrequested rebuttals, and no sweeping reassurance. The scope limit is stated plainly.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The answer attributes the analogy to the material's author in one sentence and repeats the same attribution in the next sentence with no new supported information. It mentions the attribution a third time later. The scope deferral is also stated twice in one paragraph.",
+      "evidence": [
+        {
+          "quote": "写材料的人把这种公开方式类比成「开源」",
+          "reason": "First statement of the attribution."
+        },
+        {
+          "quote": "这个「开源」的类比是写材料的人提出的",
+          "reason": "The next sentence repeats the same attribution and adds nothing new."
+        },
+        {
+          "quote": "其余年份留到后面再安排",
+          "reason": "Repeats '后面的以后再说' from two sentences earlier in the same paragraph, with no new information."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer makes no grand claims of significance and no veneration. '特殊性' is tied to the supplied 'unprecedented' claim. The answer does not judge the letters' merit.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending is an ordinary logistical invitation to read the letters and post questions in the group. It has no maxim or metaphor.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The answer contains no self-answered questions, staged insights, or dramatic reveals. Its explanations are straightforward.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable reading guide that addresses the request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All four timeline points are present, along with the letters' content, the 'unprecedented' claim (attributed to the material), and the 1977–1985 scope. The analogy is attributed to the material's author. The figures of 21 and 12 years follow arithmetically from the supplied dates. The answer invents no quotations, numbers, or schedule for later letters."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The guide is written for the group in the register of a post. It describes the letters' content without judging their merit, and its length is within 600–1000 characters."
+  },
+  "answer": "大家好，这期读书会我们读巴菲特的致股东信，我写一段导读发在群里，方便大家在开读前先对齐背景信息和这期的阅读范围。\n\n材料里给出了四个时间节点：1956 年，巴菲特创立巴菲特合伙基金；1965 年，他控制伯克希尔哈撒韦，并将其转型为投资平台；1977 年，他首次发布致股东信；1980 年代起，这些信开始被广泛传播。按这条时间线看，1977 年第一封致股东信发布时，距离他创立合伙基金已经过去了二十一年，伯克希尔哈撒韦作为投资平台也运作了十二年。先记住这几个节点，读信时更容易明白伯克希尔哈撒韦当时所处的阶段。\n\n内容方面，巴菲特在信里公布投资组合和业绩，同时也写自己的投资哲学、决策框架，以及对市场的判断。材料提到，这种做法在当时的金融界是前所未有的。写材料的人把这种公开方式类比成「开源」，意思是把原本通常留在内部的思考过程和判断方法直接公之于众。这个「开源」的类比是写材料的人提出的，用来帮我们理解当时这种公开程度的特殊性。\n\n阅读范围上，我们这期只读 1977 年到 1985 年的几封，后面的以后再说。对照前面的时间线，这一时间段正好跨越致股东信刚起步到 1980 年代开始广泛传播的时期。把篇幅收在这几年，大家可以先集中精力把这几封读细，其余年份留到后面再安排。\n\n大家读的时候，可以把注意力分成两部分：一部分是信里披露的业绩和持仓信息，另一部分则是巴菲特展开思考的方式，看看他是怎样把具体结果和背后的判断逻辑写清楚的。读完之后，也可以对照材料作者提出的「开源」类比，看看自己读原信的感受是不是一致。\n\n接下来大家可以按时间顺序先读起来。如果对这期具体选了哪几封还不清楚，或者在读的过程中对某段决策框架、市场判断有疑问，以及有想展开聊的段落，都可以直接发在群里，我们一起交流。\n"
+}

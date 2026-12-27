@@ -1,0 +1,55 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "benchmark-radar-day-log",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 '不是…而是' style constructions. Contextual equivalents: none. The answer contrasts old and new behavior ('以前…现在'), but those are real before-and-after facts. It does not set up a contrived opposing frame or reframe anything.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "There are no emphasis or interpretation announcements such as '值得注意的是' or '关键在于'. Each sentence states a fact or describes a behavior.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "There is no defensive chain of restrictions and denials, no unrequested rebuttal, and no sweeping reassurance. The diagonal-line explanation is a design constraint with its reason. The note that old links still work is a supplied fact.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "Each of the three changes is described once. Later sentences add new supported detail: the list of blocking elements, the overwrite mechanism, and a concrete back-and-forward walkthrough that covers forward behavior. The answer does not end a section by restating it in general terms.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer makes no claims of 质的提升, user respect, honesty philosophy, or a transformed experience. Benefits stay specific: the top five are visible at the top of the page, and back returns to the search results.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends on a concrete fact: third-party scores get no step line because they lack a comparable metric. There is no maxim, metaphor, or moral.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The answer uses no self-answered questions, faux-insight setups, colon reveals, or dramatic fragments. Explanations are given directly.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a complete Chinese dev-log entry that covers the requested changes."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts are present:\n- The ranking was in the sixth block, behind method notes, the evidence bar, the findings panel, the search box and a 480px chart. It now leads with five summary rows, then the 80-row table.\n- Filtering, expand-all and default-collapsed are kept, and old links still work.\n- Address changes used to overwrite history, so back left the site. Now eight navigation kinds (such as switching views and opening an item) add history, and six (such as typing in the filter) still overwrite. A listener re-renders on back and forward.\n- No score in the data has a cost, so a cost axis would require fabricated numbers.\n- The stepwise best-score line has flat segments and jumps only when a record is broken. Diagonals are avoided because they imply intermediate values.\n- No line is drawn for scraped third-party scores, because they lack a comparable metric.\n\nAdded explanations are faithful inferences, not new factual claims. These are the reason typing overwrites history, the tie-keeps-height behavior, and the gloss on a frontier. The answer does not invent load times, user feedback, bug counts or plans."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The plain, concrete tone suits a daily dev log for people following the project. The length is about 750 characters, within the requested 600 to 1000."
+  },
+  "answer": "今天把排行榜的排名从第六块挪到了页首。打开页面，先看到五行排名摘要，紧接着就是完整的 80 行排名表。\n\n以前要看第一名，得先往下翻过方法说明、证据条、发现面板、搜索框，还有一张 480 像素高的图。现在只想扫一眼前几名，看页首的五行就够了。想知道某个模型排在哪儿，可以接着往下看完整表格，也可以用筛选框缩小范围。表格仍然默认收起，需要时可以点“展开全部”。以前收藏或分享出去的链接也都还能用。\n\n今天还修了浏览器的返回和前进。之前在站内搜过一次、点开某一项，再按浏览器的返回键，就会直接离开本站。搜索和点开条目时，地址栏里的网址都跟着变了，但每次更新网址，页面都会覆盖当前这条浏览历史。等到按返回时，历史里已经找不到刚才那页搜索结果了。\n\n这次把更新网址的操作分成了两组。切换视图、点开条目等八类操作会新增一条历史记录。在筛选框里打字等六类操作仍然覆盖当前记录，这样输入一个词之后，就不用按好几次返回键逐字退回去。页面也加了监听，按返回或前进时，会根据恢复的网址重新渲染。现在从搜索结果点开一项，按返回就能回到刚才的搜索结果，再按前进又能打开那一项。\n\n图也换了画法。有人提议画一条成本与准确率的前沿线，看看在不同成本下，模型最高能达到什么准确率。可这份数据里的每一个分数都缺少对应的成本，画这条线就得凭空给模型填上成本数字。\n\n现在图上用阶梯线画出各阶段的最好成绩。从左往右看，只要后面的模型没超过此前的最高分，线就一直横着走。即使追平了纪录，线也保持原来的高度。等到有模型打破纪录，线才在那个模型的位置竖直跳到新的最高分。两次纪录之间如果用斜线连接，看起来就像中间还测到过一系列逐步提高的分数。抓取来的第三方分数缺少可供相互比较的度量，没法判断哪一项刷新了纪录，所以这部分不画阶梯线。\n"
+}

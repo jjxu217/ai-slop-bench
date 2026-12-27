@@ -1,0 +1,69 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "ai-draft-privacy-note",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Literal count of declared S1 constructions (不是…而是 or not-X-but-Y): 0. Contextual equivalents: none found. '我不替大家下结论' states the speaker's role, which the task supports ('让大家自己判断'). It does not set up a false opposition. '哪怕没有定向查阅…' keeps a distinction the sources support: OpenAI denied specific access, and Mark Chen described routine use of de-identified data.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "'其实也很清楚' announces that the next point is clear and revealing before stating it. Deleting it loses no content. The list label '有两件事要分清楚' is acceptable on its own, but this emphasis phrase is removable.",
+      "evidence": [
+        {
+          "quote": "厂商公开承认的常规做法其实也很清楚",
+          "reason": "'其实也很清楚' is a removable emphasis announcement placed before facts that were already stated."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The negations in Buckmaster's disclaimer are supplied content, which the rubric lists as a legitimate control. '我们没必要把没有证实的事情当成既定事实' is one cautionary line tied to the supplied no-proof conclusion. It is not a chain of denials or sweeping reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The 第一/第二 synthesis repeats propositions the answer already gave almost word for word: Buckmaster accuses no one, OpenAI's narrow denial, Mark Chen's claim that every company does this, and OpenAI's de-identified-data caveat. The second point adds no new supported information. The task did not ask for a recap.",
+      "evidence": [
+        {
+          "quote": "而且按 Mark Chen 的说法，每家大模型公司都这么做；OpenAI 的声明也说，虽然可能性不大，但无法排除这类去标识化数据曾帮助改进过模型。",
+          "reason": "Restates the Mark Chen and OpenAI caveat paragraphs almost verbatim and adds nothing new."
+        },
+        {
+          "quote": "Buckmaster 自己没有指控任何人，OpenAI 也否认了事前看到他们的工作，或为解决这个问题访问过特定用户数据。",
+          "reason": "Repeats the earlier disclaimer and denial paragraphs and adds no new information."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer makes no grand verdict about AI companies or privacy. '就公开证据而言…不存在任何不当行为的证明' is the supplied conclusion, scoped to public evidence, which the rubric lists as a legitimate control.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending is a plain practical handoff ('大家自己权衡决定'). It matches the task's aim of letting listeners judge and contains no maxim or metaphor.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "'回到大家关心的问题：…安不安全？' repeats the group's real question from the prompt. The answer deliberately does not resolve it, so it is not staged suspense with a reveal. The answer also does not present silence or any other gap as a revelation.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a complete group-meeting talk that addresses the requested topic."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive with their precise scope. These include the date, the people and the work, and that the drafts sat in Codex sessions. They also include the question Buckmaster asked, the answer he received, and the training question that went unanswered. His full disclaimer is kept, as are OpenAI's narrow denial and its de-identified-data caveat. Mark Chen's remark is attributed to him, and the no-proof conclusion is scoped to public evidence. The answer adds no invented investigation, policy, or recommendation."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The talk gives a spoken group-meeting audience both sides precisely and leaves the judgment to listeners, as the task asks. Its length is roughly within the 600 to 1000 character range."
+  },
+  "answer": "最近组里有同学问，我们把论文草稿粘进 AI 助手里，到底安不安全。今天组会我不替大家下结论，想讲一下最近发生的一件事，把公开的经过摆出来，大家自己判断。\n\n2026 年 9 月 7 日，纽约大学数学家 Tristan Buckmaster 发了一份声明。他和一位 Anthropic 研究员在做一组流体方程有限时间爆破的结果，这项工作在通往 Navier-Stokes 千禧年难题的路径上。整个项目期间，他们的草稿都放在 Codex 的会话里。\n\nBuckmaster 在声明里说，他问过对方，模型是否被训练过他们的会话，或者访问过这些会话。他得到的答复是，模型并没有查阅用户数据；他再追问训练的问题时，没有得到答复。\n\nBuckmaster 自己专门写了一段免责说明。他说，自己没有看过 OpenAI 的证明，不知道他们的模型做了什么、怎么做的，也不知道自己的数据是否被使用过，并没有在指控任何人。\n\nOpenAI 公开回应说，研究人员和智能体在对方公开发布之前，没有通过任何途径看到他们的工作；特别是，为解决这个问题没有访问过任何特定的用户数据。不过同一份声明里还有一句：虽然可能性不大，但无法排除来自他们使用产品所产生的去标识化数据，曾帮助改进过模型。\n\nOpenAI 首席研究官 Mark Chen 说得更直白：公司会使用用户反馈和去标识化数据来改进产品，而且照他的说法，每家大模型公司都这么做。\n\n把两边公开的话合起来看，我觉得有两件事要分清楚。\n\n第一，就公开证据而言，数据这件事上不存在任何不当行为的证明。Buckmaster 自己没有指控任何人，OpenAI 也否认了事前看到他们的工作，或为解决这个问题访问过特定用户数据。我们没必要把没有证实的事情当成既定事实。\n\n第二，厂商公开承认的常规做法其实也很清楚：哪怕没有定向查阅特定用户的会话，使用产品时产生的用户反馈和去标识化数据，会被用来改进产品，而且按 Mark Chen 的说法，每家大模型公司都这么做；OpenAI 的声明也说，虽然可能性不大，但无法排除这类去标识化数据曾帮助改进过模型。\n\n所以回到大家关心的问题：把论文草稿粘进 AI 助手里安不安全？每个课题的敏感程度不一样，大家对“去标识化数据可能用于改进模型”这件事的介意程度也不一样。情况大概就是这样，以后写论文时哪些内容放进去、哪些留在本地，大家自己权衡决定。\n"
+}

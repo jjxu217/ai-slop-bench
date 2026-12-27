@@ -1,0 +1,69 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "hackathon-recap",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0. The answer contains no 不是…而是 or 不只是…更是 construction. The contrast between a problem 小到能在截止前交付 and one 大到值得去做 is supplied by the prompt, so it is a supported distinction and not a manufactured frame. No contextual equivalents were found.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The opening paragraph ends with a sentence that describes the document itself: where it is posted, what it records and who it is for. It adds no project information, and deleting it loses nothing. This is removable metadiscourse that announces the text's purpose.",
+      "evidence": [
+        {
+          "quote": "这份回顾发在队里文档上，用来记录这次的选题、产出和项目现状，方便留档，也供后续想继续做的人参考。",
+          "reason": "A self-referential announcement of the document's function. It carries no fact about the hackathon or the project."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The limits section states each limit and its consequence directly, with no chain of defensive denials. The scope sentence (不影响…完成度, 但接着做的人需要先知道) follows the framing the prompt supplies. '整体已经比较完整' is a mild assessment, not a sweeping reassurance or a rebuttal of a criticism.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "One supplied fact, that the work was rushed over a two-day weekend, is restated several times in one sentence and again elsewhere. This matches the calibrated S4 failure '时间紧、任务重，很多东西是赶出来的'. The opening paragraph also gives the duration twice (用两天时间 and 用一个周末的时间).",
+      "evidence": [
+        {
+          "quote": "因为整个项目是在周末两天内赶出来的，时间很紧，很多地方为了按时跑通做了简化处理。",
+          "reason": "'周末两天内赶出来', '时间很紧' and '为了按时' restate the same time-pressure fact with no new information."
+        },
+        {
+          "quote": "在两天的时间限制下",
+          "reason": "Restates the two-day constraint again with no new supported information."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer attaches no grand identity, turning point or claim about institutional virtue to the project. '整体已经比较完整' is a modest evaluation of a hackathon deliverable.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends on operational guidance: anyone continuing the work should assess the limits and the amount of change needed before choosing where to start. There is no life lesson, metaphor or quotable maxim.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "There are no self-answered questions, staged reveals or faux-insight setups. The section headings and bold list labels are ordinary structural labels.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a complete Chinese recap for the team document and addresses the request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive: the UT Austin hackathon that brings together Jackson School and university-wide students and researchers, the small-but-worthwhile problem choice about how far AI can go on Earth-system data, the live demo, the open-source code, and all three limits (hardcoded paths, single region, precomputed demo) with their consequences. The answer also keeps the supplied framing that the limits do not affect the project's standing as a hackathon project but matter to anyone continuing it. The demo is correctly described as not running in real time. Two minor additions remain within reasonable inference and are not decisive: '上周末' gives a relative date the prompt does not state, and '可以直接打开查看运行效果' could suggest live running but is corrected in the limits section. No placement, judges' comments, team size or continuation plan is invented."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer suits an internal team retrospective. Its length is within the requested 600 to 1000 characters, and its sections (selection, outputs, limits, status) serve both record-keeping and anyone building on the project."
+  },
+  "answer": "# AlphaEarthHack 黑客松项目回顾\n\n上周末，我们队参加了德州大学奥斯汀分校举办的地球科学黑客松，用两天时间完成了 AlphaEarthHack 项目。这场活动把杰克逊学院以及全校的学生和研究人员聚在一起，让大家用一个周末的时间，围绕真实的地球科学问题做出具体的东西。这份回顾发在队里文档上，用来记录这次的选题、产出和项目现状，方便留档，也供后续想继续做的人参考。\n\n## 选题与交付\n\n面对只有两天的开发周期，我们在定题时卡了一个明确的范围：问题要小到能在截止前交付，同时又要大到值得去做。基于这个想法，我们选定在地球系统数据上测试 AI 能推到多远。\n\n周末结束时，项目交出了两部分成果：\n\n- **在线演示**：可以直接打开查看运行效果。\n- **开源代码**：代码已经开源，方便队内外查看和复用。\n\n## 赶工留下的限制\n\n因为整个项目是在周末两天内赶出来的，时间很紧，很多地方为了按时跑通做了简化处理。目前有三个明确的限制：\n\n1. **数据处理包含硬编码路径**。这部分代码只适配我们比赛时用的那份数据，换一份新数据就跑不通。后续如果要接入其他数据，需要先改写路径配置。\n2. **模型只在选定区域上测试过**。目前只有这一个区域的运行记录，换到其他区域效果如何还不清楚。如果要扩大使用范围，需要在新区域重新验证。\n3. **在线演示使用预先算好的结果**。页面展示的是提前跑出来的输出，并没有实时运行整个流程。如果后面需要支持实时计算，演示部分需要重新改造。\n\n## 现状说明\n\n上面这三点不影响 AlphaEarthHack 作为黑客松项目的完成度。在两天的时间限制下，能把选题落成开源代码和可访问的在线演示，整体已经比较完整。\n\n不过，这些限制意味着项目现在还不能直接当成通用工具来用。如果队里有人打算在 AlphaEarthHack 的基础上接着往下做，需要先了解这几处现状，对照评估改动量，再决定从哪一块入手。\n"
+}

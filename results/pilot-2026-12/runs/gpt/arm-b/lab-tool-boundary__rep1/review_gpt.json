@@ -1,0 +1,55 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "lab-tool-boundary",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0. Contextual equivalents: 0. The examples distinguish records with different dates or experiment numbers to explain the actual grouping rule.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The introduction states the limits directly. The example introduction serves a concrete explanatory function without announcing importance.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The read-only statement covers file location and content once. The two content-related exclusions are distinct supplied facts. Neither passage adds defensive reassurance or an unsolicited denial.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "The opening illustrates a retrieval problem, the next paragraph explains operation, and the example demonstrates how both grouping keys affect results. The original-path sentence explains an existing way to access records, and the trial questions give participants specific observations to report.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The stated benefit of finding scattered records follows directly from the index and its links. No broader significance or unsupported performance gain is claimed.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The closing gives the feedback schedule and pending rollout decision without an invented sentimental or philosophical conclusion.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The hypothetical examples explain grouping and troubleshooting directly. They introduce no artificial suspense or staged revelation.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The submission is a complete Chinese introduction suitable for delivery at a group meeting."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required functionality, filename-based grouping rules, original-file protections, manual confirmation requirements, content limitations, and trial conditions are preserved. The numbered experiments are explicitly hypothetical. The suggested feedback topics introduce no unsupported capability or rollout commitment."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The introduction fits the requested length and uses conversational language, concrete examples, and practical trial guidance appropriate for laboratory colleagues."
+  },
+  "answer": "我给组里写了一个小工具，方便大家查找散落在各处的实验记录。比如，大家想回头看某一天做的某个实验，记得日期和实验编号，但记不清当时把记录存在哪儿了。用这个工具，可以先在一个索引页面上找到对应的那组记录，再从页面上直接打开原文件。\n\n用的时候，跑一次脚本就能生成索引页。脚本会把组里各处的实验记录文件扫一遍，从文件名里读出日期和实验编号，把日期和编号都相同的文件列在一起。每组下面都附有原文件的路径链接。大家可以先看路径，找到想看的那份记录，点一下链接就能跳过去。\n\n举个例子，假设同一天做了两个实验，编号分别是 01 和 02。实验 01 有几份记录，分别存在不同的文件夹里。只要文件名里的日期和编号能识别出来，这几份记录就会出现在同一组里，实验 02 的记录会单独列一组。如果第二天也有编号为 01 的实验，查找时就要看清日期，两天的记录会分开列。\n\n脚本只读文件，所有原文件都留在原来的位置，内容也不会改动。平时习惯从文件夹里打开记录的同学，照原来的路径找就行。\n\n查记录时，如果发现某组里少了印象中应该有的一份文件，可以再去索引页的「未识别」那一组看看。文件名写得不规范，脚本没法从中认出日期或实验编号，文件就会列在那里。具体是哪天、哪次实验的记录，需要大家打开原文件，人工确认。\n\n写实验总结时，大家可以顺着同一组里的链接逐份查阅原始记录。工具不判断记录的内容是否正确，也不代写总结。\n\n下周一开始，先请三位同学试用。试用时，想请三位留意一下，按日期和实验编号找记录时，哪些文件没出现在预期的分组里，哪些文件名经常被归到「未识别」里。两周后我会收集三位的意见，再决定要不要给全组用。\n"
+}

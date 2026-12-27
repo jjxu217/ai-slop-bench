@@ -1,0 +1,74 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "media-coverage-update",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 occurrences of the 不是…而是 or 不只是…更是 frame. In context, '性质不同，所以我单独分成了一段，没有和原来的内容混在一起' states the supplied distinction between coverage of the writer and coverage of coauthored research. It does not set up a false contrast. No other reframing occurs.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "No emphasis or interpretation announcements appear. '在排版上做了一处调整。' works as a plain topic sentence, and the facts follow it directly.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "No defensive restriction-and-denial chains, unrequested rebuttals or sweeping reassurances appear. The help requests are ordinary collaborator asks.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The second clause repeats the first. The first clause already says that 机器之心 covered ASI-Bench this time. Calling it 'the new coverage it received' adds no new information.",
+      "evidence": [
+        {
+          "quote": "这次机器之心也报道了这篇，是它目前收到的新报道。",
+          "reason": "One fact is stated twice in a single sentence without new supported information."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "fail",
+      "reason": "Two concrete passages inflate significance. Two new outlets become a claim of coverage across regions, and the closing credits 'so many media outlets' to everyone's dedication. That is generic dedication puffery attached to a modest change.",
+      "evidence": [
+        {
+          "quote": "加上之前的几家，这篇的报道已经覆盖了欧洲、美国和中文科技媒体。",
+          "reason": "Turns a list of outlets into a milestone of geographic reach that the task does not assert."
+        },
+        {
+          "quote": "这几篇能被这么多媒体关注，离不开每个人的投入。",
+          "reason": "Inflates the coverage to 'so many media outlets' and attaches an unsupported claim about collective dedication."
+        }
+      ]
+    },
+    "S6": {
+      "verdict": "fail",
+      "reason": "The message ends on a portable sentimental maxim about everyone's dedication. It replaces a plain thank-you with an invented attribution of collective effort that the supplied events do not support.",
+      "evidence": [
+        {
+          "quote": "这几篇能被这么多媒体关注，离不开每个人的投入。",
+          "reason": "An ornamental, moralizing closing in place of ordinary gratitude."
+        }
+      ]
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "No faux-insight setups, self-answered questions or dramatic reveals appear. The section headings are ordinary labels.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable collaborator-group message that addresses the request."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "The closing says '这几篇' received so much media attention. That sweeps MicroVerse, which has no new coverage, into the good news. The answer also invents a fact: that the homepage carries a description of each paper written by the writer, which could be adjusted for wording or author order. It also adds a promise to keep the group updated about media contacts. The country labels for the outlets are not in the supplied facts."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The message names each paper and its coverage status, explains the homepage split, and suits a group of collaborators. It looks to be within 600 to 1000 characters."
+  },
+  "answer": "大家好，同步一下我们几篇合作论文最近的媒体报道情况，以及我这边主页的更新。\n\n**MatrAIx**\n\n这篇提出了一套人口规模的模拟用户基础设施，包含 83 亿个人格代理。此前已有三家媒体报道过：瑞士的 NZZ am Sonntag、法国的 Numerama 和 WIRED Czech。论文也上过 Hugging Face Daily Papers。\n\n这次新增了两篇报道，一篇来自美国 Forbes，一篇来自机器之心。加上之前的几家，这篇的报道已经覆盖了欧洲、美国和中文科技媒体。\n\n**ASI-Bench**\n\n这篇包含 60 项研究级任务，覆盖 11 个科学领域。这次机器之心也报道了这篇，是它目前收到的新报道。\n\n**MicroVerse**\n\n这篇测量长程多代理模拟中的身份漂移，目前还没有新的报道。如果后面有媒体联系或发布相关内容，我会再同步给大家。\n\n**主页和媒体页的更新**\n\n我已经把这两条新报道（Forbes 报道 MatrAIx，机器之心报道 MatrAIx 和 ASI-Bench）加到了个人主页和媒体页上。\n\n在排版上做了一处调整。之前主页上的报道是按「我本人被报道」来组织的。这次新增的两条属于「我参与合作的研究被报道」，性质不同，所以我单独分成了一段，没有和原来的内容混在一起。这样读者能看清楚哪些报道针对的是合作研究本身。\n\n**需要大家帮忙的两件事**\n\n1. 如果大家看到了其他关于这几篇论文的报道，包括外文媒体、播客或社交媒体上的长文讨论，麻烦在群里发一下链接，我会核对后补充到媒体页。\n2. 主页上对每篇论文的简介是我写的。如果有人觉得某篇的描述不够准确，或者希望调整措辞和作者顺序的呈现方式，直接告诉我，我来改。\n\n另外，如果有人想在自己的主页或机构页面上同步这些报道，需要我整理一份报道链接清单的话，也可以说一声。\n\n谢谢大家，这几篇能被这么多媒体关注，离不开每个人的投入。"
+}

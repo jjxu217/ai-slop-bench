@@ -1,0 +1,68 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "publication-status-note",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 (no '不是X而是Y' or 'not X but Y' construction). Contextual equivalents: 0. The only contrast is '但实际上', which states the correction the source supplies, from submitted to published. The source supports that distinction, so it is not a gratuitous frame.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "No phrase announces emphasis or importance, such as '需要特别说明的是' or '值得注意的是'. The opening greeting and the closing sign-off are ordinary turn-taking for a spoken lab-meeting update. They do not label any fact as important. Their redundancy is judged under S4.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "No defensive chain of restrictions and denials, no unrequested rebuttal, and no sweeping reassurance. The scope statement '其余条目目前没有发现别的过期信息' matches the source and stays limited to it.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "Several propositions repeat without new information. The stale-status point appears in three forms in one passage. The oral-presentation point says 'correct and unchanged' in four clauses. The closing paragraph restates every change already reported. The task did not ask for a summary, so the recap pads the length to reach the 600-character range.",
+      "evidence": [
+        {
+          "quote": "只是发表之后，作品集页面这边一直没有跟着更新，所以还停留在投稿中的表述上",
+          "reason": "Restates the point already made that the page said submitted while the paper was published. This matches the rubric's S4 fragment pattern: several clauses for one proposition."
+        },
+        {
+          "quote": "确认下来这条信息是对的，没有问题，所以就原样保留着，没有做改动",
+          "reason": "'是对的', '没有问题', '原样保留着' and '没有做改动' express two propositions in four clauses."
+        },
+        {
+          "quote": "主要就是更新了第一条论文的发表状态，保留了其中准确的口头报告信息，同时把重复出现两次的那条流星雷达相关记录合并成了一条，并且把页面上其余条目也整体排查了一遍",
+          "reason": "A recap of every fact already stated. It adds no new information and serves no requested function."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "No inflated significance. The answer does not claim page-wide credibility, a lesson about data hygiene, or institutional virtue. '为了避免同一条内容在页面上反复出现' is a concrete purpose of the merge, not grandeur.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending is a plain sign-off ('我就先说这些，谢谢大家'). It has no maxim, metaphor, or moralizing kicker.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "No faux-insight setup, self-answered question, colon reveal, or dramatic fragmentation. The answer presents the facts directly.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable spoken lab-meeting update in Chinese. It addresses the requested topic."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "Every required fact is present: the full paper title, Wu et al., the page saying 'Submitted to JGR: Space Physics', actual publication in 2024, the change to 'Published in JGR: Space Physics (2024)', the oral presentation being correct and unchanged, the duplicate meteor-radar entry merged into one, and the other entries checked with no further stale information. The answer invents no reader who noticed, no recurring audit, no duration of staleness, and no claim that all pages are now current."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The register suits a spoken update to a lab meeting. Length is about 800 Chinese characters, counted as Chinese characters plus Latin text segments, which falls within the requested 600–1000 range. The padding is penalized under S4, not here."
+  },
+  "answer": "各位老师、同学大家好。今天组会上，我顺便跟大家同步一下作品集页面最近的一次整理和更新情况。\n\n最近我在整理作品集页面的时候，核对了一下上面列出的成果信息，发现第一条论文的发表状态已经过期了。这篇论文的题目是 Diurnal and Seasonal Variations of Meteor Velocity Observed at Middle Latitude by the Mengcheng Meteor Radar，署名是 Wu 等人。页面上之前一直写着“Submitted to JGR: Space Physics”，显示的是投稿中的状态。但实际上，这篇文章在 2024 年就已经在 JGR: Space Physics 正式发表了，只是发表之后，作品集页面这边一直没有跟着更新，所以还停留在投稿中的表述上。\n\n在核对这条论文记录的时候，我也检查了同一条目下的其他信息。这条下面还写着“第二十届全国日地空间物理研讨会口头报告”，确认下来这条信息是对的，没有问题，所以就原样保留着，没有做改动。这次针对第一条论文的修改，就是把原来的“Submitted to”改成了“Published in JGR: Space Physics (2024)”，把页面上的状态和实际的发表情况对应起来。\n\n另外，在整理作品集的过程中，我还发现了一处重复记录的问题。页面里有一条和流星雷达相关的记录重复出现了两次。为了避免同一条内容在页面上反复出现，我这次也顺手把这两条重复的记录一并合并成了一条。\n\n处理完这两处之后，我也把作品集页面上的其他条目逐一对照检查了一遍。整体核对下来，其余条目目前没有发现别的过期信息。\n\n以上就是我这次整理作品集页面时发现的情况和所做的修改，主要就是更新了第一条论文的发表状态，保留了其中准确的口头报告信息，同时把重复出现两次的那条流星雷达相关记录合并成了一条，并且把页面上其余条目也整体排查了一遍。这里在组会上跟大家简单同步一声，方便大家了解作品集页面目前的最新情况。我就先说这些，谢谢大家。\n"
+}

@@ -1,0 +1,64 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "media-coverage-update",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0. No contextual equivalent introduces a gratuitous opposition. The distinction between personal coverage and coverage of collaborative research explains the supplied homepage organization.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The opening and the transition to MicroVerse identify the purpose and subject of the update without announcing an interpretation or claiming special importance.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The answer states the absence of new MicroVerse coverage plainly. The homepage explanation contains no defensive denial, unsolicited rebuttal, or sweeping reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The answer repeats where the two articles appear after already explaining their addition and placement. It also repeats the identification of the ASI-Bench article as a reading suggestion without supplying a link or further information.",
+      "evidence": [
+        {
+          "quote": "大家从个人主页进去，在这一段就能找到《福布斯》和机器之心的两篇文章。",
+          "reason": "The preceding sentences already establish that both articles were added to the homepage in a separate paragraph and identify that paragraph. This sentence supplies no additional navigation detail."
+        },
+        {
+          "quote": "大家如果想看这次媒体是怎么介绍这套评测的，可以直接看机器之心那篇。",
+          "reason": "The opening already identifies the 机器之心 article as covering ASI-Bench. The suggestion to read that same article adds no new information or requested function."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The count of five named media outlets follows from the three previous outlets and two additions. The answer makes no claim about growing influence, institutional recognition, or the research's reception.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The closing thanks collaborators for their time and effort. Ordinary gratitude is appropriate to the group and introduces no invented lesson or ornamental metaphor.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The update identifies the outlets and papers directly. Its transitions introduce subjects without manufacturing suspense or staging a revelation.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "A complete Chinese message addresses the requested media update and can be read independently."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "The answer preserves the named outlets, paper coverage, quantities, MicroVerse status, and website changes. However, it specifies that MicroVerse measures the difference between agents' displayed identities and their initial settings. The supplied description establishes identity drift in long-horizon simulations without specifying that measurement baseline. It also assigns ASI-Bench the specific purpose of evaluating AI's ability to perform scientific work, which the supplied facts do not establish."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The message addresses collaborators in an appropriate conversational register, gives the paper-by-paper update, and explains the website changes. Its length is close enough to the requested range for the stated approximate-length standard."
+  },
+  "answer": "大家好，跟大家同步一下我们几篇合作论文最近的媒体报道。这次新增了两条，一条来自美国《福布斯》（Forbes），另一条来自机器之心。《福布斯》报道了 MatrAIx，机器之心在同一篇文章里介绍了 MatrAIx 和 ASI-Bench。\n\nMatrAIx 是我们为人口规模的用户模拟搭建的一套基础设施，里面有 83 亿个人格代理。\n\n之前，NZZ am Sonntag、Numerama 和 WIRED Czech 都报道过 MatrAIx。加上这次的《福布斯》和机器之心，前后共有五家媒体报道了这项工作。除了这些媒体报道，MatrAIx 之前也上过 Hugging Face Daily Papers。\n\nASI-Bench 是我们做的一套科学研究能力评测基准。我们从 11 个科学领域汇集了 60 项研究级任务，用这些任务来评测 AI 完成科研工作的能力。大家如果想看这次媒体是怎么介绍这套评测的，可以直接看机器之心那篇。\n\n顺便跟大家同步一下 MicroVerse 的情况。这篇关注的是长程多代理模拟中的身份漂移。我们测量的是，随着模拟时间拉长，代理表现出来的身份和最初的设定相差多大。MicroVerse 目前还没有新的媒体报道。\n\n两条新报道我都已经加到了个人主页和媒体页上。之前主页上收录的是媒体对我本人的报道。这次两家媒体介绍的是我们几个人合作完成的研究，所以我在主页上单独加了一段，归在「我参与合作的研究被报道」这一类。大家从个人主页进去，在这一段就能找到《福布斯》和机器之心的两篇文章。\n\n谢谢大家在这几篇论文上一起投入的时间和精力！\n"
+}

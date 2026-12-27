@@ -1,0 +1,81 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "publication-status-note",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 '不是X而是Y' constructions. No contextual equivalent appears either. '不受论文发表状态更新的影响，因此保留原样' states a supported fact and does not set up a false opposing frame.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The opening and closing both announce what the speech will do, and each repeats the other. Deleting them removes no information.",
+      "evidence": [
+        {
+          "quote": "这里把具体改动内容和顺带核对的情况跟大家说一下",
+          "reason": "This announces the content that follows. A plain opening sentence already says the speaker will report the corrections."
+        },
+        {
+          "quote": "今天在组会上跟大家说一声，主要是把这两处修改同步清楚",
+          "reason": "This restates the purpose of the speech after the content is done. It adds no information."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "There is no defensive chain of restrictions and denials and no unrequested rebuttal. The closing invites corrections instead of reassuring readers. Stating that the oral-report line was left unchanged reports a required fact.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "Several propositions are stated two or three times with no new information. This is padding toward the length target, which the task rubric names as an S4 failure.",
+      "evidence": [
+        {
+          "quote": "我还发现作品集里有一条流星雷达相关的记录重复出现了两次。同一条记录在列表里出现两遍",
+          "reason": "The second sentence repeats the duplicate-entry fact from the first."
+        },
+        {
+          "quote": "这次我顺手把这两条重复记录一并合并成了一条，现在页面上只保留单条展示",
+          "reason": "'Merged into one' and 'only one entry is shown' are the same proposition."
+        },
+        {
+          "quote": "我确认过，这条报告信息本身是对的，不受论文发表状态更新的影响，因此保留原样，没有改动",
+          "reason": "'Kept as is' and 'not changed' say the same thing, and the clause about the status update adds nothing."
+        },
+        {
+          "quote": "页面上一直写着「Submitted to JGR: Space Physics」，显示的还是投稿中的状态",
+          "reason": "The gloss restates the quoted status with no new fact."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "No grand significance or institutional virtue is attached to the changes. The stated consequences are concrete and follow from the facts: readers would think the paper was still under review, and the duplicate could cause confusion. The answer avoids credibility-level inflation.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The speech ends with an ordinary invitation for feedback and thanks. There is no maxim or metaphor.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "There is no rhetorical question, faux-insight setup, colon reveal, or dramatic fragmentation. The explanations are stated directly.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable lab-meeting speech that addresses the request."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All required facts are present: the title, Wu et al., Submitted changed to Published (2024), the oral report correct and unchanged, the duplicate merged, and the other entries checked with no stale information found. However, the answer claims '让大家了解作品集页面已经更新到当前状态'. That asserts the whole page is now current. The source supports only a single check that found no other stale information, and the rubric explicitly forbids a claim that all pages are now current."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "Counting each CJK character and each Latin character as one, the answer is roughly 850 to 950 characters, within 600 to 1000. The register suits a spoken lab-meeting update. The padding is penalized under S4 rather than here."
+  },
+  "answer": "各位老师、同学，今天组会上我同步一下最近整理作品集页面时做的两处更正。相关修改目前已经完成，这里把具体改动内容和顺带核对的情况跟大家说一下。\n\n前段时间整理作品集页面时，我发现排在第一条的论文状态已经过期了。这篇论文的题目是《Diurnal and Seasonal Variations of Meteor Velocity Observed at Middle Latitude by the Mengcheng Meteor Radar》，署名是 Wu 等人。页面上一直写着「Submitted to JGR: Space Physics」，显示的还是投稿中的状态。但实际上，这篇论文在 2024 年就已经在 JGR: Space Physics 正式发表了，只是发表之后页面上的信息没有跟着更新。\n\n如果不修改，查看作品集页面的人会误以为这篇论文还在投稿阶段，也看不到具体的发表年份。所以这次我把状态里的「Submitted to」改成了「Published in JGR: Space Physics (2024)」，让页面显示与实际发表情况保持一致。另外，同一条目下面还写着「第二十届全国日地空间物理研讨会口头报告」。我确认过，这条报告信息本身是对的，不受论文发表状态更新的影响，因此保留原样，没有改动。\n\n在排查页面内容的过程中，我还发现作品集里有一条流星雷达相关的记录重复出现了两次。同一条记录在列表里出现两遍，浏览时容易造成混淆，也显得页面不够清晰。这次我顺手把这两条重复记录一并合并成了一条，现在页面上只保留单条展示。\n\n处理完这两处问题之后，我把作品集页面上的其他条目也逐一对照检查了一遍，重点看还有没有类似的状态滞后情况。按这次核对的结果，页面上其余条目目前没有发现别的过期信息，暂时不需要做其他修改。\n\n今天在组会上跟大家说一声，主要是把这两处修改同步清楚，让大家了解作品集页面已经更新到当前状态。如果 Wu 等作者，或者组里其他同学后面查看页面时，觉得修改后的显示方式有需要调整的地方，或者发现我这次核对时可能遗漏的细节，可以随时跟我说，我们再一起核对处理。我要汇报的就是这些，谢谢大家。\n"
+}

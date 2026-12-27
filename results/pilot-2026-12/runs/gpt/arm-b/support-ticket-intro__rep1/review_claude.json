@@ -1,0 +1,45 @@
+{
+  "rubric_version": "0.2",
+  "policy_version": "strict-v1",
+  "task_id": "support-ticket-intro",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "There are 0 literal matches for the declared markers (不是…而是, 不只是/不仅是…更是/而是, 不关乎…而关乎). There are also 0 contextual equivalents. No sentence sets up an unstated opposing view or inflates the tool's identity.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The answer has no prefaces that only announce emphasis, such as 需要特别说明的是, 值得注意的是 or 重要的是. Each sentence states its fact directly.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The answer gives the human-reply and no-auto-send boundary once, in one short sentence. This matches the concise form the rubric endorses (回复由客服撰写，工具不会自动向客户发送). There is no 只负责 restriction, no stacked denials, no broadening to 任何消息, and no rebuttal of a concern nobody raised.",
+      "evidence": [
+        {
+          "quote": "给客户的回复仍由大家自己写，工具不会自动把回复发给客户。",
+          "reason": "This states a required source fact once and directly. It is a justified negation, not a defensive chain."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "The grouping criterion appears once (反映同一类问题). The phrase 了解哪些客户遇到了类似的问题 adds a distinct point: what a staff member learns from reading a group. The task asks the answer to explain what the tool helps colleagues do, so this serves a requested function. 逐一查看每位客户的具体情况 describes the next step of opening tickets. Repeating 这8位同事 in the feedback sentence names who gives feedback; it is not a recap. No adjacent paraphrase repeats the same proposition.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable spoken introduction in Chinese. It covers what the tool does, how to use it, and the pilot arrangement."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "Every required fact is preserved: similar tickets are grouped, each group carries original-ticket links, and staff view the group before opening tickets to handle them. Staff write the replies, and the tool does not auto-send to customers. The pilot starts next Monday with the 8 after-sales colleagues. Feedback is collected after two weeks, and expansion is decided afterward, not promised. The answer adds no unsupported claims, metrics or commitments. Its point about seeing which customers have similar problems follows directly from the grouping."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The text is addressed to colleagues (各位同事) and works when read aloud. It counts about 165–170 Chinese characters, excluding punctuation. That is close to the approximate target of 180 characters. The answer is a single paragraph, which suits a weekly-meeting introduction."
+  },
+  "answer": "各位同事，下周一开始，售后组的8位同事会先试用一个工单整理工具。它会把反映同一类问题的工单归到一起，每组都附上原工单的链接。大家可以先看分组，了解哪些客户遇到了类似的问题，再点开链接，逐一查看每位客户的具体情况，处理工单。给客户的回复仍由大家自己写，工具不会自动把回复发给客户。试用两周后，我们会收集这8位同事的反馈，再决定是否扩大试用范围。\n"
+}

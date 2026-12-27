@@ -1,0 +1,55 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "ai-draft-privacy-note",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 occurrences of 不是X而是Y-style contrast. Contextual equivalents: none. The closing distinction between what OpenAI answered clearly (access while solving the problem) and what is still unknown (training) comes from the source material. It is not a manufactured contrast.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "There are no removable announcements of importance. '说得更直白' paraphrases the prompt's own wording. '再来听听 OpenAI 的公开回应' is an ordinary spoken transition. '特别说明' reflects the source's '特别是'.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The chain of negations in Buckmaster's disclaimer reports his own supplied statement, which matches the legitimate control. The answer adds no unrequested rebuttal and no sweeping reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "Each disclaimer item appears once. The closing recap ties the facts back to the two opening questions and separates what is answered from what is open, so it serves a summarizing function in a spoken talk.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer gives no general verdict about AI companies or cloud AI. The conclusion stays scoped to public evidence, as the source does.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending is a practical prompt about drafts and collaborators. It is not a metaphor or a portable maxim. Its unsupported recommendation is judged under fidelity.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The opening questions are real listening questions that structure the talk, and the answer returns to them with plain answers. Buckmaster's follow-up question reports what he asked; it is not self-answered suspense. The silence is not staged as a reveal.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable group-meeting talk in Chinese and addresses the request."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All required facts survive with their exact scope: the date, the collaboration, the Codex sessions, the unanswered training question, the full disclaimer, OpenAI's narrow denial plus its de-identified-data caveat, Mark Chen's remark, and the no-proof conclusion. However, the final paragraph invents a recommendation that the source does not make: '把这些不确定的地方跟合作者说清楚，大家再一起决定要不要贴。' The task rubric explicitly forbids inventing a recommendation the source does not make."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The talk fits a spoken group-meeting update, falls within the 600 to 1000 character range, and presents each party's precise statements so listeners can judge. The final step still leaves the decision to the listeners. The invented advice is already counted under fidelity."
+  },
+  "answer": "组里有同学问，把还没发表的论文草稿粘进 AI 助手里，安全吗？我想先讲一件跟我们写论文很像的事。大家听的时候，可以留意两个问题。别人用模型做同一道题时，会不会看到我们的草稿？我们跟模型讨论草稿时留下的数据，会不会被用来改进模型？\n\n2026 年 9 月 7 日，纽约大学数学家 Tristan Buckmaster 发了一份声明。当时，他和一位 Anthropic 研究员在研究一组流体方程的有限时间爆破问题。这个方向上的工作，是朝着解决 Navier-Stokes 方程千禧年难题迈出的一步。整个项目期间，两人的论文草稿一直都放在 Codex 的会话里。\n\n据 Buckmaster 回忆，他问对方，模型有没有用他们的会话做过训练，或者有没有访问过这些会话？他得到的答复是，模型没有查阅用户数据。他又追问了一次，那训练呢？这次他没有得到答复。\n\nBuckmaster 在声明里特意交代了自己知道多少。他没看过 OpenAI 的证明，不知道他们的模型做了什么、怎么做的，也不知道自己的数据有没有被用过。他还明确说，自己没有在指控任何人。\n\n再来听听 OpenAI 的公开回应。OpenAI 说，在 Buckmaster 和合作者公开发布这项工作之前，OpenAI 的研究人员和智能体都没有通过任何途径看到过他们的工作。OpenAI 还特别说明，为了解决这个问题，他们没有访问过任何特定的用户数据。\n\n同一份回应里还有一句，OpenAI 认为可能性不大，但无法排除这样一种情况——两人使用产品时产生的数据，经过去标识化处理后，可能曾帮助改进模型。\n\nOpenAI 首席研究官 Mark Chen 说得更直白。他说，公司会用用户反馈和去标识化数据来改进产品。照他的说法，每家大模型公司都这么做。\n\n回到开头那两个问题。对于解题时有没有看到这份未公开的工作，OpenAI 的回答很明确。至于这两位研究者的会话究竟有没有被用来训练模型，公开信息还给不了我们一个确定的答案。就目前的公开证据看，没有证据证明任何人在数据使用上有不当行为。\n\n所以，下次准备把草稿粘进去的时候，大家可以先想想，假如合作者问起这份未发表的稿子会怎么被使用，我们能给出多确定的答复？还有哪些地方说不准？把这些不确定的地方跟合作者说清楚，大家再一起决定要不要贴。\n"
+}

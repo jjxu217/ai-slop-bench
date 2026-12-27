@@ -1,0 +1,60 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "essay-correction-note",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 occurrences of the paired 不是…而是 contrast frame. Contextual equivalents: none. The only negation, “这并非全球总量”, states the required epistemic boundary the source supplies. The task rubric marks this as a legitimate control.",
+      "evidence": [
+        {
+          "quote": "这并非全球总量",
+          "reason": "This is a required boundary from the source, not a manufactured opposing frame."
+        }
+      ]
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The answer contains no emphasis or interpretation announcements. “修订说明：” is an ordinary label for the note, which the task requests.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The answer contains no defensive denial chains, unrequested rebuttals, or reassurance. The concession of the opposing objection is stated directly.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "Each sentence adds a distinct correction. No proposition repeats.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer makes no claims about honesty, rigor, or the value of public correction. The corrections and the narrowed thesis are reported plainly.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The note ends on the supplied narrowed conclusion. There is no maxim or metaphor.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The answer contains no staged insight, self-answered question, or dramatic reveal. Statements are direct.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable revision note for the top of the essay and addresses the request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive:\n- three miscited sources replaced;\n- 536 GW from twelve suppliers in the InfoLink 2025 ranking, not world output, with three suppliers absent, so the derived years are an upper bound;\n- the corrected radiator physics (horizontal face up has a small view factor, so vertical is worse);\n- the dust figure off by three orders of magnitude, with an unsourced density, deleted;\n- five fabricated strawman views removed;\n- a new section conceding the growth objection, where 1415 years becomes about 88 at 5% per year, framed as the objection and not as the author's estimate;\n- the narrowed thesis.\nThe answer adds no apology, promise, or invented claims."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The note is about 230 characters, near the soft ~200 target. It tells readers of the old version concisely what changed and fits its purpose at the head of the essay."
+  },
+  "answer": "修订说明：三处误引已换成核实过的来源。组件出货量改用 InfoLink 2025 年排名中十二家供应商合计的 536 GW。另有三家未上榜，这并非全球总量，算出的年数是上限。旧版把散热算反了。散热面水平朝上时对地视角因子很小，竖放才更不利。尘埃撞击能量差了三个数量级，尘埃密度也缺乏可靠出处，已删去该估算。还删去了五处我凭空归给原作者的观点，另加一节回应对方最有力的反驳。用固定目标除以当前产量忽略了产能增长。若产能年增5%，1415年就缩短为约88年。结论因此收窄为“这条路径尚未被论证”。\n"
+}

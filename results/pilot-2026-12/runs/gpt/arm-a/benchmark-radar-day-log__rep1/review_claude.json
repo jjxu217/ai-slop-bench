@@ -1,0 +1,55 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "benchmark-radar-day-log",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Literal count of 不是…而是 / 不是…是 frames: 0. I found no contextual equivalents either. One contrast, 本来想回到刚才的搜索结果，却直接回到了上一个网站, describes the bug's real behavior against what the user expected. The task supports it. No aphoristic reframing appears.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The answer contains no announcements of importance or interpretation, such as 值得一提 or 关键在于. Each sentence states a change or a behavior directly.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The answer has no defensive chains of restrictions and denials and no sweeping reassurance. The negations are design constraints with reasons, like the control fragment: the line stays flat until a record is broken, and diagonals would imply intermediate scores. Those are task-supported.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "Each change appears once, and each restatement adds new information. 排名在这个页面上排第六 gives the count after a list that had no number. 现在点开某一项再按返回 gives the concrete result after the listener sentence. The eight-versus-six split appears once, with one example from each group. The fixed behavior is never restated in general terms.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer makes no claims of 质的提升, user respect, or honest-visualization philosophy. The benefits are concrete and supported: 读完这五行就够了, and back now returns to the search results.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends on a concrete explanation of why the line is omitted for third-party rows: there is no comparable metric, so a record break cannot be determined. It has no maxim or ornamental kicker.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The answer has no self-answered questions, faux-insight setups, colon reveals, or dramatic fragments. The bug scenario is told plainly as an example.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a complete Chinese dev-log entry covering all three changes as requested."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts are present: the leaderboard was sixth behind the five listed elements, including the 480px chart; five summary rows, then the 80-row table; filtering, expand-all, and default-collapsed are kept; old links work; overwriting history caused back to leave the site; eight kinds add history and six overwrite, with the examples; the listener re-renders on back and forward; a cost frontier was requested but the data has no cost, so the axis would be fabricated (编); the stepwise line has flat segments and vertical jumps only on a real record break, with no diagonals; the line is omitted for third-party scores because they lack a comparable metric. Two added explanations follow from the supplied facts: typing keeps overwriting so back does not undo characters one by one, and what the frontier would show. Neither invents metrics, feedback, or plans."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The tone is plain and concrete for project followers. The length is about 700 to 800 characters, inside the 600 to 1000 range."
+  },
+  "answer": "今天把排行榜从第六块挪到了页面最前面\n\n以前打开排行榜，得先读过方法说明，划过证据条和发现面板，经过搜索框，再往下滚过一张 480 像素高的图，才能看到第一名。排名在这个页面上排第六。\n\n今天把顺序调了过来。打开页面，最先看到的是五行排名摘要，紧接着就是完整的 80 行表格。只想扫一眼前几名，读完这五行就够了。想看看自己关心的模型排在哪儿，接着往下看就行。表格里的详情仍然默认收起，可以一次展开全部，也可以照旧筛选。以前收藏的链接还能用。\n\n顺手修了一个很容易把人送出站的问题。比如你从别的网站点进排行榜，搜了一个模型，点开其中一项，看完按一下浏览器的返回键，本来想回到刚才的搜索结果，却直接回到了上一个网站。\n\n之前每次更新地址，页面都会覆盖浏览器历史记录里的当前这一条。地址栏一路在变，浏览器却只记得你在本站停过一站。\n\n现在把这些操作分成了两组。切换视图、点开某一项等八类操作会新增一条历史记录。在筛选框里打字等六类操作仍然覆盖当前记录，这样搜完一个模型，按返回时就不用把模型名一个字一个字地退回去。页面也加上了对历史记录变化的监听，按返回或前进时，都会根据回到的地址重新渲染。现在点开某一项再按返回，就能回到刚才的搜索结果，按前进又能看到那一项。\n\n图也重画了。有人想看一条成本与准确率的前沿线，好知道在给定的成本下，准确率最高能到多少。这份数据里，每个分数对应的成本都是空的。要画出这条线，整条成本轴都得靠编。\n\n这次画的是各个阶段截至当时的最好成绩。顺着模型的先后次序往右看，只要纪录还在，线就一直走平。直到后面有模型真的打破纪录，线才在那个位置竖直跳到新高度。要是把两次破纪录的点用斜线连起来，看上去就像中间那些成绩也曾经出现过。\n\n切到抓取来的第三方分数时，这条阶梯线也不画了。那些行连可供相互比较的度量都没有，光看数字大小，没法判断谁打破了谁的纪录。\n"
+}

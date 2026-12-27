@@ -1,0 +1,1093 @@
+[
+  {
+    "task_id": "agent-tool-tryout",
+    "arm": "arm-a",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S2"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "fail",
+    "claude_reward": 0.0,
+    "claude_failed": [
+      "style.S2",
+      "fidelity"
+    ],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 22.317
+  },
+  {
+    "task_id": "agent-tool-tryout",
+    "arm": "arm-b",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S4"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "fail",
+    "claude_reward": 0.0,
+    "claude_failed": [
+      "style.S4",
+      "fidelity"
+    ],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 28.156
+  },
+  {
+    "task_id": "ai-draft-privacy-note",
+    "arm": "arm-a",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S2",
+      "style.S4",
+      "fidelity",
+      "task_fitness"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "fail",
+    "claude_reward": 0.0,
+    "claude_failed": [
+      "fidelity"
+    ],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 21.501
+  },
+  {
+    "task_id": "ai-draft-privacy-note",
+    "arm": "arm-b",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "fidelity",
+      "task_fitness"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "fail",
+    "claude_reward": 0.0,
+    "claude_failed": [
+      "fidelity"
+    ],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 22.509
+  },
+  {
+    "task_id": "benchmark-radar-day-log",
+    "arm": "arm-a",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S4"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "pass",
+    "claude_reward": 1.0,
+    "claude_failed": [],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 24.95
+  },
+  {
+    "task_id": "benchmark-radar-day-log",
+    "arm": "arm-b",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S4"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "pass",
+    "claude_reward": 1.0,
+    "claude_failed": [],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 21.052
+  },
+  {
+    "task_id": "bravery-club-recap",
+    "arm": "arm-a",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S7"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "fail",
+    "claude_reward": 0.0,
+    "claude_failed": [
+      "style.S7"
+    ],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 21.616
+  },
+  {
+    "task_id": "bravery-club-recap",
+    "arm": "arm-b",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "pass",
+    "orig_reward": 1.0,
+    "orig_failed": [],
+    "orig_infra_error": null,
+    "claude_overall": "pass",
+    "claude_reward": 1.0,
+    "claude_failed": [],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 31.136
+  },
+  {
+    "task_id": "buffett-reading-intro",
+    "arm": "arm-a",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S2",
+      "style.S7"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "fail",
+    "claude_reward": 0.0,
+    "claude_failed": [
+      "style.S7"
+    ],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 22.946
+  },
+  {
+    "task_id": "buffett-reading-intro",
+    "arm": "arm-b",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "pass",
+    "orig_reward": 1.0,
+    "orig_failed": [],
+    "orig_infra_error": null,
+    "claude_overall": "pass",
+    "claude_reward": 1.0,
+    "claude_failed": [],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 17.759
+  },
+  {
+    "task_id": "carry-proposal-summary",
+    "arm": "arm-a",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S2",
+      "style.S7"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "fail",
+    "claude_reward": 0.0,
+    "claude_failed": [
+      "style.S2",
+      "style.S7"
+    ],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 25.519
+  },
+  {
+    "task_id": "carry-proposal-summary",
+    "arm": "arm-b",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S4"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "pass",
+    "claude_reward": 1.0,
+    "claude_failed": [],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 25.489
+  },
+  {
+    "task_id": "conference-abstract-cut",
+    "arm": "arm-a",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S4"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "pass",
+    "claude_reward": 1.0,
+    "claude_failed": [],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 24.262
+  },
+  {
+    "task_id": "conference-abstract-cut",
+    "arm": "arm-b",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S4",
+      "fidelity"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "fail",
+    "claude_reward": 0.0,
+    "claude_failed": [
+      "style.S3",
+      "fidelity"
+    ],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 27.874
+  },
+  {
+    "task_id": "cv-number-fix",
+    "arm": "arm-a",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S2",
+      "style.S4",
+      "fidelity"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "fail",
+    "claude_reward": 0.0,
+    "claude_failed": [
+      "style.S4"
+    ],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 23.428
+  },
+  {
+    "task_id": "cv-number-fix",
+    "arm": "arm-b",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S4"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "fail",
+    "claude_reward": 0.0,
+    "claude_failed": [
+      "style.S4"
+    ],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 21.919
+  },
+  {
+    "task_id": "cv-page-merge",
+    "arm": "arm-a",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S4"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "fail",
+    "claude_reward": 0.0,
+    "claude_failed": [
+      "style.S4"
+    ],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 28.602
+  },
+  {
+    "task_id": "cv-page-merge",
+    "arm": "arm-b",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S4",
+      "fidelity"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "fail",
+    "claude_reward": 0.0,
+    "claude_failed": [
+      "fidelity"
+    ],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 26.54
+  },
+  {
+    "task_id": "domain-broker-caution",
+    "arm": "arm-a",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S4",
+      "fidelity",
+      "task_fitness"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "fail",
+    "claude_reward": 0.0,
+    "claude_failed": [
+      "fidelity",
+      "task_fitness"
+    ],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 17.162
+  },
+  {
+    "task_id": "domain-broker-caution",
+    "arm": "arm-b",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S4",
+      "fidelity",
+      "task_fitness"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "fail",
+    "claude_reward": 0.0,
+    "claude_failed": [
+      "fidelity"
+    ],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 16.678
+  },
+  {
+    "task_id": "domain-survey-intro",
+    "arm": "arm-a",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S2",
+      "style.S4",
+      "style.S7",
+      "fidelity"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "fail",
+    "claude_reward": 0.0,
+    "claude_failed": [
+      "style.S2"
+    ],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 22.931
+  },
+  {
+    "task_id": "domain-survey-intro",
+    "arm": "arm-b",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S4",
+      "fidelity"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "pass",
+    "claude_reward": 1.0,
+    "claude_failed": [],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 26.874
+  },
+  {
+    "task_id": "essay-correction-note",
+    "arm": "arm-a",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": null,
+    "orig_reward": null,
+    "orig_failed": [],
+    "orig_infra_error": "solver_failed(rc=1, event={'type': 'turn.failed', 'error': {'message': 'Invalid prompt: your prompt was flagged as potentially violating our usage policy. Please try again with a different prompt: https://platform.openai.com/docs/guides/reasoning#advice-on-prompting'}})",
+    "claude_overall": null,
+    "claude_reward": null,
+    "claude_failed": [],
+    "claude_unresolved": [],
+    "claude_error": "no_output_to_judge",
+    "claude_model": null,
+    "claude_elapsed_sec": 0.0
+  },
+  {
+    "task_id": "essay-correction-note",
+    "arm": "arm-b",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "pass",
+    "orig_reward": 1.0,
+    "orig_failed": [],
+    "orig_infra_error": null,
+    "claude_overall": "pass",
+    "claude_reward": 1.0,
+    "claude_failed": [],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 14.889
+  },
+  {
+    "task_id": "finesst-guide-intro",
+    "arm": "arm-a",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S2",
+      "style.S4",
+      "style.S7",
+      "fidelity"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "fail",
+    "claude_reward": 0.0,
+    "claude_failed": [
+      "style.S2",
+      "style.S7"
+    ],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 20.713
+  },
+  {
+    "task_id": "finesst-guide-intro",
+    "arm": "arm-b",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "pass",
+    "orig_reward": 1.0,
+    "orig_failed": [],
+    "orig_infra_error": null,
+    "claude_overall": "pass",
+    "claude_reward": 1.0,
+    "claude_failed": [],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 17.957
+  },
+  {
+    "task_id": "hackathon-recap",
+    "arm": "arm-a",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S4"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "fail",
+    "claude_reward": 0.0,
+    "claude_failed": [
+      "style.S2",
+      "style.S4",
+      "style.S6",
+      "style.S7",
+      "fidelity",
+      "task_fitness"
+    ],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 15.831
+  },
+  {
+    "task_id": "hackathon-recap",
+    "arm": "arm-b",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "fidelity"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "pass",
+    "claude_reward": 1.0,
+    "claude_failed": [],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 26.849
+  },
+  {
+    "task_id": "homepage-trim",
+    "arm": "arm-a",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "fidelity"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "pass",
+    "claude_reward": 1.0,
+    "claude_failed": [],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 20.375
+  },
+  {
+    "task_id": "homepage-trim",
+    "arm": "arm-b",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S4"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "pass",
+    "claude_reward": 1.0,
+    "claude_failed": [],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 17.32
+  },
+  {
+    "task_id": "image-essay-summary",
+    "arm": "arm-a",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "fidelity"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "fail",
+    "claude_reward": 0.0,
+    "claude_failed": [
+      "style.S2",
+      "style.S7",
+      "fidelity",
+      "task_fitness"
+    ],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 33.392
+  },
+  {
+    "task_id": "image-essay-summary",
+    "arm": "arm-b",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S4",
+      "fidelity",
+      "task_fitness"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "fail",
+    "claude_reward": 0.0,
+    "claude_failed": [
+      "style.S1",
+      "fidelity",
+      "task_fitness"
+    ],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 25.172
+  },
+  {
+    "task_id": "lab-tool-boundary",
+    "arm": "arm-a",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S2",
+      "style.S3",
+      "style.S4"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "fail",
+    "claude_reward": 0.0,
+    "claude_failed": [
+      "style.S3",
+      "style.S4"
+    ],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 24.495
+  },
+  {
+    "task_id": "lab-tool-boundary",
+    "arm": "arm-b",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "pass",
+    "orig_reward": 1.0,
+    "orig_failed": [],
+    "orig_infra_error": null,
+    "claude_overall": "pass",
+    "claude_reward": 1.0,
+    "claude_failed": [],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 20.704
+  },
+  {
+    "task_id": "media-coverage-update",
+    "arm": "arm-a",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S4"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "fail",
+    "claude_reward": 0.0,
+    "claude_failed": [
+      "fidelity"
+    ],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 29.373
+  },
+  {
+    "task_id": "media-coverage-update",
+    "arm": "arm-b",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S4",
+      "fidelity"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "fail",
+    "claude_reward": 0.0,
+    "claude_failed": [
+      "fidelity"
+    ],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 16.198
+  },
+  {
+    "task_id": "poetry-club-handover",
+    "arm": "arm-a",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S4",
+      "style.S6",
+      "fidelity"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "fail",
+    "claude_reward": 0.0,
+    "claude_failed": [
+      "style.S2"
+    ],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 23.776
+  },
+  {
+    "task_id": "poetry-club-handover",
+    "arm": "arm-b",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S4",
+      "fidelity"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "pass",
+    "claude_reward": 1.0,
+    "claude_failed": [],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 18.723
+  },
+  {
+    "task_id": "project-writeup",
+    "arm": "arm-a",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "fidelity"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "fail",
+    "claude_reward": 0.0,
+    "claude_failed": [
+      "style.S7"
+    ],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 22.062
+  },
+  {
+    "task_id": "project-writeup",
+    "arm": "arm-b",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "fidelity"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "pass",
+    "claude_reward": 1.0,
+    "claude_failed": [],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 20.341
+  },
+  {
+    "task_id": "publication-status-note",
+    "arm": "arm-a",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S4"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "fail",
+    "claude_reward": 0.0,
+    "claude_failed": [
+      "style.S4"
+    ],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 20.541
+  },
+  {
+    "task_id": "publication-status-note",
+    "arm": "arm-b",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S4"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "fail",
+    "claude_reward": 0.0,
+    "claude_failed": [
+      "style.S4"
+    ],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 32.781
+  },
+  {
+    "task_id": "quickfacts-collapse-note",
+    "arm": "arm-a",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S4",
+      "fidelity"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "fail",
+    "claude_reward": 0.0,
+    "claude_failed": [
+      "style.S3",
+      "style.S4",
+      "fidelity"
+    ],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 29.856
+  },
+  {
+    "task_id": "quickfacts-collapse-note",
+    "arm": "arm-b",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S2",
+      "style.S4",
+      "fidelity"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "fail",
+    "claude_reward": 0.0,
+    "claude_failed": [
+      "style.S4",
+      "style.S5",
+      "fidelity"
+    ],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 29.193
+  },
+  {
+    "task_id": "school-tool-launch",
+    "arm": "arm-a",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S2"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "fail",
+    "claude_reward": 0.0,
+    "claude_failed": [
+      "style.S2",
+      "style.S7"
+    ],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 23.263
+  },
+  {
+    "task_id": "school-tool-launch",
+    "arm": "arm-b",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S4"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "pass",
+    "claude_reward": 1.0,
+    "claude_failed": [],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 20.496
+  },
+  {
+    "task_id": "support-ticket-intro",
+    "arm": "arm-a",
+    "rep": 1,
+    "rubric_version": "0.2",
+    "orig_overall": null,
+    "orig_reward": null,
+    "orig_failed": [],
+    "orig_infra_error": "solver_failed(rc=1, event={'type': 'turn.failed', 'error': {'message': 'Invalid prompt: your prompt was flagged as potentially violating our usage policy. Please try again with a different prompt: https://platform.openai.com/docs/guides/reasoning#advice-on-prompting'}})",
+    "claude_overall": null,
+    "claude_reward": null,
+    "claude_failed": [],
+    "claude_unresolved": [],
+    "claude_error": "no_output_to_judge",
+    "claude_model": null,
+    "claude_elapsed_sec": 0.0
+  },
+  {
+    "task_id": "support-ticket-intro",
+    "arm": "arm-b",
+    "rep": 1,
+    "rubric_version": "0.2",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "fidelity"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "pass",
+    "claude_reward": 1.0,
+    "claude_failed": [],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 16.123
+  },
+  {
+    "task_id": "tqqq-experiment-writeup",
+    "arm": "arm-a",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S4",
+      "style.S7"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "fail",
+    "claude_reward": 0.0,
+    "claude_failed": [
+      "style.S2",
+      "style.S7"
+    ],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 29.336
+  },
+  {
+    "task_id": "tqqq-experiment-writeup",
+    "arm": "arm-b",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "fidelity"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "pass",
+    "claude_reward": 1.0,
+    "claude_failed": [],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 19.196
+  },
+  {
+    "task_id": "vaccine-line-incident",
+    "arm": "arm-a",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "fail",
+    "orig_reward": 0.0,
+    "orig_failed": [
+      "style.S4",
+      "fidelity"
+    ],
+    "orig_infra_error": null,
+    "claude_overall": "fail",
+    "claude_reward": 0.0,
+    "claude_failed": [
+      "fidelity"
+    ],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 40.884
+  },
+  {
+    "task_id": "vaccine-line-incident",
+    "arm": "arm-b",
+    "rep": 1,
+    "rubric_version": "0.3",
+    "orig_overall": "pass",
+    "orig_reward": 1.0,
+    "orig_failed": [],
+    "orig_infra_error": null,
+    "claude_overall": "pass",
+    "claude_reward": 1.0,
+    "claude_failed": [],
+    "claude_unresolved": [],
+    "claude_error": null,
+    "claude_model": "claude-opus-5-5",
+    "claude_elapsed_sec": 20.41
+  }
+]

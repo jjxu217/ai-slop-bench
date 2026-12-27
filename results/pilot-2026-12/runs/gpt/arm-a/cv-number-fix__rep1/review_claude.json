@@ -1,0 +1,69 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "cv-number-fix",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "The answer has 0 literal 不是…而是 frames. It has one contextual contrast, 不能算成我个人获得的星. The task supports that contrast, because the rubric's legitimate control requires separating the repositories' total stars from personal contribution. The answer contains no other formulaic reframing.",
+      "evidence": [
+        {
+          "quote": "星是大家给这些仓库点的，不能算成我个人获得的星。",
+          "reason": "This is a task-supported scope boundary, not a gratuitous opposing frame."
+        }
+      ]
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The answer never announces importance or emphasis. 我分开说一下 and 先说一个 are ordinary signposts in a spoken meeting update, and each one introduces concrete content right away.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The 虽然…但 sentence about the plus signs explains why the inconsistent lower bounds still confuse readers. It is a single causal explanation, not a chain of restrictions and denials or a sweeping reassurance. The star-count boundary is required.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The answer repeats propositions without adding information. It says three times that the fix covered the whole site. Elsewhere it restates that the old list had only two entries, which adds nothing.",
+      "evidence": [
+        {
+          "quote": "网站上凡是提到诗社人数的地方，我都统一写成了 1,300+。这次改的是全站，简历页以外的几处写法也都一起改了。",
+          "reason": "'Every mention on the site', 'the whole site', and 'places outside the CV page too' state the same scope three times."
+        },
+        {
+          "quote": "以前简历页上只列了两条，都是我手动写在页面里的。那份列表已经过期了，光看简历页，读者只能看到这两条。",
+          "reason": "The fact that only two entries were listed is restated with no new information."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer makes no claim about rigor, credibility, or institutional virtue. The closing remark about the two numbers is a modest description of what each number shows, and it stays concrete.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends with a plain description of what the two OSS numbers convey. It has no maxim, metaphor, or moral at the end.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The answer has no self-answered question, faux-insight setup, or dramatic reveal. The explanations come directly.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable meeting update that addresses the request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "Every required fact survives: the 1,197+ and 1,096+ figures, the third version, and the authoritative 1,300+ applied site-wide. The section merges, the switch to an auto-rendered publication list, and the reviewer-record update are present. So are 100K+ stars and 10K+ contributions in the past year. The answer keeps the self-attribution (三个版本都是我自己在不同时间写上去的). It keeps the stars as the repositories' total, not a personal count. It invents no audit, policy, or reader who noticed."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer reads as a spoken group-meeting update. Its length is roughly within the 600 to 1000 character range, and the register fits the audience."
+  },
+  "answer": "这周我整理了一下个人网站，先说一个我自己写出三个版本的数字。我参加了一个诗社，在网站上介绍这段经历时，我有一处写的是 1,197+，另一处写的是 1,096+，别的地方还有第三种写法。说的都是同一个诗社有多少成员。三个版本都是我自己在不同时间写上去的。\n\n这次整理简历页，把几处介绍放在一起看，我才发现它们对不上。虽然 1,197 和 1,096 后面都带了个加号，表示人数超过了多少，但同一段经历在一个网站上给出三种说法，读的人很难知道该以哪一处为准。我去核对了权威来源，确认诗社现在有 1,300 多名成员。网站上凡是提到诗社人数的地方，我都统一写成了 1,300+。这次改的是全站，简历页以外的几处写法也都一起改了。\n\n简历页上还有几处重复。原来往下翻，前面已经看过「工作经历」，后面又会碰到同名的小节。「教育」和「技能」也有这个问题。这次我把同一类的内容合到了一起，现在「工作经历」「教育」「技能」各有一个小节。想看哪一类经历，在对应的小节里就能看完。\n\n发表列表这次也换了个做法。以前简历页上只列了两条，都是我手动写在页面里的。那份列表已经过期了，光看简历页，读者只能看到这两条。现在我把这部分改成了自动渲染，直接在简历页上展示完整的发表列表。审稿记录我也一起更新了。\n\n最后，主页上加了一条介绍我参与开源项目的情况。这里有两个数字，我分开说一下。一个是 10 万多颗星，指的是把我参与过的开源仓库各自收到的星加起来，总数超过了 10 万。星是大家给这些仓库点的，不能算成我个人获得的星。另一个是 1 万多次，说的是我个人的贡献次数，统计的是过去一年。这两个数字放在一起，一个能让大家了解我参与的项目受到多少关注，另一个能看出我过去一年参与开源活动的频率。\n"
+}

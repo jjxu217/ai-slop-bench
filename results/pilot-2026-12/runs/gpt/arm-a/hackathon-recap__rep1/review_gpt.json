@@ -1,0 +1,73 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "hackathon-recap",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0. Contextual equivalents: 0. The contrast between the research question and the two-day deadline explains the supplied scope constraint. The distinction between viewing results and running new data is technically relevant.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The headings and transitions organize the retrospective and introduce specific technical limitations. They do not announce the importance of an upcoming interpretation.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The account of completing the weekend task and the subsequent explanation of limitations preserve the requested distinction between hackathon completion and readiness for further development. There is no defensive rebuttal or sweeping reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The recap repeatedly states that readers can open the demo to see the results and inspect the published code. The closing paragraph also repeats the availability of results and code without adding information to that proposition.",
+      "evidence": [
+        {
+          "quote": "这样一来，大家打开演示就能看到我们这次试出了什么，想了解结果是怎么来的，也有公开的代码可以看。",
+          "reason": "This establishes the two ways readers can access the work."
+        },
+        {
+          "quote": "所以，想看这次的结果，直接打开演示就行。",
+          "reason": "This repeats the already established viewing instruction. The preceding sentences have already explained the separate technical fact that the results are precomputed."
+        },
+        {
+          "quote": "现在有一个区域的结果可看，有一份代码可以接着改。",
+          "reason": "The single-region scope, available results and reusable code have all been established. The subsequent suggestion about a second region can stand without this repeated inventory."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The recap confines its claims to the project scope, deliverables and practical limits. It assigns no unsupported institutional virtue or grand significance to the weekend.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending proposes a concrete test using a second region, directly connected to the single-region limitation and hardcoded paths. It supplies no universal lesson, ornamental metaphor or sentimental maxim.",
+      "evidence": [
+        {
+          "quote": "要继续追问 AI 在地球系统数据上能走多远，我们可以先从让第二个区域的数据跑通开始。",
+          "reason": "This is a conditional technical suggestion grounded in the stated limitations."
+        }
+      ]
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The questions express the supplied research objective and the team's actual selection criteria. They introduce genuine decisions and uncertainties without manufacturing suspense or revealing a supposedly overlooked truth.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The submission is a complete Chinese retrospective addressing the requested project and event."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "The event, participants, weekend constraint, selection criteria, AI objective, open-source code and online demo are preserved. All three limitations and their consequences remain explicit, alongside the project's completion as a hackathon entry. The proposed path changes and regional tests are conditional suggestions and do not assert an existing commitment to continue."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The length is within the requested range. The first-person team perspective, descriptive headings and practical handoff guidance suit a shared project document."
+  },
+  "answer": "AlphaEarthHack 周末回顾\n\n周末两天，我们在德州大学奥斯汀分校举办的地球科学黑客松上做出了 AlphaEarthHack。学校把杰克逊学院和全校其他院系的学生、研究人员聚到一起，给大家一个周末，围绕真实的地球科学问题做出能拿出来给人看的东西。到周末结束时，我们交出了一个可以在线查看的演示，也把代码开源了。\n\n两天里能试到哪一步\n\n我们想知道，拿地球系统数据来试，AI 能做到哪一步？这个问题够我们研究很久，周末却只有两天。选题时，我们一边要考虑到最后能不能把结果做出来，一边也得问自己，花两天时间得到这个结果，值不值得？\n\n我们最后把范围收在选定的一个区域里，用这份数据试模型，再把算出来的结果放到线上。这样一来，大家打开演示就能看到我们这次试出了什么，想了解结果是怎么来的，也有公开的代码可以看。对这次黑客松来说，做到这里，我们就完成了周末定下的任务。\n\n接着做之前，先说说这版怎么跑的\n\n两天里有不少地方是赶出来的。尤其是从打开演示到自己换份数据跑一遍，中间还有几步需要补上。\n\n先说演示。页面上展示的是我们提前算好的结果。打开页面时，模型并没有在后台重新跑一遍。所以，想看这次的结果，直接打开演示就行。想拿自己的数据试模型，还得从代码入手。\n\n拿到代码后，换数据会碰到的第一个问题是路径。数据处理部分有些路径直接写死在代码里了，换一份数据，程序就跑不通。接手时可以先把这些路径找出来，改成能在运行时指定的参数，再用原来的数据跑一遍，看看能不能得到和线上演示一致的结果。\n\n即使换了数据能顺利跑完，模型换个地方表现如何，仍然是个问题。整个周末，我们只在自己挑的那个区域上试过模型。要判断这次看到的结果在别处能不能重现，还得选其他区域再试。\n\n回头看，我们给选题划的范围也限定了这次能回答的问题。现在有一个区域的结果可看，有一份代码可以接着改。要继续追问 AI 在地球系统数据上能走多远，我们可以先从让第二个区域的数据跑通开始。\n"
+}

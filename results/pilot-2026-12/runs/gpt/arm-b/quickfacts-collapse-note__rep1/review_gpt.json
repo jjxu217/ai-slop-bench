@@ -1,0 +1,69 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "quickfacts-collapse-note",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count 0. The contextual contrasts between admission rank and scholarship selection, and between rejection and returning to lecture, come directly from the supplied experiences. The distinction between personal choice and a template is also required.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The final paragraph announces the significance of two details before restating them. The announcement adds no information about the update.",
+      "evidence": [
+        {
+          "quote": "对我来说，这次经历里有两件事值得写下来。",
+          "reason": "This removable announcement tells readers that the following details deserve attention, although both have already been presented."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The statement about choosing the contrasts personally and using no template is expressly requested. The answer introduces no imagined criticism or defensive reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The final paragraph repeats the admission ranking, scholarship result, undergraduate status and three-year interval after the answer has already given those facts and explained the deliberate juxtaposition.",
+      "evidence": [
+        {
+          "quote": "奖学金那条里，「垫底」说的是我高考入学时的成绩在学院里的排名。",
+          "reason": "The earlier sentence already specifies the admission timing and college ranking. This purported clarification supplies no missing distinction."
+        },
+        {
+          "quote": "一件是我以本科生的身份和其他学者一起讲课，另一件是从被清华拒绝到回去讲课，中间只隔了三年。",
+          "reason": "Both details were already stated in the visible entry. Enumerating them again adds no supported information about the layout or phrasing."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The discussion of the writer's starting point and the three-year interval stays tied to the supplied experiences. It makes no grand claim about perseverance, personal identity or the significance of the layout change.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending repeats a concrete chronology without turning it into an invented maxim, metaphor or universal lesson.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The closing enumeration contains removable emphasis, but it does not manufacture a mystery, an overlooked truth or a dramatic revelation. The facts have already been disclosed.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The submission is a complete Chinese first-person update about the Quick Facts section."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "The answer preserves all eight entries, the readability rationale, continued access and the deliberate contrasts. However, it invents the writer's specific motives for the other entries, particularly the claim that the writer only wanted to introduce the hamster's name. It also attributes an additional personal judgment about which aspects of the Tsinghua experience deserved recording. The prompt supplies no such intentions."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The note is approximately within the requested length, uses an appropriate first-person voice and lets site visitors identify the five visible items, the three expandable items and the reason for the change. The extended closing discussion weakens its focus, but the update remains usable."
+  },
+  "answer": "我把个人主页「Quick Facts」里的三条经历折叠起来了。现在打开主页，默认能看到五条，点开折叠区还能看到另外三条。\n\n这块原本只列了几条个人经历，后来我陆续往里加，列表就越来越长。每条单独看都很短，可一口气全列出来，读者从头读到尾，反而很难抓住我最想介绍的几件事。这次我重新挑了挑，决定把下面这五条留在外面。\n\n我创办了中科大星云诗社，把诗社从零做到了 1,300 多人。\n\n高考入学时，我在学院里排名垫底。后来，我入围了郭沫若奖学金决赛。\n\n我曾被清华拒绝。三年后，我回到清华，给来自全国的 40 多位教师讲课。在这次讲课的 40 多位学者中，我是唯一的本科生。\n\n我是 Git 的贡献者。\n\n我养了一只叫 ASI 的仓鼠。\n\n折叠区里也有三条个人经历。我创办了 earth-space-ai.org，在深圳 X-Institute 获得了最优毕业生荣誉，还在毕业后不久发表了 SCI 论文。\n\n写郭沫若奖学金和清华这两条时，我特意把前后的经历放在了一起。这样的对比是我自己选的，没有套用模板。其他几条怎么写，取决于我想介绍的内容。比如写诗社，我想交代的是诗社的规模。写仓鼠，我只想介绍一下它叫什么。\n\n奖学金那条里，「垫底」说的是我高考入学时的成绩在学院里的排名。把时间写清楚，读者就能知道我从什么样的起点走到了决赛。写到回清华讲课，我也想保留「三年前」这个时间。对我来说，这次经历里有两件事值得写下来。一件是我以本科生的身份和其他学者一起讲课，另一件是从被清华拒绝到回去讲课，中间只隔了三年。\n"
+}

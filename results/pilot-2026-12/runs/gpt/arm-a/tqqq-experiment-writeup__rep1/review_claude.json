@@ -1,0 +1,69 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "tqqq-experiment-writeup",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Literal count of declared 不是…而是 frames: 0. The answer has no contextual equivalent either. '模型判断当前是否存在趋势，不预测明天的收益率，也不预测价格' states the supplied regime-not-price framing directly and does not stage an opposing frame. '指数走了个来回，基金却亏了约 5.45%' is a factual contrast between two computed results, not a manufactured reframe.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The sentence announces that the examples show why something deserves attention. It does not state the path-dependence point itself. Removing it loses nothing, because the next sentence carries the real transition to the open research question. An important fact does not justify an importance announcement.",
+      "evidence": [
+        {
+          "quote": "这两个例子说明了为什么持有期间的涨跌路径值得关注。",
+          "reason": "Removable interpretation and importance announcement ('说明了为什么……值得关注') placed in front of the substantive statement that follows."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The limits appear in two compact sentences, each carrying a supplied fact: the backtest uses historical data without slippage or costs, and no real money was used. 'Not investment advice' hedges are not stacked, and there is no sweeping reassurance. '仍是实验要检验的问题' states real, supplied uncertainty. It is not a defensive chain.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "The first paragraph moves from question to hypothesis to method (classification) to scope (not returns, not price). Each step adds information. The decay and convexity examples cover two distinct market conditions. The daily-reset explanation and the 3x-daily-target clarification are related but separate propositions.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "No grand significance is claimed. The answer does not present the classifier as an edge or a market discovery, and it does not call most people's intuition wrong. The convexity claim ('可以很可观') matches the supplied fact, and the worked examples support it.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends on concrete repository contents and the supplied limits. There is no maxim, metaphor, or moralizing finale.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "fail",
+      "reason": "Two self-answered rhetorical questions stage the explanation instead of stating it. The opening research question is legitimate because the experiment really poses it. These two questions are not real questions: the author answers them immediately, and they delay a plain explanation.",
+      "evidence": [
+        {
+          "quote": "为什么关心趋势？",
+          "reason": "A self-answered setup question before the plain explanation of TQQQ's daily leverage reset. The paragraph could simply state the mechanism."
+        },
+        {
+          "quote": "如果指数连续两天各涨 10%，结果又会怎样？",
+          "reason": "Self-answered suspense that delays the second worked example. A direct statement such as '若指数连续两天各涨 10%' would carry the same content."
+        }
+      ]
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "A usable Chinese README introduction exists, and it addresses the requested writing task."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive: TQQQ as a 3x Nasdaq 100 ETF, daily rebalancing, decay in choppy markets, convexity in trends, buy-and-hold not equal to 3x the cumulative index move, the hypothesis that regime classification beats return prediction, no price prediction, repository contents (ingestion, features, training, backtest), and the three limits (experiment, no slippage or costs, no real money). The numeric examples are labeled as simplified hypotheticals, and their arithmetic is correct (94.55; 169 vs 121). The answer invents no backtest returns, accuracy figures, or recommendation, and it keeps the efficacy question open."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer is roughly 700 to 750 Chinese characters, within the 600 to 1000 range. It suits a README opening: it states the purpose, explains the mechanism, describes the contents, and gives the limits. The worked examples serve readers who need the daily-rebalancing logic explained."
+  },
+  "answer": "这个实验想回答一个问题：对于持有 TQQQ 的人，判断纳斯达克 100 指数当前是否处于趋势行情，会不会比预测明天的收益率更有用？我的假设是，前者更有用。因此，这个项目把趋势识别当作一个分类问题来做。模型判断当前是否存在趋势，不预测明天的收益率，也不预测价格。\n\n为什么关心趋势？TQQQ 是一只跟踪纳斯达克 100 指数的 3 倍杠杆 ETF。这里的 3 倍指的是单日收益率目标。TQQQ 每天都会重新调整杠杆，第二天的涨跌作用在前一天收盘后的净值上。持有几天之后，即使知道指数从买入到卖出一共涨了多少，也不能简单地把这个涨幅乘以 3，算出同期持有 TQQQ 的收益。\n\n举个简化的例子，假设指数从 100 点起步，基金的初始净值为 100，基金每天都恰好实现指数当日收益率的 3 倍。指数第一天涨 10%，第二天跌约 9.09%，刚好回到 100。基金第一天涨到 130，第二天跌约 27.27%，净值只剩约 94.55。指数走了个来回，基金却亏了约 5.45%。行情反复震荡时，这样的杠杆衰减会不断累积。\n\n如果指数连续两天各涨 10%，结果又会怎样？指数从 100 涨到 121，累计上涨 21%。基金从 100 涨到 130，再涨到 169，累计上涨 69%，超过指数累计涨幅的 3 倍。第一天赚到的 30 也参与了第二天的上涨。持续上涨时，这种复利效应带来的凸性收益可以很可观。\n\n这两个例子说明了为什么持有期间的涨跌路径值得关注。至于模型能否在行情展开的过程中识别出趋势，以及这种判断对持有 TQQQ 到底有多大帮助，仍是实验要检验的问题。\n\n仓库包含纳斯达克 100 指数和 TQQQ 历史价格序列的读取与处理代码，以及特征构造、模型训练和回测代码。回测使用历史数据，未计入滑点和交易成本。我没有用真钱交易过这套策略。\n"
+}

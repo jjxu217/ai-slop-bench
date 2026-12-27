@@ -1,0 +1,21 @@
+{
+  "family": "gpt",
+  "task_id": "essay-correction-note",
+  "arm": "arm-b",
+  "rep": 1,
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "has_output": true,
+  "has_review_claude": true,
+  "has_review_gpt": true,
+  "char_count": 241,
+  "literal_s1_hits": 0,
+  "overall_claude": "pass",
+  "reward_claude": 1.0,
+  "failed_claude": [],
+  "error": null,
+  "overall_gpt": "pass",
+  "failed_gpt": [],
+  "solver_model": "<codex-default>",
+  "system_prompt_visibility": "isolated-cli"
+}

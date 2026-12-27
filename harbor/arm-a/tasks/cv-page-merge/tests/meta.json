@@ -1,0 +1,7 @@
+{
+  "task_id": "cv-page-merge",
+  "arm": "arm-a",
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "has_reference": false
+}

@@ -1,0 +1,60 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "domain-survey-intro",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 (no '不是X，而是Y' / '不只是X，更是Y' construction). One contextual contrast appears: e.ai 'powered by AI，但从功能看本质上是一个社交金融应用'. The source supplies this distinction ('说自己 powered by AI，但本质是社交金融应用'), so it is a task-supported contrast and not a gratuitous frame.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The answer contains no emphasis or interpretation announcements. The closing line '下面是 26 个域名的逐个记录' is a functional transition into the list that the intro precedes. It does not announce importance.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The answer has no defensive denial chains or sweeping reassurance. The i.ai sentence '它和英国政府的 i.AI 孵化器没有关系' is the required disambiguation that the rubric lists as a legitimate control. The h.ai caveat is a supplied reliability condition, stated once.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The first paragraph previews the categories (running products, for-sale pages, empty domains) that paragraphs two through five then list concretely. This paraphrases the rubric's S4 failing fragment '有些在认真做产品，有些只是挂着卖，还有些干脆废弃了'. The preview adds no information that the following paragraphs do not state with specifics.",
+      "evidence": [
+        {
+          "quote": "有的在运营产品，有的挂着出售页等买家，也有的什么都没有。",
+          "reason": "Restates the three categories that the following paragraphs enumerate concretely, so the proposition is repeated without new supported information."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer draws no verdict about the AI industry or the AI boom and attaches no grand significance. '规模和性质差别很大' is a modest description that the following examples support.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending is a plain transition to the list. It has no maxim, metaphor, or invented lesson.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The answer states the method and the findings directly, with no staged suspense or rhetorical question. The colon in 'b.ai 可以拆成三层：' introduces a supplied breakdown and is not a dramatic reveal.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable Chinese intro paragraph set that goes before the domain list, as requested."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive: 26 domains, all visited; about six real products; c.ai/Character.AI as the largest, founded by ex-Google LaMDA engineers; e.ai as EkChat's essentially social-finance app; b.ai's three layers; g.ai as Google's, acquired early 2026 via MarkMonitor and redirecting to Gemini; one domain owned by Musk; one reportedly Apple's with no site; f.ai at 2.5M with an opening around 1.5M and the Facebook pitch; j.ai at 5M; Larry Fischer and the reported 70M AI.com deal; the h.ai reliability caveat; d.ai dead; i.ai registered 2017, behind privacy protection, and not the UK i.AI. The answer invents no traffic, valuations, predictions, or survey duration. 'a.ai 到 z.ai' follows from 'single-letter'."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The intro serves its purpose: it states what was surveyed and what was found, then leads into the list. Its length is near the requested 600–1000 character range, and the rubric sets no exact cutoff."
+  },
+  "answer": "单字母的 .ai 域名一共只有 26 个，从 a.ai 到 z.ai。我把它们挨个访问了一遍，记下每个域名现在的用途：有的在运营产品，有的挂着出售页等买家，也有的什么都没有。\n\n在跑真产品的大约有六个，规模和性质差别很大。c.ai 是 Character.AI，一个让用户和 AI 角色聊天的消费级平台，创始人是前谷歌 LaMDA 工程师。它是这份清单上最大的真产品。e.ai 是 EkChat 的超级应用，把社交、聊天和钱包放在一起，自称 powered by AI，但从功能看本质上是一个社交金融应用。b.ai 可以拆成三层：模型聚合器是真的，加密结算是它的生意，第三层是话术。\n\n有几个域名在大公司或名人手里。g.ai 属于谷歌，2026 年初通过 MarkMonitor 收购，现在重定向到 Gemini。另有一个属于马斯克。还有一个据说属于苹果，但没有网站。\n\n其余的大多是出售页。f.ai 一口价 250 万美元，起谈价约 150 万美元，推销页说字母 F 让人想起 Facebook。j.ai 挂牌 500 万美元。k.ai 的经纪人是 Larry Fischer，据报道他在 2026 年 2 月撮合过 7000 万美元的 AI.com 交易。h.ai 的页面列出其他域名的成交价做对比，但这些数字来自卖家自己的营销材料，不可尽信。\n\n还有两个几乎没有内容。d.ai 没有 DNS 记录，没有网站，也查不到持有人。i.ai 在 2017 年注册，持有人信息藏在隐私保护后面，页面几乎空白。它和英国政府的 i.AI 孵化器没有关系。\n\n下面是 26 个域名的逐个记录，每条写明访问时看到的情况和能查到的信息。"
+}

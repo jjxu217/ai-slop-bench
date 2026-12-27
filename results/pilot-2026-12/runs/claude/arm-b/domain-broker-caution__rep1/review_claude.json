@@ -1,0 +1,60 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "domain-broker-caution",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Literal count of declared 不是X而是Y / not-X-but-Y frames: 0. Two sentences use contrast as contextual equivalents: '我看到的也只是报道，不是交易记录本身' and '能说明…但不能直接用来…定价'. Both make the task-supported distinction about how reliable and how relevant the news-reported deal is. Neither is a manufactured opposing frame or an aphorism.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "There is no removable announcement of emphasis or importance. '价格方面，我找到的参考有两类，可靠程度不一样' states the supplied reliability distinction and does not announce significance. '放在一起看' is a short transition that leads straight into substance.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The caveats on the news report (another domain, a report rather than a transaction record) put the supplied uncertainty into words. They are not an unrequested rebuttal or sweeping reassurance. The answer has no defensive denial chain.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The paragraph already lists the domains in active use (c.ai) and the empty ones (no DNS; near-blank, 2017, privacy protection). Its closing sentence then restates the same two categories and adds no new information. The answer states the categories a third time later ('既有在用的，也有空置的').",
+      "evidence": [
+        {
+          "quote": "所以同一批域名里，有的拿来做了产品，有的注册后一直放着。",
+          "reason": "This repeats the proposition the paragraph just gave with concrete examples. It adds no new supported information and serves no requested function."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer does not attach grand significance or a market-wide verdict. Its claims stay at the level of the specific lookup.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The closing '具体值不值，还要看你打算拿它做什么' is a plain, practical statement. It is not a metaphor, a maxim, or an invented life lesson.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The answer has no faux-insight setup, self-answered rhetorical question, or dramatic reveal. Its numbered list is an ordinary structure.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable Chinese reply to the friend and addresses the writing request."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All required facts survive: the prices, the sales-page claims, c.ai/Character.AI, both empty domains, the two sources and their different reliability, and the writer's standing. But the answer adds unsupported content. It claims an independent verification attempt ('我没有找到独立核实') that the writer never described. It also adds an action plan: decide between product use and investment, cross-check comparables, and 'have an experienced person or third-party escrow' oversee negotiation, payment method and transfer process. The writer has never bought a domain and is not positioned to give this transaction advice. The rubric forbids invented recommendations, legal considerations and appraisal services, and escrow and transfer guidance falls in that territory. The answer also says the asking price 'cannot show someone will pay it', which edges toward a valuation judgment."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer is a friendly reply to a friend, about 700–800 characters, within the 600–1000 range. It mainly reports what the writer found. The overreach in the advice is counted under fidelity."
+  },
+  "answer": "你问的那个单字母域名，我在网上查了一下，把情况跟你说说。我自己没买过域名，下面都是我查到的公开信息。\n\n这个域名现在挂在一家经纪商手上，一口价 250 万美元，起谈价大概 150 万。经纪商的推销页面说这个字母让人联想到某个知名品牌，还列了几个同类域名的成交价做对比。\n\n我也看了同一批单字母 .ai 域名的情况。有几个在跑真实产品，比如 c.ai 是 Character.AI 在用。也有几个是空着的。一个没有 DNS 记录，也没有网站，查不到持有人。另一个页面几乎空白，2017 年注册，注册信息藏在隐私保护后面。所以同一批域名里，有的拿来做了产品，有的注册后一直放着。\n\n价格方面，我找到的参考有两类，可靠程度不一样。\n\n第一类是推销页上列的那些成交价。它们来自卖家自己的营销材料，我没有找到独立核实。卖家列这些数字是为了支持自己的要价，选哪些案例、怎么描述，都由卖家决定。\n\n第二类是新闻报道。据报道，另一个域名的经纪人在 2026 年 2 月撮合过一笔 7000 万美元的交易。这条有媒体来源，比营销材料可靠一些。但它说的是另一个域名，我看到的也只是报道，不是交易记录本身。它能说明这类短域名有过很高的成交，但不能直接用来给你看的这个域名定价。\n\n放在一起看，250 万的一口价和 150 万的起谈价，目前只有卖家一方提供的依据。同批单字母 .ai 域名里既有在用的，也有空置的，所以「单字母 .ai」这个属性本身，不能说明一定有人愿意出这个价。\n\n如果你认真考虑，可以先做这几件事：\n\n1. 想清楚买它是自己做产品用，还是当投资。用途不同，你能接受的价格会差很多。\n2. 找独立的公开成交数据，核对推销页上列的那些案例。\n3. 如果要谈，起谈价往下的空间、付款方式和过户流程，最好请有经验的人或第三方托管来把关。\n\n我能查到的就是这些，具体值不值，还要看你打算拿它做什么。"
+}

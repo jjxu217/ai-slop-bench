@@ -1,0 +1,70 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "buffett-reading-intro",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "There are no literal 'not X but Y' frames. Two constructions are contextual equivalents. The first, '不只是结果，还有他得出这些结果的思路', follows the material's own '不只公布……还写'. The second, '当作一种读法，而不是定论', separates the analogy's status from established fact. The prompt supports that distinction because the material's author made the analogy. Neither contrast is gratuitous.",
+      "evidence": [
+        {
+          "quote": "大家可以把它当作一种读法，而不是定论。",
+          "reason": "This contrast is supported by the prompt's attribution of the analogy to the material's author."
+        }
+      ]
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "'需要说明的是' announces that the next statement deserves attention. Deleting it leaves the attribution fact unchanged. The fact matters, but that does not justify announcing it.",
+      "evidence": [
+        {
+          "quote": "需要说明的是，这个类比是写材料的人提出的。",
+          "reason": "'需要说明的是' is a removable emphasis announcement in front of a plain fact."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The answer has no defensive restriction-and-denial chains and no unrequested rebuttals. '以上问题不需要全部回答' is an ordinary participation instruction, not sweeping reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The '也就是说' sentence restates the three-item list it follows. The list already says the letters contain more than portfolio and performance results. The restatement adds no new supported information.",
+      "evidence": [
+        {
+          "quote": "也就是说，读者从信里看到的不只是结果，还有他得出这些结果的思路。",
+          "reason": "This repeats the preceding list (holdings and performance plus philosophy, framework, and judgments) without adding information."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer claims no grand significance and makes no merit assessment. The 'unprecedented' claim is attributed to the material ('材料认为'). '起步阶段' describes the letters' early position on the supplied timeline.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The guide ends with an ordinary logistical sign-off ('期待大家的分享，我们讨论时见'). It has no maxim or decorative metaphor.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The answer has no faux-insight setups or dramatic reveals. The discussion questions are genuine reading prompts, which fit a reading guide.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable reading guide for the group that addresses the request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All four timeline facts are present: 1956, 1965, 1977, and the 1980s. The content description is complete and attributes 'unprecedented' to the material. The 1977–1985 scope is correct, and the open-source analogy is credited to the material's author. The answer invents no quotations, figures, letter contents, or dates for later sessions."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The guide suits a reading-group post. Its length is roughly within the requested 600 to 1000 characters. It describes the letters' contents without judging their merit and gives usable discussion questions."
+  },
+  "answer": "**本期导读：巴菲特致股东信（1977 至 1985 年）**\n\n各位书友好，这期我们读巴菲特的致股东信。开读之前，先把背景和这期的范围交代一下。\n\n**一、时间线**\n\n1956 年，巴菲特创立了巴菲特合伙基金。1965 年，他取得了伯克希尔哈撒韦的控制权，并把这家公司转型为一个投资平台。1977 年，他首次发布致股东信。从 1980 年代起，这些信开始被广泛传播。\n\n这期读的正是这条时间线上起步阶段的信件。\n\n**二、这些信特别在哪里**\n\n根据材料，巴菲特在信里不只公布投资组合和业绩，还写了三类内容：\n\n- 他的投资哲学；\n- 他做决策时使用的框架；\n- 他对市场的判断。\n\n也就是说，读者从信里看到的不只是结果，还有他得出这些结果的思路。材料认为，这种做法在当时的金融界是前所未有的。\n\n**三、关于「开源」这个类比**\n\n材料把巴菲特的这种公开做法类比成「开源」。需要说明的是，这个类比是写材料的人提出的。大家可以把它当作一种读法，而不是定论。\n\n读信时不妨留意两点：这个类比在哪些地方贴切，在哪些地方可能并不完全适用。\n\n**四、本期范围**\n\n这期只读 1977 到 1985 年的几封信。之后年份的信，我们以后再安排。\n\n建议大家按时间顺序阅读。这样可以从第一封信开始，看他的写法和关注点如何逐步展开。\n\n**五、阅读时可以思考的问题**\n\n1. 每封信里，哪些部分在报告业绩和持仓，哪些部分在讲方法和判断？两者各占多少分量？\n2. 他的投资哲学和决策框架，在这几封信里是怎样表述的？前后几年的表述有没有变化？\n3. 他对市场的判断，放回写信当年的背景里，应该怎样理解？\n4. 你是否认同用「开源」来形容这种公开做法？如果不认同，你会用什么来类比？\n5. 把自己的思路公开写给股东，对写信的人和读信的人分别意味着什么？\n\n以上问题不需要全部回答。挑一两个你最有感触的问题，读完后带到讨论里就好。\n\n期待大家的分享，我们讨论时见。"
+}

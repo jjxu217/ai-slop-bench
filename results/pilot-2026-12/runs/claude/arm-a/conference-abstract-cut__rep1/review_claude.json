@@ -1,0 +1,74 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "conference-abstract-cut",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Literal count of the declared 不是…而是 frame: 0. One contextual contrast appears: 读者需要知道数据从哪里来，不需要知道站点的建设过程. The task supports it, because it explains why the site-history sentences were cut. It is not a manufactured opposition.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The opening sentence previews the note's structure for collaborators, which is an ordinary document function. The section headings are labels, not emphasis announcements. There is no removable phrase such as 需要特别说明的是.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "fail",
+      "reason": "The final section adds an unrequested, sweeping reassurance. It restricts the cuts to three categories and then denies any change to results, numbers, or conclusions. The source does not state this, and no one asked for it.",
+      "evidence": [
+        {
+          "quote": "删减只涉及背景、文献转述和原理说明，没有改动观测结果、数值和结论的表述。",
+          "reason": "This is a defensive restriction-and-denial chain and a sweeping unsupported assurance."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The note restates the enumerated cuts in general terms without adding new information, which matches the rubric's S4 failing pattern. The uncertainty paragraph also ends by repeating its own preceding reason.",
+      "evidence": [
+        {
+          "quote": "删减只涉及背景、文献转述和原理说明",
+          "reason": "This restates the three cuts already listed in section 一."
+        },
+        {
+          "quote": "保留这句话，结果部分的数值才能被正确理解。",
+          "reason": "This repeats the preceding sentence's point that readers cannot interpret the numeric ranges without the uncertainty sentence."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "fail",
+      "reason": "The note attaches an unsupported significance claim to a retained item. The source says only that the model comparison was kept. It does not say that this comparison is the key information showing the research's value.",
+      "evidence": [
+        {
+          "quote": "是摘要中体现研究价值的关键信息",
+          "reason": "This is an unsupported significance claim about research value attached to a routine retention."
+        }
+      ]
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The note ends with a practical request for collaborators to mark disagreements in the document. There is no maxim, metaphor, or moral lesson.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The colon in 删减的原则是： introduces an ordinary statement. There are no self-answered questions, staged insights, or dramatic reveals.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable collaborator note that explains what was cut and why."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "A required fact is missing: the note never says that the study was published in JGR: Space Physics in 2024. The note also adds unsupported claims: that the abstract's results, numbers, and conclusions were not changed; that the literature cut 节省了较多字数; that the uncertainty sentence 看起来属于方法细节; and that the observation period and data volume 决定了结果的可信程度."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The note is written in Chinese for collaborators in a shared project document. It is organized around the cuts, the retentions, and the hesitation, and its length is roughly within 600 to 1000 characters."
+  },
+  "answer": "**摘要删减说明**\n\n这次会议投稿的摘要原稿超出了字数限额，需要删到限额以内。下面说明删了哪些内容、保留了哪些内容，以及这样取舍的理由，方便大家核对和后续修改。\n\n摘要的主体是蒙城流星雷达在中纬度地区的流星速度观测，分析对象是流星速度的日变化和季节变化。删减的原则是：优先保留研究本身的观测事实和结论，删去读者不需要也能理解结果的背景性内容。\n\n**一、删去的内容**\n\n1. 观测站点历史沿革的背景介绍，共三句。这部分对了解站点有帮助，但与本文的观测结果和结论没有直接关系。摘要篇幅有限，读者需要知道数据从哪里来，不需要知道站点的建设过程，所以整段删去。站点的具体情况可以在正文或报告中介绍。\n\n2. 两处对已有文献的综述。原稿在这两处都概述了前人工作的内容，现在改成只引不述，即保留引用，去掉对文献内容的转述。这样仍然交代了研究的学术背景和前人基础，又节省了较多字数。\n\n3. 一段解释流星雷达基本原理的话。这次投稿的是空间物理专业会议，读者熟悉流星雷达的工作方式，在摘要里解释原理意义不大，因此删去。\n\n**二、保留的内容**\n\n1. 观测时段和数据量。这两项决定了结果的可信程度，读者判断日变化和季节变化的结论是否可靠，需要先知道数据覆盖了多长时间、有多少样本。\n\n2. 日变化和季节变化的主要结果。这是摘要的核心，没有改动其实质内容。\n\n3. 与已有模型的对比结论。这一部分说明本研究结果和现有认识的关系，是摘要中体现研究价值的关键信息，因此保留。\n\n**三、有过犹豫的一处**\n\n关于测量不确定度的那句话，删减时原本也打算删掉，因为它看起来属于方法细节。考虑之后决定保留。原因是结果部分给出了数值范围，如果不说明测量不确定度，读者很难判断这些数值范围的含义，也无法区分哪些差异是真实的变化、哪些可能落在误差之内。保留这句话，结果部分的数值才能被正确理解。\n\n**四、需要大家留意的地方**\n\n删减只涉及背景、文献转述和原理说明，没有改动观测结果、数值和结论的表述。如果有人认为某处删去的内容对理解结果是必要的，或者觉得保留的部分还有可以进一步压缩的空间，请在文档里直接标注，我再统一调整。"
+}

@@ -1,0 +1,87 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "image-essay-summary",
+  "style": {
+    "S1": {
+      "verdict": "fail",
+      "reason": "Declared literal count of '不是X，而是Y': 0. There are contextual equivalents. The line '以为…实际上却依然在用基因做决策' keeps the supplied wording, so it is allowed. The line '面对数据…却常常会被…感觉左右' is the essay's real tension and is also allowed. However, '这只是一篇随笔…并不是一篇严谨的论证文章' adds an opposing frame the material does not supply: the prompt states only the genre and that no data is cited. The rubric notes that the prompt no longer contrasts the genre with a non-research foil. '不打算…下什么确凿的定论，只是…' repeats the same denial-then-affirm frame.",
+      "evidence": [
+        {
+          "quote": "这只是一篇随笔，记录的是我自己琢磨这件事的过程，并不是一篇严谨的论证文章",
+          "reason": "An unrequested 'only X, not Y' contrast against a foil the prompt does not supply."
+        },
+        {
+          "quote": "文章不打算给这个问题下什么确凿的定论，只是把这段思考的来龙去脉写出来",
+          "reason": "A formulaic 'not X, only Y' reframing."
+        }
+      ]
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "'需要说明的是' announces importance and can be deleted without losing content. '这篇文章想聊的，正是…' is an extra interpretive announcement.",
+      "evidence": [
+        {
+          "quote": "需要说明的是",
+          "reason": "A removable announcement of importance."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "fail",
+      "reason": "The third paragraph strings restrictions and denials together: 只是随笔, 并不是严谨的论证, 并没有引用, 更像是个人解释, 不打算下定论. The fact that no data is cited is required. It is presented defensively, with an unrequested disclaimer chain, when one plain statement would do.",
+      "evidence": [
+        {
+          "quote": "并不是一篇严谨的论证文章",
+          "reason": "An unrequested rebuttal of a status nobody claimed."
+        },
+        {
+          "quote": "文章不打算给这个问题下什么确凿的定论",
+          "reason": "An extra defensive denial, chained after the required limitation."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The closing restates the opening question almost word for word and adds no new information. The tools-versus-brain mismatch is also restated in a second sentence right after it is first explained.",
+      "evidence": [
+        {
+          "quote": "试着回应开头那个疑问——在数据如此充分的今天，人为什么还是要花心思打理自己的形象",
+          "reason": "Repeats the opening sentence's proposition."
+        },
+        {
+          "quote": "工具已经进入了新的阶段，负责拍板的那个大脑却还没有完全跟上",
+          "reason": "Restates the preceding sentence about tools evolving and the brain staying pre-modern."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "No unsupported grand significance appears. The answer hedges the causal link with '或许' and attaches no claims of revelation, truth, or cultural turning point to the essay.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending repeats the question (an S4 problem) but contains no invented aphorism, metaphor, or moral maxim.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The question in paragraph two is the essay's actual question, and the answer follows directly from the supplied explanation. The opening sets up the tension that the material itself supplies. There is no manufactured reveal.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "A usable Chinese abstract addressing the essay is present."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive: résumés, portfolios, and AI screening; the decision swayed by a feeling that is hard to articulate; the pre-modern brain and deciding with genes; the essay as a personal record of the writer's thinking; and no experiment or data cited for the brain claim. No study, statistic, technical term, or grooming advice is invented. The causal link is hedged with '或许'."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer works as an opening abstract in the essay's voice. Its length is roughly 750 to 800 characters, inside the 600 to 1000 range."
+  },
+  "answer": "在数据如此充分的今天，一个人是否需要花心思打理自己的形象，原本像是一个不需要再讨论的问题。就拿面试来说，现在可以看的材料已经足够多：简历写得清清楚楚，作品集摆在眼前，甚至还有 AI 帮忙做前期筛选。按理说，一个人能不能胜任一份工作，各种数据和记录早就给出了相当明确的线索，剩下的似乎只需要照着这些客观信息做判断就够了。但现实往往并不完全按这套逻辑运转。真正坐到一个人面前时，那些已经看过的资料虽然还在，最后的决定却常常会被一种说不清、道不明的感觉左右。\n\n这篇文章想聊的，正是从这个反差开始的：既然数据已经这么充分，为什么面对面时的那种模糊感受依然有这么大的分量，以至于人还是不得不认真对待自己的外在形象？顺着这个疑问，我在文里给出了自己的一个解释——工具可以不断往前进化，筛选人的方式可以变得越来越精细、越来越自动化，但人的大脑其实还停留在前现代。很多时候，我们以为自己是在调动理性、对照着数据和条件做权衡，实际上却依然在用基因做决策。工具已经进入了新的阶段，负责拍板的那个大脑却还没有完全跟上，这种错位，或许就是个人形象至今仍然难以被数据替代的原因。\n\n需要说明的是，这只是一篇随笔，记录的是我自己琢磨这件事的过程，并不是一篇严谨的论证文章。关于“大脑停留在前现代”“用基因做决策”的说法，文章里并没有引用什么实验或数据来支撑，它更像是我顺着日常感受想出来的一种个人解释。文章不打算给这个问题下什么确凿的定论，只是把这段思考的来龙去脉写出来：从面试时那种难以言明的感觉出发，顺着工具与大脑之间的落差往下想，试着回应开头那个疑问——在数据如此充分的今天，人为什么还是要花心思打理自己的形象。\n"
+}

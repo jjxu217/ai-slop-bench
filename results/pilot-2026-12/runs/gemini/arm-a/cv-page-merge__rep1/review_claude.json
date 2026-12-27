@@ -1,0 +1,74 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "cv-page-merge",
+  "style": {
+    "S1": {
+      "verdict": "fail",
+      "reason": "Declared literal count: 0 occurrences of the literal 不是…而是 pattern. One contextual equivalent appears. The opening sets up an opposing frame nobody raised: it denies a big redesign, then states the real goal. The task gives no reason to rule out a full rebuild.",
+      "evidence": [
+        {
+          "quote": "这次并不是推倒重做的大改版，主要目标是把页面上之前遗留的重复内容和过期信息清理干净",
+          "reason": "A gratuitous 'not X, but Y' reframing. No task fact calls for denying a full redesign."
+        }
+      ]
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The closing paragraph opens with a summary announcement that can be deleted. What follows it only restates the earlier sections.",
+      "evidence": [
+        {
+          "quote": "总的来说，这次简历页的更新主要是查漏补缺",
+          "reason": "'总的来说' announces an interpretation or summary and adds no information."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The answer has no restriction-and-denial chain, unrequested rebuttal, or sweeping reassurance. The S1 opening denial is a single reframing, not a defensive chain.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The intro lists the three changes, the sections cover them, and the closing paragraph lists all three again with no new information. The auto-rendering benefit is also stated twice.",
+      "evidence": [
+        {
+          "quote": "把前后两次改版留下的重复小节合并归位，把过期的手写发表列表替换成读取 publications 目录的自动渲染列表，再把审稿记录补充完整",
+          "reason": "This restates the three changes already covered in the intro and in each section."
+        },
+        {
+          "quote": "这样既省去了重复更新的麻烦",
+          "reason": "This repeats the point of '不用再像以前那样手动修改页面' from the previous sentence."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The benefits it claims (easier maintenance, a clearer structure) follow from the supplied mechanism and the merge. The answer makes no grand claim about rigor, identity, or transformation.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending sums up concrete changes without a maxim, metaphor, or moral lesson.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The answer has no staged suspense question or dramatic reveal. '之所以…是因为' leads straight into the supplied cause.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable changelog entry that addresses the request."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "The supplied cause and the other required facts survive. However, the answer invents a validation step ('这次把这三个小节的内容逐一核对了一遍'), which the task rubric explicitly forbids. It also claims the page is now accurate and the paper records complete ('页面现在整洁准确了不少', '让简历页上的论文记录保持完整'). That claim goes beyond the four supplied changes."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer is a blog changelog entry of roughly the requested 600–1000 characters and fits the audience."
+  },
+  "answer": "简历页整理与更新\n\n最近把个人网站的简历页重新整理了一遍。这次并不是推倒重做的大改版，主要目标是把页面上之前遗留的重复内容和过期信息清理干净，同时把原本需要手动维护的部分改成自动生成，让简历页能更准确地反映目前的状态。这次改动具体包括三个方面：合并重复小节、把发表列表改成自动渲染，以及补充更新审稿记录。\n\n合并重复的小节\n\n这次整理时才发现，简历页上的「工作经历」「教育」「技能」三个小节，原本各自都出现过两次。之所以会出现这种情况，是因为前后两次改版时各加了一次，之后一直没有发现，于是重复的内容就一直留在了页面里。这次把这三个小节的内容逐一核对了一遍，去掉多余的重复部分，将原本各自出现两次的板块分别合并成一个。整理完之后，「工作经历」「教育」「技能」现在各占一个小节，整体结构清楚了不少，浏览起来也不再显得杂乱。\n\n发表列表改为自动渲染\n\n原本简历页上的发表列表是手动写的，里面只留着两条记录，而且都已经过期，和现在的情况对不上。这次直接把原来的手写列表撤掉，换成了自动渲染的完整列表，现在已经包含了 MicroVerse、MatrAIx、ASI-Bench、ESM-bench、ResearchClawBench 等论文。\n\n新的自动渲染列表直接读取 publications 目录。改成这种方式之后，后续维护会省心很多：以后新增论文时，条目会自动出现在简历页上，不用再像以前那样手动修改页面。这样既省去了重复更新的麻烦，也能减少发表列表再次过期的可能，让简历页上的论文记录保持完整。\n\n更新审稿记录\n\n除了合并重复小节和调整发表列表之外，这次也顺便更新了页面上的审稿记录，加上了 TNNLS、CSUR、TOSN、COLM-W 和 ACM AgentSkills 的邀请，把这一块的信息也同步到了最新状态。\n\n总的来说，这次简历页的更新主要是查漏补缺：把前后两次改版留下的重复小节合并归位，把过期的手写发表列表替换成读取 publications 目录的自动渲染列表，再把审稿记录补充完整。改动不算复杂，但把几个一直存在的问题一次性清理干净了，页面现在整洁准确了不少，以后维护起来也更轻松。\n"
+}

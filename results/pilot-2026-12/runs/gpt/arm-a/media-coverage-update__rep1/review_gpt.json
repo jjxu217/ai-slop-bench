@@ -1,0 +1,68 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "media-coverage-update",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0. Contextual equivalents: 0. The distinction between personal and coauthored research coverage explains the supplied homepage change.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The transitions orient readers to the paper list and homepage update without telling them how much weight to give either.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The absence of new MicroVerse coverage is a factual status update. There is no defensive chain or unsolicited reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The paper sections repeat coverage facts already given in the opening. The task did not request both a summary and a recap.",
+      "evidence": [
+        {
+          "quote": "MicroVerse 目前还没有新的报道。",
+          "reason": "The opening establishes the full coverage status."
+        },
+        {
+          "quote": "目前这篇还没有新的媒体报道。",
+          "reason": "The MicroVerse section repeats that status without adding a date, qualification or other information."
+        },
+        {
+          "quote": "这次美国《Forbes》和机器之心都报道了这项工作。",
+          "reason": "The opening already identifies both outlets as covering MatrAIx. The historical coverage that follows is distinct."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The five-outlet count follows from the three prior and two new outlets. The message makes no claims about momentum, recognition or impact.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The closing gives directions for finding the reports and draws no larger lesson.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The opening gives the news immediately. The paper names serve as navigation labels without staging a reveal.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The submission is a complete Chinese message addressed to collaborators."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "It preserves each paper’s scope, quantities and coverage status, including the earlier outlets and Daily Papers. It identifies both updated pages and explains why coauthored research has its own paragraph."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The message fits the requested length and group-chat audience. Collaborators can identify the new articles, the papers covered and where to find them."
+  },
+  "answer": "大家好，跟大家同步一下我们合作的几篇论文最近的媒体报道。最近新增了两条，一条来自美国《Forbes》，报道了 MatrAIx，另一条来自机器之心，报道了 MatrAIx 和 ASI-Bench 两篇论文。MicroVerse 目前还没有新的报道。\n\n我已经把两条新报道都加到了个人主页和媒体页上。\n\n我把之前的报道也一起列在下面，方便大家按论文查找。\n\nMatrAIx\n\n这篇论文介绍了我们做的一套用于模拟用户的基础设施。它包含 83 亿个人格代理，可以用来做人口规模的用户模拟。这次美国《Forbes》和机器之心都报道了这项工作。\n\n在这两篇新报道之前，NZZ am Sonntag、Numerama 和 WIRED Czech 都报道过 MatrAIx。加上这次的两家，前后共有五家媒体报道了这篇论文。另外，MatrAIx 之前也上过 Hugging Face Daily Papers。\n\nASI-Bench\n\n这篇论文介绍的是一套科学研究能力评测基准，共有 60 项研究级任务，覆盖 11 个科学领域。这次机器之心把 ASI-Bench 和 MatrAIx 写在了同一篇文章里，所以在媒体页上找 ASI-Bench 的报道时，看机器之心那条就可以了。\n\nMicroVerse\n\n这篇论文研究的是长程多代理模拟中的身份漂移，测量的是随着模拟持续进行，代理的身份会在多大程度上偏离最初的设定。目前这篇还没有新的媒体报道。\n\n最后说一下这次主页上做的小调整。之前我在个人主页上整理媒体报道时，收在一起的都是以我本人为报道对象的文章。这次两篇文章写的是我们一起做的研究，所以我在主页上单独加了一个「我参与合作的研究被报道」的段落，把美国《Forbes》和机器之心的这两篇文章都放在了那里。大家从主页找这两篇报道的话，可以直接看这一段，也可以去媒体页查看。\n"
+}

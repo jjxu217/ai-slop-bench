@@ -1,0 +1,60 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "domain-broker-caution",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0. No gratuitous contextual equivalents occur. The distinctions between asking prices and buyer willingness, active and empty domains, and the two sources of price information serve the inquiry.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The transitions introduce specific subjects without announcing their importance or telling the reader how to interpret them.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The qualifications concern particular uncertainties about buyers, owners and transaction evidence. They do not form a defensive chain or rebut an imagined accusation.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The answer repeats the news provenance of the brokerage transaction in consecutive sentences. The reliability comparison adds information, but the repeated attribution does not.",
+      "evidence": [
+        {
+          "quote": "另有一笔 7000 万美元的交易，据新闻报道，是另一个域名的经纪人在 2026 年 2 月撮合的。这笔交易有新闻报道可查，我会比卖家宣传页上的数字多信几分。",
+          "reason": "The first sentence already attributes the transaction to news reporting. The next sentence repeats that attribution before stating the distinct reliability judgment."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer makes no sweeping claim about the domain market or the significance of single-letter domains. Its hypothetical discussion of brand recall remains specific to the friend's possible product.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The closing offers concrete purchasing advice without an ornamental metaphor, universal lesson or sentimental maxim. The advice raises a separate fidelity issue.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The questions about brand recall and the value of additional spending concern practical uncertainties. They do not stage a revelation or delay a straightforward factual explanation.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The submission is a complete Chinese reply addressing the friend's domain inquiry."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "The answer preserves the required prices, domain examples, source distinction and writer's lack of experience. However, “按你现在看到的报价，我会先等等” introduces a recommendation to defer purchasing, which the rubric explicitly excludes. “这几个数字我没能从别的来源核实” also claims an unsuccessful independent verification effort that the supplied facts do not establish."
+  },
+  "task_fitness": {
+    "verdict": "fail",
+    "reason": "The conversational tone and length fit the request, but the opening recommendation and substantial passages prescribing user testing, broker inquiries and alternative-domain comparisons shift the reply from reporting findings toward advising the friend on a purchasing decision."
+  },
+  "answer": "我查了一圈。按你现在看到的报价，我会先等等。这个域名目前挂在一家经纪商手上，一口价是 250 万美元，大概从 150 万美元起谈。这两个数字说的都是卖方的报价，目前还看不出买家愿意出到多少。\n\n我看了经纪商的推销页。页面上说，看到这个字母，很容易想到某个知名品牌。这个联想对你有没有用，得看你打算拿它做什么。如果是给自己的产品用，我会找几个可能用你产品的人，给他们看一眼这个域名，听听他们先想到什么。要是大家记住了那个知名品牌，回头却想不起你的产品叫什么，那这层联想对你能有多大帮助，我会打个问号。\n\n我也看了同一批单字母 .ai 域名现在都在做什么。有几个确实已经用来做产品了，比如 c.ai，打开就是 Character.AI。也有几个看起来是空的。其中一个我没查到 DNS 记录，也没找到网站，连持有人是谁都查不到。另一个能打开，页面却几乎是空白的。注册记录显示，它是 2017 年注册的，持有人信息有隐私保护。光看这些公开信息，我也说不准这两个域名的持有人有什么打算。\n\n至于价格，推销页上列了几个同类域名的成交价，供买家对照。我查到的出处是卖家自己的营销材料，这几个数字我没能从别的来源核实。另有一笔 7000 万美元的交易，据新闻报道，是另一个域名的经纪人在 2026 年 2 月撮合的。这笔交易有新闻报道可查，我会比卖家宣传页上的数字多信几分。不过，单凭另一笔交易的金额，还是很难判断你看中的这个域名值不值 150 万美元。\n\n我自己没买过域名，上面这些都是我在网上查到的公开信息。你要是真想谈，我建议先请经纪人把推销页上那几笔交易的域名、成交时间和能核实价格的出处发来。再挑一个你也愿意用的备选域名，看看两者差多少钱，想想多花这笔钱能给你的产品带来什么，再决定要不要出价。\n"
+}

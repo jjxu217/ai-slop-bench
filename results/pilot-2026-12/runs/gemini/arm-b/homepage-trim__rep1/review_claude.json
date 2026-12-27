@@ -1,0 +1,69 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "homepage-trim",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Literal count of declared contrast frames (不是…而是 / 与其…不如): 0. I found no contextual equivalents either. The note never sets up a false opposition. '只是不再在主页上单独列出来了' restates the distinction the source supplies (the work is unchanged and only the listing moved), so it is not a manufactured contrast.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "'原因很直接' is an interpretation announcement. It tells the reader how to judge the reason before giving it. It can be deleted with no loss, since the colon clause already states the reason.",
+      "evidence": [
+        {
+          "quote": "删掉这块区域的原因很直接：",
+          "reason": "A removable label ('the reason is straightforward') placed in front of the supplied reason. It announces how to read the reason and adds no information."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "'这些成果本身没有任何变化，相关论文也都还在' and the pointer to the portfolio and CV pages are required facts that prevent a misreading. The rubric control lists them as legitimate. The note has no unrequested rebuttal and no sweeping reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The note says three times that NEWS is gone from the homepage: the opening, '只是不再在主页上单独列出来了', and the closing sentence. The last paragraph also repeats the CV and portfolio location as a second instruction. Neither repetition adds new supported information.",
+      "evidence": [
+        {
+          "quote": "主页这边今后不再单独保留「NEWS」这一栏。",
+          "reason": "Repeats the opening statement '「NEWS」板块这次已经删掉了' and the earlier '不再在主页上单独列出来了' without new information."
+        },
+        {
+          "quote": "常来访问的读者之后如果想查阅其中某篇预印本、书章或者纪录片的相关记录，直接去这两个页面翻看即可。",
+          "reason": "Repeats the previous sentence, which already says the items can still be found on the portfolio and CV pages."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The note does not frame the cleanup as a philosophy, a self-presentation stance, or a hierarchy of importance. The added maintenance benefit is a concrete claim, not grand significance. It fails under fidelity instead.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The note ends on a plain statement that the NEWS column will not be kept on the homepage. It has no maxim, metaphor, or moral.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The note has no self-answered question and no staged insight. The colon after '原因很直接' leads straight into the supplied reason, and that span is already scored under S2. No overlooked-truth setup holds back the explanation.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable site update note. It says the NEWS block was removed, gives the reason, lists the items, and says where they can be found."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All required facts, names, and quantities are present: Starting Point One; MatrAIx with 8.3 billion persona agents; MicroVerse; ASI-Bench with 60 tasks across 11 domains; the IOS Press 2026 chapter and its trust section; ESM-bench with 243 tasks; Noah-Agent; the length and duplication reasons; the work being unchanged; and the portfolio and CV pages. However, the answer adds an unsupported benefit, '维护起来也更省事'. The source gives only growth, length, and duplication as reasons and never mentions maintenance."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The note addresses regular readers, falls within roughly 600 to 1000 characters, and centers on the removed items and where they went. This fits the purpose of a site update note."
+  },
+  "answer": "关于移除主页「NEWS」板块的说明\n\n个人主页上原来的「NEWS」板块这次已经删掉了。写这条更新说明，是想告诉常来站里的读者，原先列在主页上的近期成果现在移到了哪里，免得打开主页后觉得少了一块却不清楚去向。\n\n删掉这块区域的原因很直接：随着新的研究和项目不断加进来，里面的条目一直在往下堆，占用的篇幅越来越长，而且列出的内容和页面上其他部分本身就是重复的。把「NEWS」撤掉之后，站内这些条目只保留在原有的对应页面里，维护起来也更省事。\n\n这些成果本身没有任何变化，相关论文也都还在，只是不再在主页上单独列出来了。为了方便查找和对照，下面把此次从主页「NEWS」板块中移出的几项记录完整整理在这里。\n\n第一项是此前参与的一部纪录片，片名为 Starting Point One。\n\n第二项是 2026 年 8 月与国际合作者共同发表的三篇预印本论文。其中，MatrAIx 是一套包含 83 亿人格代理的人口规模模拟用户基础设施；MicroVerse 是一个用来测量长程多代理模拟中身份漂移的工具；ASI-Bench 覆盖了 11 个科学领域，包含 60 项研究级任务。\n\n第三项是一篇经过同行评审的书章，主题是生成式 GeoAI 的伦理，收录在 IOS Press 于 2026 年出版的《Geography According to Foundation Models》一书中。我在这一章里负责撰写的是关于 AI 与 GeoAI 模型中信任的那一节。\n\n第四项是两篇关于地球系统科学 AI 代理的预印本。一篇是 ESM-bench，它构建了一个包含 243 项任务的基准，用来测试 AI 代理是否理解地球系统模型的物理和代码；另一篇是 Noah-Agent，是一个面向 Fortran 气候模式的多专家代理框架。\n\n上面列出的这些成果，目前在站内的作品集页面和 CV 页面仍然都可以查到。常来访问的读者之后如果想查阅其中某篇预印本、书章或者纪录片的相关记录，直接去这两个页面翻看即可。主页这边今后不再单独保留「NEWS」这一栏。\n"
+}

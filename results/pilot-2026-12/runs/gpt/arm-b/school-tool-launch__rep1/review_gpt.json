@@ -1,0 +1,64 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "school-tool-launch",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0. No gratuitous contextual equivalents. The distinction between initial screening and individual selection follows the supplied motivation. The comparisons of student priorities and net costs illustrate the stated dimensions.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The introduction to the three dimensions organizes the explanation. No passage announces importance or tells readers how to interpret a point without adding content.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The answer presents user-supplied data and adjustable weights positively. It adds no defensive chain, unsolicited rebuttal, or reassurance about privacy or capabilities.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The final paragraph repeats the opening instruction that users research and enter their own data. The subsequent two-school exercise adds practical information, but the standalone restatement adds no new requirement or requested function.",
+      "evidence": [
+        {
+          "quote": "把自己查到的资料填进去，再按自己选校时看重的因素设好权重，就能给正在考虑的几所学校打分。",
+          "reason": "The opening already establishes that users enter information they have researched themselves."
+        },
+        {
+          "quote": "各项数据都需要自己查、自己填。",
+          "reason": "This repeats both actions immediately before an exercise that independently explains what to enter."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The ranking critique stays within the supplied argument. The examples explain how different priorities and scholarships can affect comparisons without promising a universally suitable school or claiming broader significance.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The closing suggests adjusting the net-cost weight and observing changes in scores. It is a concrete use of the tool without an invented moral or sentimental maxim.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The questions articulate the actual selection problem and define academic fit and career outcomes. They invite readers to examine their own circumstances and data without staging a dramatic revelation.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The submission is a complete Chinese group message introducing School Evaluator."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "The answer preserves all three dimensions and their meanings, the three named rankings, their usefulness for initial screening, and the qualified within-school comparison. It identifies the open-source web tool, live demo, user-set weights, and user-entered data. The hypothetical examples add no unsupported product capabilities or factual promises."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The message fits the requested length and uses an accessible first-person voice appropriate for a group. It explains the motivation, illustrates each dimension, and gives readers a practical way to try the demo."
+  },
+  "answer": "最近做了个选校用的小工具，叫 School Evaluator。它是个开源网页工具，有在线演示，大家可以直接试试。把自己查到的资料填进去，再按自己选校时看重的因素设好权重，就能给正在考虑的几所学校打分。\n\n做这个工具的起因，跟我看大学排名时遇到的一个问题有关。US News、QS、ARWU 都把一所学校概括成了榜单上的一个名次。用来初筛，列出一批值得花时间了解的学校，已经够用了。可到了要从中挑出几所申请的时候，我想知道的是，按我打算学的方向、毕业后想做的工作和能负担的费用，哪几所更合适？\n\n同一所学校里，不同学生之间的差异，往往比不同学校之间的差异还大。比如，两个人申请同一个项目，一个想毕业后直接工作，另一个想继续做研究。看同一份培养方案，前者可能更关心有没有机会做行业项目，后者可能更关心能不能进实验室、跟谁做研究。两个人给这个项目的分数就可能差不少。\n\nSchool Evaluator 把选校时要考虑的问题分成几个维度来打分，其中包括这三项。\n\n学术契合度。这个项目教的东西里，有多少是你想学、也需要学的？可以先列出自己想掌握的几项技能，再对照各个项目的必修课和选修课，看看哪些课能帮你练到这些技能。\n\n职业出路。具体到你想读的方向，毕业生后来都去了哪里？比如你想做数据分析，可以看看这个方向的毕业生去了哪些公司、做什么岗位。只看全校的就业率，很难知道有多少人走上了你想走的路。\n\n成本与助学金。把各校的费用按同一段时间算一遍，扣掉能拿到的奖学金，再比较自己实际要付多少钱。标价高一些的学校，如果给的奖学金更多，算下来的净成本也可能更低。\n\n各项数据都需要自己查、自己填。想试试的话，可以先挑两所拿不定主意的学校，把手头已有的资料填进去。如果你最在意毕业后能不能做上想做的工作，就把职业出路的权重调高一些。也可以试着把净成本的权重调高，看看两所学校的得分会怎么变。\n"
+}

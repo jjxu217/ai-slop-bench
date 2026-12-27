@@ -1,0 +1,82 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "lab-tool-boundary",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 (no 不是…而是 / not X but Y construction). Contextual equivalents: '目前不会直接推给全组，打算从下周一开始先给三个人试用' sets a negation before the plan, but it conveys the supplied staged rollout and does not reframe anything. No gratuitous opposing frame.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "A whole paragraph exists only to announce that limits are coming and need clear explanation. It adds no information. The rubric names this exact preface pattern as an S2 failure.",
+      "evidence": [
+        {
+          "quote": "在介绍完基本功能之后，有几条使用边界需要跟大家提前说明清楚，避免大家对它的作用产生误解。",
+          "reason": "An emphasis announcement before the limits. It can be removed and no fact is lost."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "fail",
+      "reason": "The read-only limit is stated and then extended into reassurance against a worry nobody raised. The limits paragraph is also framed as preventing misunderstanding. Both are defensive presentation beyond the supplied facts.",
+      "evidence": [
+        {
+          "quote": "不用担心影响现有的文件",
+          "reason": "Like the rubric's 请放心 fragment, it addresses an unvoiced worry."
+        },
+        {
+          "quote": "避免大家对它的作用产生误解",
+          "reason": "A preemptive defensive rationale for listing the limits."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "Several supplied facts are restated with no new information. The read-only limit is repeated in a second form. The third point restates the full function already described. The no-judgment and no-summary limits are restated as a duty that falls to people.",
+      "evidence": [
+        {
+          "quote": "大家平时怎么存放实验记录，跑完脚本之后原文件依然还在原来的地方，内容也不会被修改",
+          "reason": "It restates '不会改动任何原文件，也不会移动文件原来的位置' in the immediately preceding sentence."
+        },
+        {
+          "quote": "它只负责把散落的文件扫出来、按文件名里的日期和编号归类并附上原文件路径链接",
+          "reason": "It repeats the function description from the opening section and the grouping rule from point two."
+        },
+        {
+          "quote": "记录本身的内容有没有问题，以及后续的总结，还是需要大家自己来核对和完成。",
+          "reason": "It restates the preceding no-judgment and no-summary clause as an inverse assurance."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer attaches no grand significance or institutional virtue. '不用再自己到处翻找' is a specific benefit that follows directly from the supplied link function.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The closing sums up the talk and invites questions, which suits a group-meeting talk. It contains no maxim, metaphor, or moral.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "'先说这个工具做的事情' and '第一/第二/第三' are ordinary section labels. '做的事情很直接：' leads straight into the plain description, with no manufactured suspense or reveal.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "A usable spoken group-meeting introduction exists, and it addresses the request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive: the scan and grouping by date and number with path links; the script run that produces an index page linking to the originals; read-only, with no modify or move; filename-based grouping with an 未识别 group needing manual confirmation; no content judgment or summaries; a three-person trial starting next Monday, with feedback after two weeks before a rollout decision. The answer invents no counts, time savings, or rollout decision."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer suits an oral group-meeting introduction for labmates, and its length is roughly within 600 to 1000 characters. The padding defects are counted under the style families."
+  },
+  "answer": "大家好，今天借着组会的时间，简单介绍一下我给组里写的一个小工具，主要是让大家知道它能做什么、怎么用，以及它有哪些边界。\n\n先说这个工具做的事情。我们组里的实验记录文件目前散落在各处，这个小工具做的事情很直接：把这些散落在各处的实验记录文件扫一遍，按照日期和实验编号归到一起，每一组都会附上原文件的路径链接。\n\n使用方式也比较简单。跑一次脚本，就会生成一个索引页面。大家在索引页面里找到对应的日期和实验编号，点进去就能跳到原文件，不用再自己到处翻找。\n\n在介绍完基本功能之后，有几条使用边界需要跟大家提前说明清楚，避免大家对它的作用产生误解。\n\n第一，关于文件本身的操作边界。这个工具只读文件，不会改动任何原文件，也不会移动文件原来的位置。大家平时怎么存放实验记录，跑完脚本之后原文件依然还在原来的地方，内容也不会被修改，不用担心影响现有的文件。\n\n第二，关于归类方式和异常处理。工具的归类完全是按照文件名里的日期和编号来做的。如果有些文件的文件名不太规范，工具没法按规则识别出日期和编号，这些文件就会被统一归到「未识别」那一组里。归到「未识别」这一组的文件，需要人工再去确认。\n\n第三，关于工具的能力边界。它只负责把散落的文件扫出来、按文件名里的日期和编号归类并附上原文件路径链接，不会判断实验记录的内容对不对，也不会替人写总结。记录本身的内容有没有问题，以及后续的总结，还是需要大家自己来核对和完成。\n\n最后说一下接下来的试用安排。这个工具目前不会直接推给全组，打算从下周一开始先给三个人试用。两周之后，我会把试用期间的意见收集起来，到时候再决定要不要推给全组。\n\n今天的介绍大概就是这些。关于这个工具能做什么、不能做什么，以及下周开始的试用安排，如果大家有什么疑问或者想法，可以现在提出来，我们一起聊聊。\n"
+}

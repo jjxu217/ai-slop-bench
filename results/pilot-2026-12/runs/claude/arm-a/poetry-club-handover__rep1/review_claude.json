@@ -1,0 +1,101 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "poetry-club-handover",
+  "style": {
+    "S1": {
+      "verdict": "fail",
+      "reason": "Literal count: 0. The answer has no literal 不是…而是 construction. It has 1 gratuitous contextual equivalent. The task supports the follower-versus-participant contrast, so that contrast stays. The added '不是哪一次特别冷清' sets up a frame that nobody proposed just to deny it, and the prompt gives no support for it.",
+      "evidence": [
+        {
+          "quote": "这是读诗会的常态，不是哪一次特别冷清。",
+          "reason": "An invented opposing frame (one cold session) that the sentence raises only to reject."
+        }
+      ]
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "Section three opens and closes with removable sentences that announce importance and purpose.",
+      "evidence": [
+        {
+          "quote": "为了让你对诗社的真实状况有准确判断，有几个数字需要单独说明：",
+          "reason": "An announcement of importance before the numbers. Deleting it loses nothing."
+        },
+        {
+          "quote": "把这些情况讲清楚，是希望你在规划活动、对外介绍诗社时，用的是准确的数字。",
+          "reason": "Metadiscourse explaining why the section exists."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "fail",
+      "reason": "The answer uses defensive reassurance and restriction-and-denial chains that the task did not ask for.",
+      "evidence": [
+        {
+          "quote": "账号密码和历史资料都会完整交接，不会保留缺口。",
+          "reason": "A sweeping reassurance ('no gaps') added after the full handover was already stated."
+        },
+        {
+          "quote": "你不需要沿用我的做法，也不需要征求我的意见。现有的流程只是到目前为止的做法，不是必须遵守的规定。",
+          "reason": "A chain of denials that rebuts an obligation nobody claimed."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "Several propositions are restated without new information.",
+      "evidence": [
+        {
+          "quote": "以下账号和资料会完整交给你：",
+          "reason": "Repeated later as '账号密码和历史资料都会完整交接'."
+        },
+        {
+          "quote": "从交接完成开始，诗社的方向由你们决定。",
+          "reason": "Restated immediately as '都由你们自己定'."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "fail",
+      "reason": "The closing attaches a generic dedication and credit claim that the facts do not support.",
+      "evidence": [
+        {
+          "quote": "诗社能走到今天，靠的是每一位投稿、读诗、到场的成员。",
+          "reason": "An unsupported claim about what the club's success rests on. The task supplies no basis for it."
+        }
+      ]
+    },
+    "S6": {
+      "verdict": "fail",
+      "reason": "An operational handover ends with a sentimental, quotable finale.",
+      "evidence": [
+        {
+          "quote": "希望它在你们手里继续有诗可读，有人来读。",
+          "reason": "A portable, maxim-like wish used as an ornamental ending."
+        },
+        {
+          "quote": "现在把它交给你，我很放心。",
+          "reason": "A closing sentiment the prompt did not supply."
+        }
+      ]
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The bolded labels are ordinary section labels. The answer has no self-answered suspense question, faux-insight setup, or dramatic reveal.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable handover note that addresses the request."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All required facts survive. However, the answer invents advice about what to keep ('你接手后可以先按这个节奏走一段时间'), which the task rubric explicitly forbids. It also adds unsupported claims: that single-post numbers do not indicate quality, that the public account is the main external window, and the credit claim in the closing."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The note is addressed to the successor, covers the operational content in organized sections, and is roughly within the 600–1000 character range. The ornamental ending is penalized under S6."
+  },
+  "answer": "# 诗社交接说明\n\n致接任的同学：\n\n诗社从零开始办到现在，接下来要交到你手里了。这份说明整理了日常工作、需要交接的账号和资料，以及几个需要你知道的实际情况，方便你尽快上手。\n\n## 一、日常工作\n\n诗社目前的日常工作主要有三项：\n\n1. **每周投稿征集和排版推送。**每周征集投稿，整理后排版，通过公众号推送。\n2. **每月一次线上读诗会。**每月组织一次线上活动，大家一起读诗、交流。\n3. **公众号运营。**公众号是诗社对外的主要窗口，推送和活动通知都通过它发布。\n\n这三项是诗社运转到现在的基本节奏。你接手后可以先按这个节奏走一段时间，熟悉之后再决定要不要调整。\n\n## 二、交接的账号和资料\n\n以下账号和资料会完整交给你：\n\n- **公众号后台**：包括登录账号和密码。\n- **投稿邮箱**：包括登录账号和密码，往来邮件都在里面。\n- **历次活动的存档文档**：往期读诗会和其他活动的记录。\n- **成员名单**。\n\n账号密码和历史资料都会完整交接，不会保留缺口。拿到之后，建议你逐一登录确认能正常使用。如果你打算修改密码，也可以按自己的习惯处理。\n\n## 三、几个需要说明的数字\n\n为了让你对诗社的真实状况有准确判断，有几个数字需要单独说明：\n\n**关于\"1,300 多人\"。**我们平时说诗社有 1,300 多人，这个数字指的是公众号的关注人数，不是实际参与活动的人数。\n\n**关于读诗会到场人数。**每次线上读诗会实际到场的通常是二三十人。这是读诗会的常态，不是哪一次特别冷清。\n\n**关于推送阅读量。**往期推送的阅读量差别很大，没有稳定的规律。我没有总结出哪类内容一定读的人多、哪类一定读的人少，所以也没办法给你一个可靠的参考标准。某一期阅读量高或低，不一定说明内容好坏，你不用因为单期数据过度调整方向。\n\n把这些情况讲清楚，是希望你在规划活动、对外介绍诗社时，用的是准确的数字。\n\n## 四、之后的安排\n\n我离开后不再参与诗社的日常运营。从交接完成开始，诗社的方向由你们决定。\n\n公众号要不要改版，读诗会要不要换形式、调频率，投稿和推送的节奏要不要变，都由你们自己定。你不需要沿用我的做法，也不需要征求我的意见。现有的流程只是到目前为止的做法，不是必须遵守的规定。\n\n## 五、最后\n\n诗社能走到今天，靠的是每一位投稿、读诗、到场的成员。现在把它交给你，我很放心。希望它在你们手里继续有诗可读，有人来读。\n\n祝一切顺利。\n\n（落款）\n（日期）"
+}

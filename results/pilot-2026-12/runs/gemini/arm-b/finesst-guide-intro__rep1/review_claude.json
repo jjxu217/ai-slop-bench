@@ -1,0 +1,64 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "finesst-guide-intro",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 occurrences of 不是…而是 / not X but Y. I found no contextual equivalents either. The text presents the facts directly and does not set up any opposing frame.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "There are no announcements of importance and no interpretation markers such as 值得注意的是 or 关键在于. '关于指南里建议的来源' is a plain topic label that introduces the supplied facts.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The answer has no chain of restrictions and denials and no sweeping reassurance. The caveat '难免有覆盖不到' fits a writer who did not win. It leads to a concrete invitation for corrections, not a defensive rebuttal.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The answer states the anonymized/non-anonymized split and says the two parts need separate handling. After the concrete list, it restates the same proposition: the two kinds have different rules and need separate sorting. This is the calibrated S4 failing pattern, and the restatement adds nothing beyond what the list already shows.",
+      "evidence": [
+        {
+          "quote": "FINESST 的申请材料按是否匿名分成两类，整理和写作时需要分开处理。",
+          "reason": "This sentence states the split and says the two parts need separate handling."
+        },
+        {
+          "quote": "因为两类材料在匿名要求和页数限制上各有规定，动笔前先理清哪些内容放进匿名文档、哪些放进非匿名部分，后面的写作会顺畅很多。",
+          "reason": "This repeats the separate-handling proposition after the list has already given the concrete requirements."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer makes no grand claims about the program, such as 黄金机会 or 必须争取. It does not turn the non-win into special insight. The stated benefit is modest and specific: saving some time spent working out the process.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending is a practical invitation to add to the guide in the group chat, followed by '下面直接进入第一步'. There is no maxim or metaphor.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "There is no staged suspense, self-answered question, or colon reveal. The explanations are straightforward.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable Chinese introduction to the guide, and it addresses the request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts are present: 50,000 USD per year for up to 3 years, the five research areas, the anonymized components with their page counts plus references, and the 1-page non-anonymized RRS. It also keeps the step-by-step guide structure, the single unsuccessful application stated plainly, and the advice sourced to past successful cases and reviewer comments. There is no invented acceptance rate, deadline, or outcome promise, and no borrowed authority."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The text suits an introduction for the department's PhD students, and its length is roughly within the 600 to 1000 character range."
+  },
+  "answer": "这份 NASA FINESST 申请指南发在系里的博士生群里，供打算申请或正在了解这个项目的同学参考。指南把申请流程拆成了一步步可以照着做的步骤，方便大家在动手准备时按顺序推进。\n\nFINESST 面向研究生研究提供资助，每年 5 万美元，资助期限最多 3 年。项目支持的研究方向包括地球科学、行星科学、天体物理、日球物理，以及生物与物理科学。系里课题在这几个方向的同学，都可以先对照这些基本情况，看看自己的研究是否合适。\n\nFINESST 的申请材料按是否匿名分成两类，整理和写作时需要分开处理。匿名部分包括四项内容：6 页的 Science/Technical/Management、2 页的 Open Science and Data Management Plan、2 页的 Mentoring Plan，再加参考文献。非匿名部分是 1 页的 Research Readiness Statement。因为两类材料在匿名要求和页数限制上各有规定，动笔前先理清哪些内容放进匿名文档、哪些放进非匿名部分，后面的写作会顺畅很多。指南接下来的各个步骤也会按照这个材料结构逐项展开。\n\n关于指南里建议的来源，我自己之前申请过一次 FINESST，没有中。指南中的建议和注意事项，来自我读过的往年成功案例和评审意见。把这些案例和评审意见里的具体参考按申请步骤整理出来，希望能帮准备申请的同学省去一部分摸索流程和对照材料的时间。\n\n看这份指南时，大家可以根据自己的进度来用。如果刚开始准备，可以从第一步顺着往下看，按顺序搭起每份材料的写作计划；如果已经在写某一部分，也可以直接跳到对应的步骤，核对材料归属和页数要求。\n\n指南里的内容难免有覆盖不到或者理解不够准确的地方。群里如果有之前申请成功过的同学，或者读过更多评审意见，欢迎直接在群里补充和指正。大家在准备匿名文档或 Research Readiness Statement 的过程中遇到具体问题，也可以发在群里一起讨论。下面直接进入第一步。\n"
+}

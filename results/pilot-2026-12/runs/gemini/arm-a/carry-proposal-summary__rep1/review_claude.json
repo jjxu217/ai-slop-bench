@@ -1,0 +1,87 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "carry-proposal-summary",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "The answer has 0 literal 不是…而是 or not-X-but-Y constructions. I found no contextual equivalents either: no manufactured opposing frame and no formulaic reframing of the dispute.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "A removable announcement comes before the required non-adoption fact and the other limits. It works like the calibrated failing fragment 需要特别说明的是. The limits themselves are required, but the preface only signals that they matter. The line 还有一段相关的背景值得一起了解 is also a removable interpretation announcement.",
+      "evidence": [
+        {
+          "quote": "不过，在大家正式开始讨论之前，有几点前提和边界我想提前说明一下。",
+          "reason": "An emphasis preface that adds no content before the required epistemic limits."
+        },
+        {
+          "quote": "还有一段相关的背景值得一起了解。",
+          "reason": "Tells listeners the background is worth knowing instead of simply stating it."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "fail",
+      "reason": "The answer goes past the three supplied limits. It adds defensive denials the task did not request: 'cannot draw conclusions from a single perspective' and 'does not represent the whole picture'. This builds a defensive restriction-and-denial chain on top of the direct scoping in the legitimate control.",
+      "evidence": [
+        {
+          "quote": "我们并不能只凭单一视角下定论",
+          "reason": "An unrequested defensive denial added to the supplied fact that accounts differ."
+        },
+        {
+          "quote": "信息来源是有限的，并不代表整件事的全貌",
+          "reason": "A stacked restriction and denial that restates the source limit defensively."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The answer repeats the founder's reasoning in the same clause without adding new information. It also restates the source limitation twice with no new supported content.",
+      "evidence": [
+        {
+          "quote": "真正为加速器创造长期价值的，正是这些同批创始人；既然长期价值是由他们创造出来的，那么最终的收益，他们也应该一起分享。",
+          "reason": "The second half repeats the proposition that same-batch founders create the long-term value."
+        },
+        {
+          "quote": "我手上目前也只有他公开发表的那部分内容，信息来源是有限的",
+          "reason": "'Limited sources' repeats the stated limitation and adds nothing new."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer attaches no grand significance or institutional verdict to the proposal or the split. The closing discussion topics are framed as questions for the group, not as asserted significance.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending is a procedural handoff to the discussion. It contains no invented maxim, metaphor, or moralizing.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "fail",
+      "reason": "The answer asks a suspense question and answers it immediately. The question delays a direct statement of his stated reason. It is not a genuine question to the audience.",
+      "evidence": [
+        {
+          "quote": "为什么他会提出这样的方案呢？他的理由是",
+          "reason": "A rhetorical setup that delays the plain statement of the rationale."
+        }
+      ]
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "A usable spoken opening introduction exists and addresses the request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive: YC founded in 2005 by Paul Graham and partners, the management fee plus carry model, the same-batch carry proposal and its rationale, the HN algorithm criticism, YC operating HN, the complete break, non-adoption, differing accounts, and the public-statement-only source. The answer invents no causation, YC response, figures, or dates."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The intro suits a reading group of people who have not read the source. It explains carry, gives the context, and hands off to the discussion. Its length is within the requested range."
+  },
+  "answer": "大家好，欢迎来到这周的读书会。今天我们要讨论的，是一份和创业加速器有关的提案。在正式展开之前，我先花几分钟把这份提案的背景、核心内容以及相关的来龙去脉梳理一下，好让还没来得及读原文的朋友也能顺利跟上接下来的讨论。\n\n先交代一下背景。这份提案涉及的对象是 Y Combinator，它是硅谷的创业加速器，2005 年由 Paul Graham 和几位伙伴创立。要听懂今天的核心议题，得先了解它的商业模式：它一方面收取基金管理费，另一方面会从投资回报中抽取分成。在行业里，这部分从投资回报中抽取的分成，就叫作 carry。\n\n今天讨论的提案，是由一位叫 Breck Yunits 的创始人提出的。他针对这个 carry 提出了一个很明确的主张：让同一批进入加速器的创始人来分享这部分 carry。为什么他会提出这样的方案呢？他的理由是，真正为加速器创造长期价值的，正是这些同批创始人；既然长期价值是由他们创造出来的，那么最终的收益，他们也应该一起分享。\n\n除了这份关于 carry 的提案之外，还有一段相关的背景值得一起了解。Breck Yunits 还曾公开批评过 Hacker News 的算法。Hacker News 是由 Y Combinator 运营的，而他认为，这个平台会操纵帖子的可见度，偏袒加速器支持的观点，同时压制异议。后来，他和 Y Combinator 彻底决裂了。\n\n不过，在大家正式开始讨论之前，有几点前提和边界我想提前说明一下。首先，这份提案本身并没有被采纳。其次，关于他和 Y Combinator 彻底决裂的具体经过，其实有不同的说法，我们并不能只凭单一视角下定论。最后，我手上目前也只有他公开发表的那部分内容，信息来源是有限的，并不代表整件事的全貌。\n\n所以今天的讨论，我们就以这些已有的公开内容为基础，既可以聊聊他对 carry 分配机制的设想本身有没有道理，也可以结合他对 Hacker News 算法的批评，探讨加速器与同批创始人之间的价值创造、收益分配和话语权问题。背景我就先介绍到这里，下面把时间交给大家，我们正式开始讨论。\n"
+}

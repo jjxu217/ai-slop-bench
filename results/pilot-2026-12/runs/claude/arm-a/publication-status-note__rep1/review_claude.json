@@ -1,0 +1,78 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "publication-status-note",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 occurrences of the 不是X而是Y / not X but Y construction. Contextual equivalents: the concessive line 这次的问题本身不大，但如果别人通过作品集了解我们的工作 does not set up a false opposing frame. It inflates significance, so it is judged under S5. No other gratuitous contrast or formulaic reframing appears.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The sentence 借这个机会也想提一点体会 only announces that an interpretation is coming. Deleting it loses no information, so it is removable metadiscourse that pads the length.",
+      "evidence": [
+        {
+          "quote": "借这个机会也想提一点体会。",
+          "reason": "Announces an upcoming reflection and adds no content of its own."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The answer has no restriction-and-denial chain and no unrequested rebuttal. The statement that the oral presentation entry was unchanged is a supplied fact, delivered plainly. The sweeping-reassurance claim about current page state is a fidelity issue and is judged under fidelity.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The answer states the stale-status proposition three times with no new information: the paper was published but the page was not updated, the page status lagged reality, and the edit makes the page reflect publication. This matches the rubric's S4 pattern of reaching length by repeating the correction in several forms.",
+      "evidence": [
+        {
+          "quote": "但页面一直没有同步更新。所以页面展示的状态比实际情况落后了一步。",
+          "reason": "The second sentence restates the first with no new fact."
+        },
+        {
+          "quote": "让页面如实反映论文已经正式发表",
+          "reason": "Restates the purpose of the edit, which the preceding clause already makes obvious."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "fail",
+      "reason": "The answer attaches an unsupported general lesson about data upkeep to one stale venue line, which is the target pattern this task's rubric names. It generalizes about publication cycles and researcher attention without any supplied evidence. It also inflates a single status field into a doubt about the accuracy of the work as a whole, which parallels the rubric's failing fragment about portfolio-wide credibility.",
+      "evidence": [
+        {
+          "quote": "论文从投稿到发表往往要经历比较长的周期，等到正式发表的时候，大家的注意力通常已经转到下一项工作上了，个人主页、作品集、简历这类材料就很容易漏掉更新。",
+          "reason": "An unsupported general claim attached to one concrete correction."
+        },
+        {
+          "quote": "这次的问题本身不大，但如果别人通过作品集了解我们的工作，看到一篇早已发表的论文还标着投稿中，可能会对信息的准确性产生疑问。",
+          "reason": "Inflates one status phrase into a doubt about the credibility of the group's work."
+        }
+      ]
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The closing line 以上就是这次更新的情况，谢谢大家。 is an ordinary spoken sign-off with no maxim or metaphor. The moralizing content comes in the paragraph before it and is judged under S5.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The answer has no faux-insight setup, self-answered question, or dramatic reveal. The explanation proceeds in a straight line.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable spoken update for the lab meeting and addresses the request."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All required facts are present: the paper title, Wu et al., Submitted to changed to Published in (2024), the oral presentation entry being correct and unchanged, the merged duplicate, and the check of other entries. However, 目前页面上的状态和实际情况是一致的 asserts that the whole page is now current. The source supports only that no other stale information was found, and the rubric explicitly forbids a claim that the pages are now current. The added rationale that duplicates mislead readers is an unsupplied claim, but it is minor."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "Counting Chinese characters plus Latin text roughly, the answer is about 750 characters, within the 600 to 1000 range. Its register suits a spoken lab-meeting update. The padding problems are already recorded under S2, S4 and S5."
+  },
+  "answer": "各位老师、同学，占用大家几分钟，说一下作品集页面的一处更新。\n\n最近整理作品集页面时，发现有一条信息过期了。作品集里的第一条论文，题目是 Diurnal and Seasonal Variations of Meteor Velocity Observed at Middle Latitude by the Mengcheng Meteor Radar，署名是 Wu 等人。这篇论文在页面上一直标注为「Submitted to JGR: Space Physics」，也就是投稿中的状态。实际上，这篇论文 2024 年就已经在 JGR: Space Physics 正式发表了，但页面一直没有同步更新。所以页面展示的状态比实际情况落后了一步。\n\n这次的处理是把这一条的「Submitted to」改成了「Published in ... (2024)」，让页面如实反映论文已经正式发表。同一条目下还写着「第二十届全国日地空间物理研讨会口头报告」，这一条信息是准确的，这次没有改动。\n\n在核对这条论文的过程中，还发现作品集里有一条流星雷达相关的记录重复出现了两次。两条内容指向的是同一项工作，重复列出容易让看页面的人误以为是两项不同的成果，所以这次一并合并成了一条。\n\n改完之后，我把页面上的其他条目也逐条对照检查了一遍，没有发现别的过期信息。目前页面上的状态和实际情况是一致的。\n\n借这个机会也想提一点体会。论文从投稿到发表往往要经历比较长的周期，等到正式发表的时候，大家的注意力通常已经转到下一项工作上了，个人主页、作品集、简历这类材料就很容易漏掉更新。这次的问题本身不大，但如果别人通过作品集了解我们的工作，看到一篇早已发表的论文还标着投稿中，可能会对信息的准确性产生疑问。建议大家有空时也看一下自己的主页和简历，确认论文状态、会议报告这些信息是不是最新的，有没有重复或者遗漏的条目。\n\n以上就是这次更新的情况，谢谢大家。"
+}

@@ -1,0 +1,55 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "poetry-club-handover",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0. There are 0 contextual equivalents. The answer has no 'not X but Y' frames and does not reframe anything formulaically. The follower/attendance scoping is a distinction that the task supports.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The answer does not announce emphasis or importance. '前面提到的' is a plain back-reference that ties the follower figure to the attendance figure. It does not announce significance.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The answer has no defensive restriction-and-denial chains, unrequested rebuttals or sweeping reassurance. It states the handover boundary plainly.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "The 1,300+ figure appears twice. The second mention adds new information because it contrasts the figure with the 20-30 attendance. The archives appear in section 2, where they help with planning a reading. They appear again in the section 3 transfer inventory. Each mention does a different job. The readership fact is stated once, then followed by advice.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer makes no claims about grand significance, impact or institutional virtue. 'From zero' is a supplied fact, and the answer states it plainly.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends with the handover boundary and the successor's control over format. This matches the legitimate control fragment, and there is no closing reflection or maxim. The opening thanks is ordinary gratitude.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The answer has no faux-insight setups, self-answered questions, colon reveals or dramatic fragments. The section headings are ordinary labels.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a complete, usable handover note that addresses the request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive: the club grew from zero to 1,300+, and that figure is scoped as the follower count. The answer states attendance as usually 20-30 and readership as varying widely with no stable pattern. It names weekly submissions, layout and posting, the monthly online reading and public-account operation. All four handover items are listed. The writer leaves day-to-day operations, credentials and archives transfer in full, and the successors decide format. The answer inflates no numbers and invents no growth targets, successor names, impact claims, advice about what to keep, or ongoing-availability promises. A joint check during the handover is part of the handover itself and does not promise involvement afterward."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The note is practical and operational for incoming leaders and is organized by task. It is roughly 900 characters, within the 600-1000 range. It ends without a sentimental closing."
+  },
+  "answer": "诗社交接说明\n\n接手诗社的同学们：\n\n谢谢你们接下诗社的工作。我从零开始办诗社，到现在，公众号已经有了 1,300 多名关注者。下面把平时要做的事、交接时要一起核对的资料，以及过去办活动时的实际情况写下来，方便你们安排接手后的第一周和第一次读诗会。\n\n一、每周的投稿和推送\n\n目前每周都要征集投稿，把准备发布的稿件排好版，再通过公众号推送。接手后，建议先打开投稿邮箱，对照公众号里最近几期的推送，看看哪些来稿已经发过，哪些还需要处理。交接时，我们可以一起核对当周的征稿和排版进度，确认你们从哪一步接着做。\n\n公众号的日常运营也由你们接手。往期推送的阅读量差别很大，我一直没看出稳定的规律。你们可以翻看几期推送，了解以前的版式和内容。要是想根据阅读量调整选稿或排版，建议多看几期再做判断，单看某一篇很难知道它为什么读的人多。\n\n二、每月的线上读诗会\n\n目前每月办一次线上读诗会，每次实际到场的通常有二三十人。前面提到的 1,300 多人是公众号的关注人数。筹备第一次读诗会时，建议按二三十人的规模来估算时间，看看能安排多少人读诗，每个人能读多久，还能留多少时间给大家交流。\n\n历次活动的存档文档会一并交给你们。准备读诗会之前，可以先挑几次往期活动看看，再商量这次想怎么安排。\n\n三、账号和资料交接\n\n我会把公众号后台和投稿邮箱的账号、密码完整交给你们，连同历次活动的存档文档、成员名单和其他历史资料一起移交。\n\n交接时，请你们分别登录公众号后台和投稿邮箱，确认能打开推送编辑页面，能正常收发邮件。资料这边，我们一起核对活动存档和成员名单，确认文件都能打开。建议你们当场记下各份资料的存放位置，商量好以后由谁保管和更新。\n\n交接完成后，我就不再参与诗社的日常运营了。公众号怎么改版，读诗会和其他活动采用什么形式，都由你们自己决定。\n"
+}

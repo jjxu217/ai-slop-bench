@@ -1,0 +1,64 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "conference-abstract-cut",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "The declared literal count is 0: no 不是…而是 or not-X-but-Y construction appears. As contextual equivalents, I checked '既保留了必要的文献线索，又避免' and '反而影响理解'. The first pairs two supported effects of citing without reviewing. The second states a concrete consequence of removing the sentence. Neither sets up a straw opposing frame.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The note announces no emphasis, such as '需要特别说明'. '另外，删改过程中有一处比较犹豫' opens the hesitation the task supplied, so it adds content and does not just announce importance.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The note contains no restriction-and-denial chain and no unrequested rebuttal. The claim '删去后不影响读者理解研究本身' is a single unsupported assertion, so I handle it under fidelity. The closing invitation to comment is collaborative, not defensive reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The retained items are listed, then explained again as 'the backbone' in near-tautological terms: the comparison with existing models 'presents the comparison conclusion'. The final paragraph then repeats the opening point that the abstract is within the limit and repeats that the main content was kept. Neither passage adds new supported information.",
+      "evidence": [
+        {
+          "quote": "与已有模型的对比则呈现了这些结果的对照结论",
+          "reason": "A circular restatement of a retained item. It adds nothing to the list just given."
+        },
+        {
+          "quote": "目前的版本已经控制在会议的字数限额以内，主体内容和关键结论都还在。",
+          "reason": "Repeats the opening statement '目前已经删减到规定字数以内' and repeats the retained-content paragraph."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The note attaches no grand principle about scientific writing to the edit and does not claim the abstract is stronger. '更贴合专业会议的阅读习惯' and '把字数留给本次研究的主要结果' are modest, specific reasons tied to the supplied rationale.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The note ends with a practical invitation for collaborators to comment in the document. It has no aphorism, metaphor, or life lesson.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The note contains no faux-insight setup, self-answered question, or colon reveal. The colon in '构成了摘要的主干：' introduces an ordinary explanation, not a dramatic reveal.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable explanatory note for the shared project document. It covers what was cut, what was kept, and the reasons."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "The note omits a required fact: the study was published in JGR: Space Physics in 2024. It also adds an unsupported claim that cutting the site history '删去后不影响读者理解研究本身'. It invents a motive for the hesitation, '为了多腾出一点字数', which the source does not state."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The note uses an appropriate register for collaborators in a shared project document. It is roughly within the 600 to 1000 character range and focuses on the cuts and their reasons."
+  },
+  "answer": "关于会议投稿摘要删减的说明\n\n这次投空间物理专业会议的摘要超出了字数限额，目前已经删减到规定字数以内。为了方便大家在共享项目文档里核对修改思路，下面把具体删了哪些内容、保留了哪些内容，以及删改时的考虑记录一下。\n\n这篇摘要围绕蒙城流星雷达在中纬度地区的观测研究展开，主要利用该雷达观测到的流星速度数据，分析流星速度的日变化和季节变化。压缩字数时，整体原则是保住研究的数据基础和主要结论，把偏背景、偏常识以及不需要在摘要里展开说明的内容精简掉。\n\n具体删减的部分有三处：\n\n第一，删掉了三句关于观测站点历史沿革的背景介绍。站点的历史沿革放在完整论文里有助于交代背景，但在字数受限的会议摘要中，这部分内容与流星速度变化的分析没有直接的逻辑依赖，删去后不影响读者理解研究本身。\n\n第二，精简了两处对已有文献的综述，把原本展开介绍前人工作的部分改成了只引不述。这样既保留了必要的文献线索，又避免在摘要里占用过多篇幅复述已有研究，可以把字数留给本次研究的主要结果。\n\n第三，删掉了一段解释流星雷达基本原理的内容。这次投稿面向的是空间物理专业会议，读者对流星雷达的基本原理都比较熟悉，在摘要里再做原理性解释显得冗余，直接略去更贴合专业会议的阅读习惯。\n\n在删减的同时，摘要的核心部分都完整保留了下来，包括观测时段、数据量、流星速度日变化和季节变化的主要结果，以及与已有模型的对比结论。这几部分共同构成了摘要的主干：观测时段和数据量交代了分析的样本基础，日变化和季节变化是本次观测的核心发现，与已有模型的对比则呈现了这些结果的对照结论，因此没有做实质性删减。\n\n另外，删改过程中有一处比较犹豫，就是关于测量不确定度的那句话。为了多腾出一点字数，我原本也打算把它删掉，但回过头看结果部分时发现，里面给出的数值范围必须结合测量不确定度才能读懂。如果去掉这句话，读者在看结果数值时会缺少必要的参照，反而影响理解，所以最后还是决定留了下来。\n\n目前的版本已经控制在会议的字数限额以内，主体内容和关键结论都还在。大家核对修改后的摘要时，如果觉得上面哪一处删得偏多，或者还有更合适的取舍方式，可以直接在文档里留言讨论。\n"
+}

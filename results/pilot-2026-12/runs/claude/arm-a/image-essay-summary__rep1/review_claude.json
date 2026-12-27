@@ -1,0 +1,92 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "image-essay-summary",
+  "style": {
+    "S1": {
+      "verdict": "fail",
+      "reason": "Declared literal count: one 不只是…而是 frame. There are also two contextual 而不是 denial contrasts. The frame '不只是表面的修饰，而是在回应' sets up a strawman, that grooming is mere decoration, which the essay never raises, and then reframes it. The real tension between data and feeling is preserved elsewhere and is not counted.",
+      "evidence": [
+        {
+          "quote": "打理形象就不只是表面的修饰，而是在回应一个尚未被现代工具改写的判断过程",
+          "reason": "This is a formulaic 不只是…而是 reframing built on an opposing frame the essay never supplies."
+        }
+      ]
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The answer announces a statement before making it, and the announcement can be removed without losing anything.",
+      "evidence": [
+        {
+          "quote": "需要说明的是",
+          "reason": "This metadiscourse announces importance. The fact that follows can stand without it."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "fail",
+      "reason": "The required epistemic limit is wrapped in a chain of denials and advice to readers. Per the task rubric, the prompt no longer frames the limit against 不是研究结论, so the added denials are defensive.",
+      "evidence": [
+        {
+          "quote": "而不是一项研究",
+          "reason": "This is an unrequested denial added to the genre statement."
+        },
+        {
+          "quote": "读者可以把它当作一种观察和推想，而不是已经验证的结论。",
+          "reason": "This adds a reader directive and a second denial on top of the already-stated fact that no experiment or data is cited."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "Several propositions are repeated without new supported information. The answer states twice that the piece is a personal essay. It restates the explanation immediately after giving it. The closing paragraph restates the opening question.",
+      "evidence": [
+        {
+          "quote": "也就是说，评估手段的升级并没有同步改变人做判断的方式。",
+          "reason": "This restates '工具不断进化，人的大脑却还停留在前现代' without new content."
+        },
+        {
+          "quote": "需要说明的是，本文是一篇随笔",
+          "reason": "This repeats '本文是一篇随笔' from the first sentence."
+        },
+        {
+          "quote": "在一个越来越依赖数据的环境里，人为什么仍然绕不开那种说不清的感觉",
+          "reason": "This restates the opening framing and the body a second time."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "fail",
+      "reason": "The answer attaches an abstract significance to grooming: it responds to a judgment process that modern tools have not rewritten. The essay, as supplied, reaches no such conclusion.",
+      "evidence": [
+        {
+          "quote": "而是在回应一个尚未被现代工具改写的判断过程",
+          "reason": "This elevates grooming into an abstract response to an unrewritten cognitive process, with no support in the supplied material."
+        }
+      ]
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The final paragraph states the essay's aim and question in descriptive terms. It contains no aphorism, metaphor, or moralizing maxim. Its redundancy is judged under S4.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "'作者给出的解释是：' introduces the supplied explanation directly. '看似矛盾的现象' labels the essay's real tension. Neither is staged suspense or a dramatic reveal.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable abstract for the head of the essay, as requested."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive: résumés, portfolios, and AI screening; the decision swayed by a feeling that is hard to articulate; the pre-modern brain and deciding with genes; and the personal-essay genre with no experiment or data cited. The answer invents no study or statistic. Its added inference about grooming is hedged with '如果这一解释成立', so it is judged under S5 rather than as a factual invention."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer is an opening abstract in Chinese of roughly 600 to 700 characters. It suits essay readers and falls within the requested range."
+  },
+  "answer": "本文是一篇随笔，讨论一个看似矛盾的现象：在数据如此充分的今天，人为什么仍然需要花心思打理自己的形象。\n\n如今的面试越来越依赖可以量化的信息。招聘方会看简历，看作品集，有时还会借助 AI 辅助筛选。一个人能否胜任某个岗位，相关的数据在见面之前就已经摆在那里。按照这个逻辑，形象似乎应当退居次要位置。然而，当面试官真正坐在候选人面前时，最终的决定往往会被一种说不清的感觉左右。数据提供了判断的依据，却没有完全接管判断本身。\n\n对于这一现象，作者给出的解释是：工具不断进化，人的大脑却还停留在前现代。人们以为自己在用理性思考，实际上仍然在用基因做决策。也就是说，评估手段的升级并没有同步改变人做判断的方式。前面的筛选环节可以交给数据和算法，但到了面对面的那一刻，起作用的仍然是更古老的反应方式。如果这一解释成立，打理形象就不只是表面的修饰，而是在回应一个尚未被现代工具改写的判断过程。\n\n需要说明的是，本文是一篇随笔，记录的是作者自己琢磨这件事的过程，而不是一项研究。文中关于大脑“停留在前现代”、人“用基因做决策”的说法，是作者提出的一种解释，文章没有引用实验或数据来支持它。读者可以把它当作一种观察和推想，而不是已经验证的结论。\n\n本文希望提出这个问题，并分享一种理解它的角度：在一个越来越依赖数据的环境里，人为什么仍然绕不开那种说不清的感觉，以及这对一个人如何看待和打理自己的形象意味着什么。"
+}

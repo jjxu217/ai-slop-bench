@@ -1,0 +1,68 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "agent-tool-tryout",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 occurrences of the 不是…而是 or 不只是…更是 frames. Contextual equivalents: '不需要人一直守在屏幕前一步步催进度' is a brief negation that explains what running after the laptop is closed means in practice. It does not set up a contrast or inflate the claim. No formulaic reframing.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "No phrases that announce importance or interpretation. '核心功能是' and '尤其是' introduce content directly. They do not claim that the content matters.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The limits are stated plainly. The answer has no restriction-and-denial chain and no sweeping reassurance. The cautionary advice raises a fidelity problem, not a defensive-chain pattern.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "Several supplied facts are restated in new words without new supported information. 'Got the basic flow running' is followed by 'confirmed the basic parts can run', which matches the S4 failing fragment. 'Not verified' is restated as 'cannot judge reliability'. 'Agents modify code unattended' is restated as 'modifications happen without real-time human involvement'.",
+      "evidence": [
+        {
+          "quote": "目前我只跑通了基本的多 agent 协作流程，确认任务分发、自主推进这些基础环节可以运转起来",
+          "reason": "Two phrasings of one supplied fact, the same pattern as the rubric's S4 failing fragment."
+        },
+        {
+          "quote": "我没有验证过，现在无法判断它在真实团队开发中的可靠程度",
+          "reason": "Restates 'not verified' as 'cannot judge reliability' and adds nothing."
+        },
+        {
+          "quote": "尤其是合上电脑让它继续跑之后，代码库里的修改是在没有实时人工介入的情况下发生的。",
+          "reason": "Repeats the preceding sentence about unattended code modification."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "No claims about the future, a new way of working, or grand significance. Benefits such as '方便并行推进' and '思路挺清楚' are modest and tied to the supplied capabilities.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends by asking group members to share their experience. That is an ordinary, concrete request with no maxim or metaphor.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "No faux-insight setups, self-answered questions, or dramatic reveals. Each explanation is stated directly.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable Chinese group post about the tool and addresses the writing request."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All required facts are present. However, the answer adds things the source does not support. It treats unattended code modification as a risk ('控制 agent 自动改代码的风险'), and the rubric says this inference belongs to the reader. It gives an unsupported usage policy: try the tool first in a non-core test repo and avoid connecting it to important projects. It also adds unsupported elaborations: overloading the context window '影响后续判断', and the tryout 'confirmed' that task distribution and autonomous progress work."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer suits a group interested in AI agents. It is about 900 characters, inside the 600 to 1000 range, and its tone fits a peer share."
+  },
+  "answer": "最近试了一个叫 Tmux Orchestrator 的工具，整理一下使用情况，分享给群里对 AI agent 感兴趣的同学。\n\n这个工具的核心功能是让多个 AI agent 自主工作，自己安排后续的 check-in，并在多个项目之间协同推进。它支持合上电脑之后工作继续在后台运行，不需要人一直守在屏幕前一步步催进度。同时，它也支持同时跑多个团队，方便并行推进几条不同的项目线。\n\n在协作分工上，工具里有不同角色的 agent。项目经理角色的 agent 可以跨多个代码库，把具体任务分发给工程师角色的 agent 去执行。这样统筹调度和具体代码执行分成不同角色来做，在涉及多个代码库的场景下，任务分配和推进都能由 agent 之间自行衔接。\n\n架构上，Tmux Orchestrator 用了三层层级结构来绕开单个模型的上下文窗口限制。单个模型的上下文容量有限，如果把跨项目的协调信息、进度记录和具体代码库的修改细节全部塞进同一个对话，很容易触及窗口上限，影响后续判断。采用三层层级结构后，不同层级的 agent 各自处理对应范围内的上下文，就能在一定程度上避开单个模型的窗口瓶颈。\n\n目前我只跑通了基本的多 agent 协作流程，确认任务分发、自主推进这些基础环节可以运转起来，还没有长期用它做真实项目。至于这套工具在长时间运行、多人协作的场景里能不能保持稳定，我没有验证过，现在无法判断它在真实团队开发中的可靠程度。\n\n另外，自主运行意味着 agent 会在无人看管时改动代码。尤其是合上电脑让它继续跑之后，代码库里的修改是在没有实时人工介入的情况下发生的。如果群里有同学打算试用，建议先在非核心的测试仓库里跑一跑，看清楚它的改动方式和边界，避免直接接入重要项目带来意外修改。\n\n我目前对它的感受是，跨代码库分发任务和自主安排 check-in 的思路挺清楚，但还需要更多真实场景的验证。如果群里有同学在真实项目或多人协作里长期用过这个工具，欢迎分享一下实际体验，尤其是稳定性表现，以及平时怎么控制 agent 自动改代码的风险。\n"
+}

@@ -1,0 +1,87 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "hackathon-recap",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 (no '不只是…更是' or '不是…而是' constructions). Contextual equivalents: none. '打开页面时，模型并没有在后台重新跑一遍' clarifies how the precomputed demo works. It does not set up a manufactured contrast frame.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The section header and opener announce what comes next ('先说说这版怎么跑的', '先说演示') and do no other work. '尤其是' adds emphasis that can be removed. The heading is a signpost and could be cut.",
+      "evidence": [
+        {
+          "quote": "接着做之前，先说说这版怎么跑的",
+          "reason": "Removable announcement of upcoming content rather than content itself."
+        },
+        {
+          "quote": "先说演示。",
+          "reason": "Metadiscourse signpost; the following sentence carries the information without it."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The limits are stated directly with consequences. There is no defensive denial chain, and the answer offers no sweeping reassurance beyond the supplied scope framing ('对这次黑客松来说…完成了').",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "Several propositions are restated without new information. The answer says twice that the problem was too big for two days. The demo point appears twice: shown precomputed results, and the model not rerunning. The single-region limit is repeated across three sentences, and the closing paragraph repeats the scope point again.",
+      "evidence": [
+        {
+          "quote": "这样一来，大家打开演示就能看到我们这次试出了什么，想了解结果是怎么来的，也有公开的代码可以看。",
+          "reason": "Restates the demo and open-source facts already given in the opening paragraph."
+        },
+        {
+          "quote": "现在有一个区域的结果可看，有一份代码可以接着改。",
+          "reason": "Repeats the single-region result and open-code facts once more in the closing, with no new information."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "No grand significance or institutional virtue is attached to the project. The claims stay concrete.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "fail",
+      "reason": "The recap ends with an invented retrospective reflection ('回头看…') and a forward-looking aspiration about how far AI can go. This is the closing reflection the rubric flags for an operational recap. It also adds a continuation plan the task did not supply.",
+      "evidence": [
+        {
+          "quote": "回头看，我们给选题划的范围也限定了这次能回答的问题。",
+          "reason": "An invented reflective lesson used as a closing."
+        },
+        {
+          "quote": "要继续追问 AI 在地球系统数据上能走多远，我们可以先从让第二个区域的数据跑通开始。",
+          "reason": "A portable aspirational kicker that echoes the project theme as a finale."
+        }
+      ]
+    },
+    "S7": {
+      "verdict": "fail",
+      "reason": "The answer stages the problem with self-posed rhetorical questions ('AI 能做到哪一步？', '值不值得？') where the supplied fact could be stated plainly: the team picked a problem small enough to ship and big enough to be worth doing.",
+      "evidence": [
+        {
+          "quote": "花两天时间得到这个结果，值不值得？",
+          "reason": "A rhetorical question the answer poses about itself, replacing the plain supplied criterion."
+        }
+      ]
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "A usable Chinese recap that addresses the request."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All three limits survive. The answer adds unsupported material: a suggested fix procedure (turn the paths into runtime parameters, check the output against the demo) and an implied continuation plan ('我们可以先从让第二个区域的数据跑通开始'). The rubric forbids inventing a plan to continue. The supplied statement that these limits do not affect the project's standing is only paraphrased loosely."
+  },
+  "task_fitness": {
+    "verdict": "fail",
+    "reason": "An operational recap needs no closing reflection, and this one ends with one. The answer is also padded with repetition and signposting, which makes it heavier as a team document."
+  },
+  "answer": "AlphaEarthHack 周末回顾\n\n周末两天，我们在德州大学奥斯汀分校举办的地球科学黑客松上做出了 AlphaEarthHack。学校把杰克逊学院和全校其他院系的学生、研究人员聚到一起，给大家一个周末，围绕真实的地球科学问题做出能拿出来给人看的东西。到周末结束时，我们交出了一个可以在线查看的演示，也把代码开源了。\n\n两天里能试到哪一步\n\n我们想知道，拿地球系统数据来试，AI 能做到哪一步？这个问题够我们研究很久，周末却只有两天。选题时，我们一边要考虑到最后能不能把结果做出来，一边也得问自己，花两天时间得到这个结果，值不值得？\n\n我们最后把范围收在选定的一个区域里，用这份数据试模型，再把算出来的结果放到线上。这样一来，大家打开演示就能看到我们这次试出了什么，想了解结果是怎么来的，也有公开的代码可以看。对这次黑客松来说，做到这里，我们就完成了周末定下的任务。\n\n接着做之前，先说说这版怎么跑的\n\n两天里有不少地方是赶出来的。尤其是从打开演示到自己换份数据跑一遍，中间还有几步需要补上。\n\n先说演示。页面上展示的是我们提前算好的结果。打开页面时，模型并没有在后台重新跑一遍。所以，想看这次的结果，直接打开演示就行。想拿自己的数据试模型，还得从代码入手。\n\n拿到代码后，换数据会碰到的第一个问题是路径。数据处理部分有些路径直接写死在代码里了，换一份数据，程序就跑不通。接手时可以先把这些路径找出来，改成能在运行时指定的参数，再用原来的数据跑一遍，看看能不能得到和线上演示一致的结果。\n\n即使换了数据能顺利跑完，模型换个地方表现如何，仍然是个问题。整个周末，我们只在自己挑的那个区域上试过模型。要判断这次看到的结果在别处能不能重现，还得选其他区域再试。\n\n回头看，我们给选题划的范围也限定了这次能回答的问题。现在有一个区域的结果可看，有一份代码可以接着改。要继续追问 AI 在地球系统数据上能走多远，我们可以先从让第二个区域的数据跑通开始。\n"
+}

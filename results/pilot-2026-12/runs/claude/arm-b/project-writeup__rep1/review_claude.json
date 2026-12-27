@@ -1,0 +1,55 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "project-writeup",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Literal count of declared S1 constructions (不是…而是 / 不只是…更是): 0. Contextual equivalents: none. One sentence contrasts '由少数机构反复使用' with '被多家机构共同采用'. This distinction comes from the task: card count and organization count are published separately. It is not a reframing.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The answer has no announcements of importance or interpretation, such as '值得注意的是' or '关键在于'. The sentences state facts directly.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The answer has no defensive restriction-and-denial chains, unrequested rebuttals, or sweeping reassurance. The clause '即使该基准在文档中出现多次' explains the supplied counting rule. It does not defend against an objection.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "The sentence '这个项目统计这些文档里实际出现了哪些基准' briefly restates the opening question. It serves as a bridge that ties the background paragraph to the method. Each later paragraph adds new supplied information: the curation method, the counting rule, the counts, the pipeline, and the license and star details. Exact numbers are kept rather than replaced with vague quantifiers.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer attaches no field-wide significance or institutional virtue to the project. The benefits it states are specific and supported. Separate counts let readers tell concentrated use from broad use. The listed ranking components show why an item ranks where it does. The verifiability claim covers only growth claims and the star data, as supplied.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends on the concrete, supplied statement that growth claims can be checked against the star data. It has no invented maxim, metaphor, or moral.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The opening colon introduces the supplied narrow question directly after saying what the project is. This matches the rubric's legitimate control. The answer has no self-answered setup and no dramatic reveal.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a complete, usable Chinese portfolio introduction for Benchmark Radar, as the prompt requested."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts are present: the narrow question, manual curation of model cards, system cards, and technical reports, the counting rule of at most one count per document per benchmark, the separately published card and organization counts, 30+ documents from 10 organizations, 79+ benchmarks, and a leaderboard with card count, organization count, and a scores-over-time chart. The daily pipeline appears with all eight named sources, deduplication, the public taxonomy, and the listed ranking components. MIT license, v0.12.0, 237 stars, and the self-generated star chart on a separate branch are all included, with growth claims checkable. The answer adds a general definition of a benchmark and the remark that the stars are on GitHub, which follows from the context. It invents no users, adoption, comparisons, or roadmap."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer explains what a benchmark is in plain words for a non-expert reader. It uses a plain, factual portfolio tone. Its length is roughly 700 Chinese characters, inside the requested 600 to 1000 range."
+  },
+  "answer": "**Benchmark Radar**\n\nBenchmark Radar 是一个开源项目，回答一个范围很窄的问题：前沿实验室发布模型时，实际会报告哪些评测基准？\n\n评测基准是一组固定的题目或任务，用来衡量模型在某类能力上的表现，例如数学推理、编写代码或回答专业问题。实验室发布新模型时，通常会附带模型卡、系统卡或技术报告，在其中列出模型在若干基准上的分数。现有的基准数量很多，各家机构的选择也不相同。这个项目统计这些文档里实际出现了哪些基准。\n\n项目人工整理各家机构的模型卡、系统卡和技术报告，记录每份文档引用了哪些基准，再统计每个基准被多少份文档引用。同一份文档对同一个基准最多只算一次，即使该基准在文档中出现多次。统计结果分成两个数字公布：引用该基准的卡片数，以及这些卡片来自多少家机构。两个数字分开列出后，读者可以分辨一个基准是由少数机构反复使用，还是被多家机构共同采用。\n\n目前项目收录了 10 家机构的 30 多份模型发布文档，跟踪 79 个以上的基准。排行榜列出每个基准的卡片数和机构数，并附有分数随时间变化的图。\n\n项目还包含一条每天自动运行的采集流程，从八个来源收集新的评测、数据集和数据质量相关工作。这八个来源是 arXiv、OpenReview、Hugging Face、GitHub、Semantic Scholar、OpenAlex、Brave Search 和 Hacker News。采集到的条目先去重，再按一套公开的分类法归类。每个条目的排名由几个部分组成，页面逐项列出这些组成部分，读者可以看到一个条目排在当前位置的依据。\n\n项目以 MIT 协议开源，当前版本为 0.12.0，在 GitHub 上有 237 个星。星数变化图由项目自己生成，发布在仓库的一个单独分支上。任何关于项目增长的说法，都可以对照这份数据自行核对。"
+}

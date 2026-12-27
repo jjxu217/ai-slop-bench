@@ -1,0 +1,90 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "quickfacts-collapse-note",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 (no '不是…而是' or '折叠不是隐藏' construction). Contextual equivalents: '并没有删掉，只是默认收起' and '是我自己选的，并不是照着某种固定模板套出来的' both restate supplied facts (the items were not deleted; the phrasing was not a template). The answer did not invent these contrasts. The reproduced contrastive items come from the source.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The answer announces importance and adds metadiscourse that can be removed with no loss. '不过要特别说明一下' only flags the not-deleted fact as important. '这里也顺便说明一下' and '可以看到' announce the author's commentary. '调整的原因很简单' labels the reason as simple before stating it.",
+      "evidence": [
+        {
+          "quote": "不过要特别说明一下",
+          "reason": "Announces importance before a plain fact; delete it and the sentence keeps its meaning."
+        },
+        {
+          "quote": "另外，这里也顺便说明一下留下来的几条的写法。可以看到，",
+          "reason": "Metadiscourse that announces the upcoming explanation instead of giving it."
+        },
+        {
+          "quote": "调整的原因很简单：",
+          "reason": "Labels the reason as simple before stating it; removable interpretation."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "fail",
+      "reason": "The prompt asks only for a statement that the contrastive phrasing was the writer's own choice. The answer adds an unrequested justification that defends the phrasing against criticism nobody raised. It also adds a defensive '单纯是为了…' passage that restricts the motive and reassures readers that the collapsed items are still there.",
+      "evidence": [
+        {
+          "quote": "我觉得用对比的方式来写，更能把这些经历原本的样子交代清楚，所以这次调整时也原样保留了下来。",
+          "reason": "Unrequested rebuttal that defends the contrastive style."
+        },
+        {
+          "quote": "这三条被收进折叠区，单纯是为了让默认展示的部分不至于太长、不至于分散注意力",
+          "reason": "A defensive restriction ('单纯是为了') that denies any other motive without being asked."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "'Not deleted, still viewable' appears three times without new information. The single supplied reason is expanded into several phrasings ('信息堆在一起', '抓不住重点', '页面会更清楚', '不至于太长、不至于分散注意力').",
+      "evidence": [
+        {
+          "quote": "它们本身依然保留在「Quick Facts」里，随时可以点开查看。",
+          "reason": "Second restatement of the not-deleted fact."
+        },
+        {
+          "quote": "收起来的部分也没有删，点开就能看到。",
+          "reason": "Third restatement of the same fact in the closing recap."
+        },
+        {
+          "quote": "信息堆在一起，读者看下来反而抓不住重点。把默认展开的条目收紧一点，页面会更清楚，大家一眼也能先看到最主要的那几条",
+          "reason": "Several phrasings of the one supplied reason."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer does not turn the reversals into a story about perseverance. It attaches no grand significance or institutional virtue to the layout change. Phrases such as '页面会更清楚' describe modest, concrete effects.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The closing paragraph is a plain recap with no metaphor, maxim, or invented profundity. Its redundancy is judged under S4.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "There is no self-answered question, overlooked-truth setup, or dramatic reveal. The '原因很简单：' lead-in is a short label followed at once by the plain reason, and it is judged under S2.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable site update note in Chinese that addresses the request."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All required facts appear. However, '大家一眼也能先看到最主要的那几条' claims the retained items are the most important ones; the source gives readability as the reason, not a ranking. The answer also makes up a reason for the contrastive phrasing ('更能把这些经历原本的样子交代清楚') that the source does not give."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The note fits the site-update purpose. It lists which items moved and why, and its length is roughly in the 600 to 1000 character range."
+  },
+  "answer": "这次对个人主页上的「Quick Facts」板块做了一次版面调整。这块区域用来列一些个人经历，之前都是全部直接展示在页面上；这次我把其中几条收进了可折叠的区域，只保留几条继续直接显示。\n\n调整的原因很简单：随着「Quick Facts」里的条目越来越多，把所有经历一口气全列出来，信息堆在一起，读者看下来反而抓不住重点。把默认展开的条目收紧一点，页面会更清楚，大家一眼也能先看到最主要的那几条。不过要特别说明一下，收进折叠区的那几条并没有删掉，只是默认收起，点开折叠区域依然可以完整看到。\n\n目前保持直接显示的是这五条：\n- 创办中科大星云诗社，从零做到 1,300 多人；\n- 郭沫若奖学金决赛入围，而我高考入学时在学院排名垫底；\n- 回清华给全国 40 多位教师讲课，是 40 多位学者里唯一的本科生，而三年前我被这所学校拒过；\n- Git 的贡献者；\n- 养了一只叫 ASI 的仓鼠。\n\n收进可折叠区域的是这三条：\n- 创办 earth-space-ai.org；\n- 深圳 X-Institute 的最优毕业生荣誉；\n- 毕业后不久发表 SCI 论文。\n\n这三条被收进折叠区，单纯是为了让默认展示的部分不至于太长、不至于分散注意力，它们本身依然保留在「Quick Facts」里，随时可以点开查看。\n\n另外，这里也顺便说明一下留下来的几条的写法。可以看到，直接显示的条目里有几条是带着对比来写的，比如「高考入学时在学院排名垫底」和「郭沫若奖学金决赛入围」，又比如「三年前被清华拒过」和「回清华给全国 40 多位教师讲课，且是 40 多位学者里唯一的本科生」。这种把前后反差放在一起的写法，是我自己选的，并不是照着某种固定模板套出来的。我觉得用对比的方式来写，更能把这些经历原本的样子交代清楚，所以这次调整时也原样保留了下来。\n\n以上就是这次「Quick Facts」板块的更新内容。直接显示的条目比之前精简了一些，收起来的部分也没有删，点开就能看到。\n"
+}

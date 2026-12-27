@@ -1,0 +1,55 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "cv-page-merge",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0. I found no contextual equivalents either. The 但 clause in the publications paragraph explains a real limitation of the hand-written list. It does not set up a gratuitous opposing frame or a formulaic reframing.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The answer contains no emphasis or interpretation announcements, such as statements that something is worth noting or important. Each sentence states a change or a mechanism.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "There are no defensive restriction-and-denial chains, no unrequested rebuttals, and no sweeping reassurance. The admission about the duplicate sections is stated plainly.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "\"每个小节各保留一份\" restates the merge once in a sentence that also says the three-section structure is kept. That adds information, and it falls short of the failing triple-phrasing fragment. The final sentence of the mechanism paragraph states the supplied consequence (no manual edits). It does not repeat the reading mechanism. The five reviewer venues are distinct additions.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The auto-rendered list is described only through its supplied mechanism and consequence. The answer makes no claims about rigor, maintainability, self-maintenance, or institutional virtue.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The entry ends on the concrete reviewer-record update. There is no maxim, metaphor, or moralizing closing line.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "There are no self-answered questions, colon reveals, or staged insights. \"才发现\" reports the actual discovery during this cleanup and does not stage a dramatic reveal.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable blog changelog entry and addresses the request."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "The answer invents an event. It says the writer compared the hand-written list with the publications directory and only then saw that the list was stale (\"这次把它和网站的 publications 目录一对照，才看出这份列表已经过时了\"). The prompt says only that the list was stale. The rubric forbids invented validation steps, and this comparison is an unsupported checking step and discovery narrative. \"发表列表也有些日子没更新了\" adds an unsupported claim about how long the list went without updates. The rest of the required facts survive: the merged sections, the self-implicating cause, the five named publications, the publications-directory mechanism, and the five reviewer invitations."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The entry suits a personal blog changelog in tone and structure. By rough count it runs about 600 characters, at the lower end of the requested 600 to 1000 range. Approximate length does not create a hidden cutoff."
+  },
+  "answer": "个人网站更新｜合并简历页的重复小节，更新发表列表和审稿记录\n\n这次整理个人网站的简历页，我才发现「工作经历」「教育」「技能」这三个小节在同一页上各出现了两次。前后两次改版时，我每次都往简历页里加了一遍这三个小节。第二次改版时，上一版加的内容还留在页面上，我却一直没发现这两份内容放在了同一页里。\n\n现在，我把两处「工作经历」合并到了一起，「教育」和「技能」也分别做了合并。页面上仍然按这三个小节来组织内容，每个小节各保留一份。\n\n发表列表也有些日子没更新了。以前我把论文条目直接写在简历页里，当时手写的那份列表只有两条。这次把它和网站的 publications 目录一对照，才看出这份列表已经过时了。目录里收录的论文要多得多，但往目录里添加论文并不会更新手写在简历里的条目。\n\n这次我把手写的两条换成了从 publications 目录自动渲染出来的完整列表。现在打开简历页，已经可以在发表列表里看到 MicroVerse、MatrAIx、ASI-Bench、ESM-bench、ResearchClawBench 等论文。\n\n以后更新论文时，我只需要把新论文加到 publications 目录里。简历页在生成发表列表时会读取这个目录，新加的论文也就会自动出现在页面上。这样，更新完目录就不用再回到简历页，手动把同一篇论文加进发表列表了。\n\n这次还更新了简历页上的审稿记录，补上了我收到的审稿邀请，分别来自 TNNLS、CSUR、TOSN、COLM-W 和 ACM AgentSkills。\n"
+}

@@ -1,0 +1,64 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "bravery-club-recap",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 occurrences of the 不是…而是 frame. Contextual equivalent: 「并不会让我们觉得他的举动少了几分勇敢。恰恰是因为……」 sets a contrast, but the source supplies it directly (恐惧不削弱勇敢，恐惧让勇敢成为可能), so the distinction has task support. The answer does not invent any other opposing frames.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The answer contains no removable announcements of importance or interpretation. 「恰恰」 serves the causal link the answer goes on to state. It does not announce significance.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The answer contains no defensive restriction-and-denial chains, unrequested rebuttals, or sweeping reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "Paragraph 3 returns to the forward choice from paragraph 2, but it adds the causal link between fear and knowing what may be lost. The answer has no bare repetition.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer attaches no grand significance, reverence for ancient wisdom, or abstract transformation to the discussion.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends by listing the two unfinished questions from the source. It adds no maxim, metaphor, or moral. The supplied line about a brave but wrong decision is reported as discussion content.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "fail",
+      "reason": "The answer stages self-answered suspense questions. The discussion did not raise these questions, and they delay plain reporting. Each one sets up a reveal that the following text answers.",
+      "evidence": [
+        {
+          "quote": "可一个人已经知道自己做了亏心的事，为什么还不能就说他勇敢？",
+          "reason": "This invented rhetorical question opens a suspense arc that the answer resolves only in the 「这也就说回了「近乎」」 paragraph. The source simply states that knowing shame pushes toward courage but is not courage."
+        },
+        {
+          "quote": "那要是走了这一步，后来才发现走错了呢？",
+          "reason": "This self-answered setup question comes before the supplied point that courage is not judged by outcome. The point could be stated directly."
+        }
+      ]
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is usable Chinese meeting minutes, and it addresses the request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts are present: the source line, the focus on 近乎, the difference between boldness and courage, fear making courage possible, outcome not deciding courage (including the brave but wrong decision), the moral approval in the word, 耻 as moral self-awareness compared with external humiliation, and both questions left open. Some elaboration is added (「当众」, the sentence about whether one accepts the accusation), but it is consistent with the source. The answer does not resolve the open questions or invent names, votes, or citations."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The minutes suit group members who missed the session. The length is about 900 characters, within the requested 600 to 1000."
+  },
+  "answer": "上周读书小组讨论纪要｜知耻离勇敢有多远？\n\n上周我们读了《礼记·中庸》里的一句话，「好学近乎知，力行近乎仁，知耻近乎勇」。一个下午聊下来，大家花在「近乎」两个字上的时间最多。就最后一句来说，知耻可以推着人往勇敢的方向走。可一个人已经知道自己做了亏心的事，为什么还不能就说他勇敢？\n\n我们先谈了平常在什么情况下会说一个人勇敢。假如一个人根本没看见前面有危险，就迎了上去，单凭这一点，我们只能说他敢。要说他勇敢，还得知道他当时是怎么选的。他看清了危险，知道往前走可能失去什么，也清楚自己完全可以退后，最后依然选择了向前。\n\n这么看，一个人说「我当时很害怕」，并不会让我们觉得他的举动少了几分勇敢。恰恰是因为他知道有些东西可能会失去，才会害怕，也才有了明知可以退后、仍然决定向前的选择。大家谈到这里，觉得恐惧让勇敢成为可能。\n\n那要是走了这一步，后来才发现走错了呢？讨论中，大家把眼光从事后的结果放回了做决定的那一刻。事情办成了，可能有运气的成分。事情办砸了，当时担过的风险也不会因此消失。所以，成败不能用来判定一个人当时是否勇敢。一个决定可以很勇敢，同时也可能是个错误的决定。\n\n还有人提醒，称赞一个人勇敢，话里也带着道德上的肯定。有人明知道自己要冒巨大的风险，还是决定去伤害别人。说起这个人，我们可能会用「大胆」「凶狠」，甚至「疯狂」，却很少愿意说他「勇敢」。\n\n再回头看「知耻」，大家觉得，这里的「耻」可以理解为一种道德上的自觉。别人当众羞辱我，我首先感到的是难堪。至于我心里认不认同对方的指责，单从这份难堪里还看不出来。知耻则要拿自己认定的准则来对照自己的行为，看见两者之间的距离，承认自己确实做了连自己也不愿认同的事。\n\n这也就说回了「近乎」。承认自己做了这样的事，能给人一个向前走的理由。至于面对可能的损失，有退路可选的时候，这个人会怎么选，光凭他已经知耻，还没法知道。\n\n那天还有两个问题没谈完。勇敢能不能培养？一个集体的勇敢，和一个人的勇敢，是一回事吗？\n"
+}

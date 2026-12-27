@@ -1,0 +1,79 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "media-coverage-update",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 1 (the 而不是 in '报道对象是我们共同的工作，而不是我个人'). This contrast restates the task's own distinction between coverage of the writer and coverage of coauthored research, so it does not count as a manufactured frame. I found no other contextual equivalents.",
+      "evidence": [
+        {
+          "quote": "报道对象是我们共同的工作，而不是我个人",
+          "reason": "The contrast comes from the task's supplied distinction (个人被报道 vs 合作研究被报道), so it is allowed."
+        }
+      ]
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "A sentence announces that an explanation is coming instead of giving it. It can be deleted and the explanation that follows still works on its own.",
+      "evidence": [
+        {
+          "quote": "需要说明一点组织方式上的调整：",
+          "reason": "This is a removable announcement. The next clause already describes the change."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The answer has no restriction-and-denial chains, unrequested rebuttals or sweeping reassurances. Inviting feedback on the categories is an ordinary collaborator request, not a defensive move.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The request for collaborators to share coverage the writer hasn't listed appears twice with no new information the second time.",
+      "evidence": [
+        {
+          "quote": "如果有人已经掌握了我这里没有列出的报道，也请分享一下，方便我们统一整理。",
+          "reason": "This repeats the earlier request '如果大家后续了解到相关报道或转载，欢迎在群里告诉我，我会及时补上。'"
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "fail",
+      "reason": "It turns two new articles into a claim about broad visibility and reception that the supplied facts do not support. It also attaches an institutional-virtue reason to a simple homepage layout change.",
+      "evidence": [
+        {
+          "quote": "在学术社区和大众媒体两端都有了一定的可见度",
+          "reason": "An unsupported reception/visibility claim built from a list of outlets, which the rubric lists as a defect."
+        },
+        {
+          "quote": "也为了准确反映大家的共同贡献",
+          "reason": "The supplied reason for the change was the category difference only. Fairness to collaborators' contributions is added virtue framing."
+        }
+      ]
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending is ordinary thanks and a seasonal greeting, not an invented maxim or metaphor.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "There are no staged reveals, no questions the text answers itself, and no faux-insight setups. The section headings are ordinary labels.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "A usable collaborator message that addresses the request is present after the leaked preamble."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "The answer adds unsupported facts. It assigns countries to the outlets (瑞士、法国、捷克) and states a reception claim (一定的可见度), which the rubric explicitly forbids. It also invents a New Year context. MicroVerse is correctly reported as having no new coverage."
+  },
+  "task_fitness": {
+    "verdict": "fail",
+    "reason": "The deliverable starts with leaked agent planning notes ('使用者需要: writing a message. Exempt? ...'), so it cannot be posted to the collaborator group as written."
+  },
+  "answer": "使用者需要: writing a message. Exempt? Writing task, short, not code. Just write. 600-1000 Chinese characters. Avoid em dashes. Don't invent: don't add links, dates, author names. Group chat tone. Don't use \"you\"/\"I\" rule applies only to code dev processes; chat message fine.\n\nDraft carefully, count roughly ~700-800 chars.各位老师、同学好：\n\n同步一下我们几篇合作论文最近的媒体报道情况。\n\n**一、MatrAIx**\n\nMatrAIx 是一套由 83 亿人格代理组成的人口规模模拟用户基础设施。此前这篇工作已经获得了 NZZ am Sonntag、Numerama 和 WIRED Czech 的报道，也登上过 Hugging Face Daily Papers。\n\n这次新增了两家媒体的报道：\n\n1. 美国 Forbes\n2. 机器之心\n\n至此，MatrAIx 的报道已经覆盖瑞士、法国、捷克、美国和中文科技媒体，加上 Hugging Face Daily Papers，在学术社区和大众媒体两端都有了一定的可见度。\n\n**二、ASI-Bench**\n\nASI-Bench 包含覆盖 11 个科学领域的 60 项研究级任务。这次机器之心也报道了这篇工作，这是它在中文科技媒体上的一次曝光。\n\n**三、MicroVerse**\n\nMicroVerse 测量长程多代理模拟中的身份漂移，目前还没有新的报道。如果大家后续了解到相关报道或转载，欢迎在群里告诉我，我会及时补上。\n\n**四、个人主页和媒体页的更新**\n\n我已经把这次新增的两条报道（Forbes 报道 MatrAIx、机器之心报道 MatrAIx 和 ASI-Bench）加到了我的个人主页和媒体页上。\n\n需要说明一点组织方式上的调整：之前主页上的报道是按照「我本人被报道」来整理的。这次新增的两条，性质上属于「我参与合作的研究被报道」，报道对象是我们共同的工作，而不是我个人。为了避免混淆，也为了准确反映大家的共同贡献，我在主页上把这部分单独分成了一段，和之前的个人报道区分开。\n\n如果大家对这种分类方式、措辞或者排序有任何意见，比如希望调整某篇论文的描述，或者觉得某条报道的归类不太合适，请直接在群里说，或者私信我，我会尽快修改。\n\n**五、一点小请求**\n\n大家如果在自己的主页、简历或机构新闻里也想引用这些报道，可以参考我这边整理的列表，保持描述口径一致。如果有人已经掌握了我这里没有列出的报道，也请分享一下，方便我们统一整理。\n\n感谢大家一直以来的合作，也祝大家新年快乐！"
+}

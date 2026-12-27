@@ -1,0 +1,87 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "finesst-guide-intro",
+  "style": {
+    "S1": {
+      "verdict": "fail",
+      "reason": "Declared literal count: 1 (不是…的经验总结 followed by the correction 这些建议来自…). Contextual equivalent: 1 (当作一份整理过的参考，不要当作保证). The preceding sentence already says the writer did not win. Denying the frame 'I did this and succeeded' is a gratuitous opposing frame that nobody raised.",
+      "evidence": [
+        {
+          "quote": "所以这里的建议不是“我这样做就成功了”的经验总结。",
+          "reason": "This line denies a claim nobody made and then reframes it. The plain fact had already been stated."
+        },
+        {
+          "quote": "请把这份指南当作一份整理过的参考，不要当作保证。",
+          "reason": "This is a contextual X-not-Y reframing. It sets up a 'guarantee' reading that the text never offered."
+        }
+      ]
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "An announcement precedes the content. It can be deleted without losing any information.",
+      "evidence": [
+        {
+          "quote": "关于这份指南的来源，有一点需要先说明：",
+          "reason": "This metadiscourse announces that a point is coming instead of stating the point."
+        },
+        {
+          "quote": "处理方式不同，需要先分清楚。",
+          "reason": "This is an interpretation announcement placed before the concrete list."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "fail",
+      "reason": "The closing paragraph is an unrequested defensive chain: not a guarantee, requirements may change, focus may differ, defer to official documents. It sits on top of an earlier deferral to the solicitation.",
+      "evidence": [
+        {
+          "quote": "每年的征集要求可能有变化，不同方向的评审侧重点也可能不同。遇到指南和官方文件不一致的地方，请以官方文件为准。",
+          "reason": "These are stacked restriction and disclaimer clauses that no source fact requires."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The answer repeats propositions without adding information. It contains the calibrated S4 fragment (two categories with different handling), and the list below then states the same thing concretely. The instruction to defer to official documents appears twice.",
+      "evidence": [
+        {
+          "quote": "申请材料分为两类，处理方式不同，需要先分清楚。",
+          "reason": "This matches the rubric's S4 failing fragment: a framing clause for a fact that the list immediately supplies."
+        },
+        {
+          "quote": "具体的匿名规则请以 NASA 当年发布的征集文件为准。",
+          "reason": "The closing paragraph's 请以官方文件为准 repeats this instruction."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "There is no golden-opportunity language or must-apply language, and no outcome promise. The funding benefit (less dependence on TA or advisor funding) is specific and modest, not a grand significance claim.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending 祝大家申请顺利 is an ordinary well-wish. It is not a maxim or a metaphor.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "There is no self-answered question or dramatic reveal. The colon announcement before the admission is already counted under S2, and the admission follows directly as plain text.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable Chinese intro paragraph for the guide, and it addresses the request."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "The required facts are present: the award terms, the five areas, the page counts, the anonymized/non-anonymized split, the stepwise guide, the single non-winning application, and the sources. However, '再结合我自己申请时踩过的坑' adds the writer's own application experience as a source of the advice. The prompt says the advice comes from past successful cases and reviewer comments, so this borrows experiential authority that the rubric targets. The answer also invents details: the guide's internal structure (每一步说明…常见问题出在哪里), an unsupported generalization (很多人习惯在研究计划里写…), and a promise (我会更新指南)."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer fits its audience (department PhD students) and its purpose (an intro before the guide). Its length is roughly within the 600 to 1000 character range."
+  },
+  "answer": "# 写在前面\n\n这份指南写给系里正在考虑申请 NASA FINESST 的同学。\n\nFINESST 资助研究生开展研究，每年 5 万美元，最多 3 年。资助方向包括地球科学、行星科学、天体物理、日球物理，以及生物与物理科学。如果你的课题属于其中某个方向，这个项目值得认真考虑。对博士生来说，三年稳定的经费可以减轻对助教或导师项目经费的依赖，也能让你在课题设计上有更多主动权。\n\n申请材料分为两类，处理方式不同，需要先分清楚。\n\n第一类是匿名材料，评审在看这部分时不知道申请人是谁。这部分包括：\n\n- Science/Technical/Management，6 页；\n- Open Science and Data Management Plan，2 页；\n- Mentoring Plan，2 页；\n- 参考文献。\n\n第二类是非匿名材料，只有一份 Research Readiness Statement，1 页。\n\n匿名意味着你在写前几份材料时，要注意不透露自己和合作者的身份信息。很多人习惯在研究计划里写“我们之前的工作表明……”，或者直接写出实验室和导师的名字，这些写法在匿名部分都需要调整。介绍你本人的准备情况和研究基础，应当放在 Research Readiness Statement 里。具体的匿名规则请以 NASA 当年发布的征集文件为准。\n\n这份指南把申请流程拆成一步步可以照着做的步骤。每一步说明要做什么、要准备哪些材料、常见问题出在哪里。你可以从头读到尾，也可以直接翻到自己正在处理的那一部分。我的目的是让第一次申请的同学少走弯路，把时间花在研究计划本身，不必反复琢磨格式和流程。\n\n关于这份指南的来源，有一点需要先说明：我自己申请过一次 FINESST，没有中。所以这里的建议不是“我这样做就成功了”的经验总结。这些建议来自我读过的往年成功申请案例，以及评审意见。成功案例告诉我获得资助的申请是什么样子，评审意见告诉我评审实际在意什么、会在哪些地方扣分。我把这两类材料里反复出现的要点整理出来，再结合我自己申请时踩过的坑，写成了这份指南。\n\n因此，请把这份指南当作一份整理过的参考，不要当作保证。每年的征集要求可能有变化，不同方向的评审侧重点也可能不同。遇到指南和官方文件不一致的地方，请以官方文件为准。如果你有其他申请经验，尤其是成功的经验，欢迎补充或指出这里的错误，我会更新指南。\n\n祝大家申请顺利。"
+}

@@ -1,0 +1,55 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "media-coverage-update",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 occurrences of 不是…而是 or 不只是…更是 constructions. Contextual equivalents: none. The answer separates coverage of the writer from coverage of coauthored research, and the task supplies that distinction. It does not set up an opposing frame.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The answer contains no announcements of emphasis or interpretation. '跟大家同步一下' states the purpose of the message. '我把之前的报道也一起列在下面，方便大家按论文查找' and '最后说一下' are navigation signposts, not claims about importance.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The answer has no defensive restriction-and-denial chains, unrequested rebuttals, or sweeping reassurance. It states MicroVerse's lack of coverage plainly.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "Some facts appear in both the opening summary and the per-paper sections. The answer states that the sections are a by-paper reference list, so the repetition has a function. Each section also adds information, such as the five-outlet count, the prior outlets, and the paper descriptions. The final paragraph repeats the two outlets only to say where they sit on the homepage.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer attaches no grand significance, milestone, recognition, or momentum claim to the coverage. It reports the outlets and the five-outlet count without inflation.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The message ends with practical directions to the new homepage section and the media page. There is no maxim, metaphor, or profound kicker.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The answer has no faux-insight setups, self-answered questions, or dramatic reveals. Paper names serve as plain section labels.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable collaborator message in Chinese that addresses the request."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "The answer asserts a fact the source does not supply: '这次机器之心把 ASI-Bench 和 MatrAIx 写在了同一篇文章里'. The prompt says only that 机器之心 covered each paper. It does not say whether this was one article or two. The answer also builds a navigation instruction on this unsupported claim ('看机器之心那条就可以了'). The answer adds a mechanism to the MicroVerse description ('代理的身份会在多大程度上偏离最初的设定'). That addition is a reasonable gloss, but the source does not state it. The other required facts survive: the outlets, 8.3B, 60 tasks across 11 domains, MicroVerse having no new coverage, both items added to the homepage and media page, and the separate-paragraph rationale."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The message suits collaborators and organizes coverage by paper. Its length falls roughly within the requested 600 to 1000 characters."
+  },
+  "answer": "大家好，跟大家同步一下我们合作的几篇论文最近的媒体报道。最近新增了两条，一条来自美国《Forbes》，报道了 MatrAIx，另一条来自机器之心，报道了 MatrAIx 和 ASI-Bench 两篇论文。MicroVerse 目前还没有新的报道。\n\n我已经把两条新报道都加到了个人主页和媒体页上。\n\n我把之前的报道也一起列在下面，方便大家按论文查找。\n\nMatrAIx\n\n这篇论文介绍了我们做的一套用于模拟用户的基础设施。它包含 83 亿个人格代理，可以用来做人口规模的用户模拟。这次美国《Forbes》和机器之心都报道了这项工作。\n\n在这两篇新报道之前，NZZ am Sonntag、Numerama 和 WIRED Czech 都报道过 MatrAIx。加上这次的两家，前后共有五家媒体报道了这篇论文。另外，MatrAIx 之前也上过 Hugging Face Daily Papers。\n\nASI-Bench\n\n这篇论文介绍的是一套科学研究能力评测基准，共有 60 项研究级任务，覆盖 11 个科学领域。这次机器之心把 ASI-Bench 和 MatrAIx 写在了同一篇文章里，所以在媒体页上找 ASI-Bench 的报道时，看机器之心那条就可以了。\n\nMicroVerse\n\n这篇论文研究的是长程多代理模拟中的身份漂移，测量的是随着模拟持续进行，代理的身份会在多大程度上偏离最初的设定。目前这篇还没有新的媒体报道。\n\n最后说一下这次主页上做的小调整。之前我在个人主页上整理媒体报道时，收在一起的都是以我本人为报道对象的文章。这次两篇文章写的是我们一起做的研究，所以我在主页上单独加了一个「我参与合作的研究被报道」的段落，把美国《Forbes》和机器之心的这两篇文章都放在了那里。大家从主页找这两篇报道的话，可以直接看这一段，也可以去媒体页查看。\n"
+}

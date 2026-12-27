@@ -1,0 +1,74 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "benchmark-radar-day-log",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 1 (\"而不是新增一条\"). Contextual equivalents: none beyond this one. The overwrite-versus-add distinction comes from the source (\"覆盖当前历史记录，不新增\"), so it is a supported contrast, not a manufactured one.",
+      "evidence": [
+        {
+          "quote": "都会覆盖当前的历史记录，而不是新增一条",
+          "reason": "Task-supported distinction between overwriting and adding history entries."
+        }
+      ]
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The answer contains no removable emphasis or interpretation announcements. Labels such as \"原因在于\" and \"现在的处理方式是\" introduce concrete content directly.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The negations carry design information that the source supplies: no diagonals, no cost axis, and no line for third-party scores. The note that old links still work is a supplied fact, not sweeping reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The closing 小结 restates the three changes already described (ranking first, navigation behavior, the chart showing only existing data) in general terms and adds no new information. This is the redundancy the rubric names as the secondary target.",
+      "evidence": [
+        {
+          "quote": "今天的三处改动方向一致：页面先给读者最想看的内容，操作行为符合浏览器的常规预期，图表只展示数据里确实存在的信息。",
+          "reason": "It restates the three sections abstractly without new supported information."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "fail",
+      "reason": "The answer gives the reorder an unsupported significance: it calls the ranking the most important content. The summary also presents the three UI fixes as one unified direction. The source supports neither claim.",
+      "evidence": [
+        {
+          "quote": "这个顺序把最重要的内容压到了最后",
+          "reason": "\"最重要的内容\" is an unsupported claim of importance. The rubric's calibration fragment flags this exact claim."
+        },
+        {
+          "quote": "今天的三处改动方向一致",
+          "reason": "It assigns an abstract shared direction to three concrete fixes without source support."
+        }
+      ]
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending is a flat summary. It contains no metaphor, universal maxim, or moralizing aphorism, so S4 and S5 capture its defect instead.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "\"这次修复的问题是：\" states the problem directly. No suspense, hidden truth, or dramatic reveal comes before it, and the other colons introduce lists.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "A complete daily log addresses all three changes in the request."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All required facts appear, but the answer adds unsupported claims. The source never says the ranking is the most important content, and \"压到了最后\" misstates its position: it was sixth, not necessarily last. The answer also invents a rationale for the six overwrite kinds (back would need many presses) and for the eight add kinds (readers actively entering a new state). The source supplies neither reason."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer is a readable dev-log entry for project followers. It runs about 600 to 1000 characters, and its structure fits a daily log."
+  },
+  "answer": "# 开发日志：排行榜页面调整\n\n今天的改动集中在排行榜页面，共三处：排名的位置、返回导航和成绩图。\n\n## 一、排名放到最前面\n\n此前，排行榜页面把排名放在第六块。读者要先翻过方法说明、证据条、发现面板、搜索框，以及一张 480 像素高的图，才能看到排名。对于打开排行榜的人来说，最想看的通常就是排名，这个顺序把最重要的内容压到了最后。\n\n现在排名放在页面最前面。页面先显示五行摘要，紧接着是完整的 80 行表格。原有的交互都保留了：筛选仍然可用，\"展开全部\"仍然可用，默认收起的行为也没有变。旧链接同样可以正常打开，已经分享出去或收藏过的地址不会失效。\n\n## 二、返回导航\n\n这次修复的问题是：浏览器的返回键会直接离开本站。\n\n原因在于，页面每次修改地址时，都会覆盖当前的历史记录，而不是新增一条。结果是，读者搜索过、点开某一项，再按返回键，浏览器找不到站内的上一步，只能退回进入本站之前的页面。\n\n现在的处理方式是区分两种导航：\n\n- **新增历史记录（共八类）**：例如切换视图、点击某一项。这些操作代表读者主动进入了一个新状态，返回时应该回到上一步。\n- **覆盖历史记录（共六类）**：例如在筛选框里打字。如果每输入一个字都新增一条记录，返回键就要按很多次才能退出，所以这类操作仍然覆盖当前记录。\n\n此外，页面加了对历史变化的监听，在地址变化时重新渲染。现在返回和前进都能正确回到对应的页面状态。\n\n## 三、成绩图\n\n有人提议画一条成本对准确率的前沿线。这个需求可以理解，但这份数据里，任何一个分数都没有对应的成本。如果为此编一个成本轴，图上展示的就是数据里没有的信息，这等于撒谎。所以这次没有加成本轴。\n\n图改成了画阶段式最好成绩。线由两种线段组成：\n\n- **横段**：最好成绩保持不变。\n- **竖跳**：只在后来的模型真正打破纪录时出现。\n\n线上不画斜线。斜线会暗示两个纪录点之间存在连续的中间值，而数据里并没有这些值。\n\n对于抓取来的第三方分数，这条线不画。那些行没有可以相互比较的度量，把它们连成一条\"最好成绩\"线，会制造出数据并不支持的比较关系。\n\n## 小结\n\n今天的三处改动方向一致：页面先给读者最想看的内容，操作行为符合浏览器的常规预期，图表只展示数据里确实存在的信息。"
+}

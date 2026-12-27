@@ -1,0 +1,60 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "hackathon-recap",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0. There is no '不只是…更是' or 'not X but Y' construction. No contextual equivalents either. The answer states what the team built and its limits without staging any opposing frame.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "No sentence announces importance or tells the reader how to interpret something. Section headings are ordinary labels. The prose moves straight to facts.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The sentence below restates the supplied framing. It sets scope, as the task's legitimate control allows, and does not rebut a criticism. The answer contains no defensive denial chain and no sweeping reassurance.",
+      "evidence": [
+        {
+          "quote": "按这次黑客松的目标，项目已经完成。",
+          "reason": "Supplied framing: the limits do not affect the project's standing as a hackathon project. This is a scope statement, not a defense."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "The single-region fact appears twice, with different jobs. The first mention describes the scoping choice. The second, in the handoff section, is the limit plus the unknown performance elsewhere. The demo and open-source facts appear once in the opening and once, in more detail, in the limit section. Each repeat adds the consequence or what to do next.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "No grand significance, institutional virtue, or claim of transformation is attached to the weekend build. The hackathon is described in concrete terms.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends on an operational step: connecting the page to the compute pipeline for on-demand runs. It has no closing reflection, life lesson, metaphor, or maxim about deadlines or teamwork.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "There is no faux-insight setup, self-answered rhetorical question, colon reveal, or dramatic fragmentation. Explanations are given directly.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable Chinese recap for the team document and addresses the request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "Every required fact survives. These are: the UT Austin hackathon bringing Jackson School and university-wide students and researchers together over a weekend on real geoscience problems; the problem chosen to be small enough to deliver and worth doing; the test of how far AI can go on Earth-system data; the live demo and open-source code; the hardcoded paths that break on a different dataset; the model tested on one region only; the precomputed demo results; and the note that the project is complete as a hackathon project while successors need to know these limits. The answer invents no placement, judges, team size, hours, or commitment to continue, and the next-step suggestions are conditional on someone taking over. The demo is correctly described as not rerunning the model."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer serves a team document: it gives context, then the limits organized as guidance for whoever continues the work. Length is roughly within 600 to 1000 characters. There is no padding reflection."
+  },
+  "answer": "AlphaEarthHack 周末回顾\n\n我们队用周末两天做出了 AlphaEarthHack。项目有了可以在线查看的演示，代码也已开源。大家可以从演示里看到模型在我们选定区域上的结果，也可以对照代码，了解我们是怎么处理数据、得到这些结果的。\n\n这次地球科学黑客松由德州大学奥斯汀分校举办。杰克逊学院和全校各院系的学生、研究人员聚到一起，挑选真实的地球科学问题，用一个周末做出能展示的成果。\n\n我们想试试，拿地球系统数据给 AI 做分析，它能做到哪一步。选题时，我们给自己定了两个条件。问题得值得花时间研究，范围也得小到让我们能在周末结束前把数据处理、模型试验和在线演示都做完。最后，我们把试验范围限定在一个区域，先用这个区域的数据把整个流程跑通。\n\n两天里，我们有些地方做得比较赶。按这次黑客松的目标，项目已经完成。以后如果有人想沿着这个方向继续做，可以根据自己想做的事，从下面几个地方入手。\n\n换一份数据跑代码\n\n我们把一些文件路径直接写在了数据处理代码里。换一份数据，程序还是会去原来的位置找文件，流程就跑不通了。接手后可以先找出这些路径，改成运行时能指定的参数，再用新数据检查处理流程能否从头跑完。\n\n把模型用到其他区域\n\n模型只在我们选定的那个区域上试过。换到别的区域，模型表现如何，我们还不知道。如果想了解这套方法在多大范围内适用，下一步可以选取其他区域的数据做试验，把各个区域的结果放在一起比较。\n\n用在线演示查看新结果\n\n目前演示里展示的结果都是我们提前算好的，打开页面时模型不会重新运行。想在演示里展示另一个区域的结果，需要先在页面之外处理好数据、运行模型，再把新结果接入演示。如果希望用户在页面上选好区域就能发起一次新的计算，还得把页面和计算流程接起来。\n"
+}

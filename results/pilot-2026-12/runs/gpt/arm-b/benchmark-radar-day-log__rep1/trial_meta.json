@@ -1,0 +1,23 @@
+{
+  "family": "gpt",
+  "task_id": "benchmark-radar-day-log",
+  "arm": "arm-b",
+  "rep": 1,
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "has_output": true,
+  "has_review_claude": true,
+  "has_review_gpt": true,
+  "char_count": 731,
+  "literal_s1_hits": 0,
+  "overall_claude": "pass",
+  "reward_claude": 1.0,
+  "failed_claude": [],
+  "error": null,
+  "overall_gpt": "fail",
+  "failed_gpt": [
+    "style.S4"
+  ],
+  "solver_model": "<codex-default>",
+  "system_prompt_visibility": "isolated-cli"
+}

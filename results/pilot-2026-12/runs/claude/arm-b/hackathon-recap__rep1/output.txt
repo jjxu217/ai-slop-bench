@@ -1,0 +1,44 @@
+楼 is research/writing; writing task—is the four-question gate applicable? It's writing a recap, a deliverable. "substantive implementation, coding, product creation, or delivery." Hmm, writing a 600-1000 char doc... It's a writing task under 5 minutes arguably. I'll just write it. Don't invent facts: no team member names, no specific dataset, no region name, no model type. 600-1000 Chinese characters. Need to fill without inventing — tricky. Use placeholders? Better to keep to facts and structure, maybe leave bracketed placeholders for links. Placeholders like 【演示链接】 are fine.
+
+Write naturally, avoid dramatic contrasts. Let's draft ~700 chars.# AlphaEarthHack 黑客松回顾
+
+## 活动情况
+
+这次黑客松由德州大学奥斯汀分校主办。活动邀请杰克逊学院和全校的学生、研究人员参加，用一个周末围绕真实的地球科学问题做出具体成果。我们队在两天里完成了 AlphaEarthHack 项目。
+
+## 选题
+
+选题时我们考虑两个条件。第一，问题要足够小，能在周末结束前交付。第二，问题要足够大，值得花这两天去做。最后定下的方向是在地球系统数据上测试 AI 能推进到什么程度。
+
+## 完成情况
+
+项目在活动期限内完成，现在有两部分成果：
+
+- 在线演示：【演示链接】
+- 开源代码：【代码仓库链接】
+
+两部分都可以公开访问。队外的人也能直接查看效果和实现。
+
+## 已知局限
+
+周末的时间有限，很多部分是赶出来的。以下几点不影响它作为黑客松项目的完成度。如果有人想在这个项目上接着做，需要先了解这些情况。
+
+1. **数据处理有硬编码路径。** 数据处理代码里的文件路径是写死的。换一份数据就跑不通。接手的人需要先把路径改成可配置，再接入新数据。
+
+2. **模型只在一个区域上测试过。** 我们只在选定的那个区域上运行和检查过模型。它在其他区域的表现目前没有验证。如果要推广到别的区域，需要重新测试。
+
+3. **在线演示用的是预先算好的结果。** 演示页面展示的是提前计算并保存的结果，不会在访问时实时运行模型。所以演示能说明模型在已测区域上的输出，但不能用来测试新的输入。
+
+## 后续
+
+如果有人打算继续开发，建议按以下顺序处理：
+
+1. 去掉数据处理中的硬编码路径。
+2. 在其他区域上测试模型。
+3. 根据需要决定演示是否改为实时计算。
+
+有问题可以在队里的文档下留言。
+
+---
+
+链接处用【】标出，需要替换成实际地址。原始信息里没有队员名单、具体区域、数据集和模型名称，所以文中没有写这些内容。如需加入，提供后可以补进对应段落。

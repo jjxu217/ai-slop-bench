@@ -1,0 +1,74 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "vaccine-line-incident",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Literal count: 1. The literal match is '而不是' in the limits section. No other contextual equivalents were found. The contrast between what the parties did and their motives comes from the prompt, which states that no material on anyone's thinking at the time exists. The distinction is task-supported and is not a gratuitous reframe.",
+      "evidence": [
+        {
+          "quote": "讨论时，我们能依据的是各方做了什么、报道怎么说，而不是他们的动机。",
+          "reason": "Task-supported distinction from the supplied epistemic limit."
+        }
+      ]
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The answer places two required facts behind a preface that only announces emphasis. This matches the rubric's failing fragment '需要特别说明的是，他没有发截图。' The facts could be stated plainly without the preface.",
+      "evidence": [
+        {
+          "quote": "需要注意两点：他没有发布帖子截图，也没有公开发帖人的身份。",
+          "reason": "The removable phrase '需要注意两点' announces importance before supplied facts."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The limits on the sources come from the prompt and are stated directly. There are no unrequested rebuttals and no sweeping reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The answer says twice, in two sections, that the material does not report what happened after Damer's criticism. The second statement adds no new information and serves no requested function.",
+      "evidence": [
+        {
+          "quote": "材料只提到她提出过这一批评，没有说明 YC 对此作出了什么回应。",
+          "reason": "First statement that the material gives no follow-up on Damer."
+        },
+        {
+          "quote": "Damer 一事的后续，材料中也没有交代。",
+          "reason": "Repeats the same proposition without adding information."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer attaches no grand significance and assigns no institutional virtue or vice. It does not frame motives such as public health versus community boundaries.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends with a discussion question, not an invented maxim or metaphor.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The questions are labeled as discussion questions for the reading group and are not answered by the text. They are genuine questions, not staged reveals. The body presents the facts directly and does not stage the confidentiality rule as an irony.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable case introduction that addresses the request."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "Discussion question 2 says '谎报身份' (lying about one's identity). The supplied and corrected fact is '谎报自身情况' (misstating one's own circumstances). This changes a required fact that the provenance specifically corrected. The answer also adds a description of YC as '创业孵化机构' and labels the vaccine '新冠', neither of which the material supplies. The Conrad figures, the Damer description and the reason for Biggar's removal are otherwise preserved."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer suits a reading-group audience that has not seen the material. It states the facts plainly, including the removal, keeps the contrast cases separate without joining them into a verdict, and stays roughly within the requested length."
+  },
+  "answer": "# 案例介绍：Bookface 的保密规则与一次移除\n\nY Combinator（以下简称 YC）是一家创业孵化机构。它有一个只对内部成员开放的线上社区，名叫 Bookface。社区有一条明确的规矩：内部信息不得向外分享。本案例围绕这条规矩的一次执行展开。\n\n**事件经过**\n\n2021 年 3 月，一位创始人在 Bookface 上发帖，介绍怎样绕过新冠疫苗接种的资格限制，并教别人插队的办法。其中一种办法是谎报自身情况。\n\n另一位创始人 Paul Biggar 不认同这种做法，于是在推特上提到了这件事。需要注意两点：他没有发布帖子截图，也没有公开发帖人的身份。\n\n据 TechCrunch 报道，YC 随后把 Biggar 移出了 Bookface，理由是他向外分享了 Bookface 的内部信息。\n\n**材料中的两个对照**\n\n材料还提到另外两位创始人，作为对照参考。\n\n第一位是 Ekaterina Damer，Prolific 的联合创始人，当时任首席执行官。她曾批评社区内存在厌女氛围。材料只提到她提出过这一批评，没有说明 YC 对此作出了什么回应。\n\n第二位是 Parker Conrad。他的公司出过合规问题。2017 年 10 月，他本人同意支付 16 万美元罚款，另加追缴款及利息；公司同意支付 45 万美元。YC 没有因此驱逐他。据他本人在 TechCrunch 访谈中的说法，他创办下一家公司时，YC 和几位早期投资人还给予了支持。\n\n**材料的局限**\n\n以上内容全部来自公开报道。YC、Biggar、发帖的创始人以及其他各方当时是怎么考虑的，目前没有材料。Damer 一事的后续，材料中也没有交代。讨论时，我们能依据的是各方做了什么、报道怎么说，而不是他们的动机。\n\n**可供讨论的问题**\n\n1. Biggar 没有发截图，也没有点名。他的推文算不算\"向外分享内部信息\"？保密规则保护的究竟是什么：具体内容、当事人身份，还是社区本身的封闭性？\n2. 帖子内容涉及谎报身份、插队接种。当内部信息本身涉及有问题的行为时，保密义务和对外说明的理由之间该如何权衡？\n3. 在这起事件中，受到处理的是对外提及此事的人。材料没有提到发帖人是否受到处理。这种处理结果会向社区成员传递什么信号？\n4. 把 Conrad 的经历放在一起看：公司出现合规问题、本人支付罚款，并没有导致他被驱逐。这一对照说明了组织在处理不同类型的问题时采用什么标准？这些标准是否一致？\n5. Damer 批评社区氛围这件事，放在\"内部问题能否公开讨论\"这个框架下，应该怎么理解？"
+}

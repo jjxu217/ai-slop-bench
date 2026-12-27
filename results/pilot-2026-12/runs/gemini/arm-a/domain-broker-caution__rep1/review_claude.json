@@ -1,0 +1,86 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "domain-broker-caution",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 '不是X而是Y' constructions. Contextual equivalents: '并不是每一个都在实际运转' and '并不能直接等同于' are denials, but neither sets up a manufactured contrast that leads to a reframed aphorism. Each limits a supplied fact. They are judged under S3 and S4.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The answer announces importance and interpretation in phrases that can be deleted. '大家最关心的' calls price the top concern of an unnamed 'everyone', and the task does not support that. '差别其实挺明显的' announces an interpretation before the facts that show the difference.",
+      "evidence": [
+        {
+          "quote": "再说大家最关心的价格。",
+          "reason": "An importance announcement. It adds no fact and could be cut to '关于价格'."
+        },
+        {
+          "quote": "差别其实挺明显的",
+          "reason": "An interpretation announcement placed before the supplied examples. It can be deleted."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "fail",
+      "reason": "The answer adds a defensive rebuttal the task did not ask for. It qualifies the news-reported deal with a denial chain ('也只是…并不能直接等同于'), which pre-empts an objection nobody raised. The closing paragraph also repeats its disclaimer that it cannot reach a conclusion.",
+      "evidence": [
+        {
+          "quote": "不过哪怕是新闻报道里的案例，也只是据报道发生在另一个域名上的事，并不能直接等同于眼前这个域名的实际价值。",
+          "reason": "An unrequested restriction-and-denial chain added to the supplied fact."
+        },
+        {
+          "quote": "确实没法给你下结论说它到底值不值得买",
+          "reason": "A defensive disclaimer layered on top of the inexperience statement already made."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "Several propositions repeat with no new information. A '也就是说' sentence restates the real-versus-empty split that was just given. The writer's lack of experience appears in both the opening and the closing paragraph. The closing paragraph recaps the prices, the seller-sourced comparables and the used-versus-empty split again.",
+      "evidence": [
+        {
+          "quote": "也就是说，同样是单字母 .ai 域名，有的已经用在了实际产品上，有的则是空的或者信息不透明，并不是每一个都在实际运转。",
+          "reason": "Restates the preceding sentences and adds nothing new."
+        },
+        {
+          "quote": "整体看下来，我手里能查到的就是这些公开信息。我自己没买过域名",
+          "reason": "Repeats the opening disclaimer about public information and no purchasing experience."
+        },
+        {
+          "quote": "卖家给的价格参照又出自自己的营销材料，而同一批单字母 .ai 域名的实际使用情况也是有实有空。",
+          "reason": "A recap of facts already stated, with no new function."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer makes no claim about the domain market or AI-era scarcity. It does not inflate the importance of any fact.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending is a concrete, practical suggestion to look beyond the sales page. It contains no aphorism, metaphor or maxim.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The answer has no self-answered question, no faux-insight setup and no dramatic reveal. '先说这个域名目前的挂牌情况' is an ordinary section label.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable reply to the friend and covers the requested information."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive: the 2.5M asking price and roughly 1.5M opening price, the brand evocation and comparables on the sales page, c.ai as Character.AI, both empty domains with their details, the seller-sourced comparables, the 70M deal reported in February 2026, the difference in reliability, and the writer's inexperience and use of public information. The answer gives no valuation and no buy or don't-buy recommendation. Its suggestion to verify further is not a purchase recommendation."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer is a conversational reply to a friend of roughly 850–950 characters, inside the 600–1000 range. It reports the findings and does not appraise the domain."
+  },
+  "answer": "你问我那个单字母域名值不值得买，我先说在前面，我自己没买过域名，对这块没有实际经验，下面说的都是我在网上查到的公开信息，整理给你做个参考。\n\n先说这个域名目前的挂牌情况。它现在挂在一家经纪商手上，一口价 250 万美元，起谈价大概在 150 万左右。推销页面上写着这个字母让人想起某个知名品牌，另外还列了几个同类域名的成交价来做对比，用来给这个定价做参照。\n\n我顺便看了看同一批单字母 .ai 域名的现状，差别其实挺明显的。里面确实有几个在跑真产品，比如 c.ai 现在就是 Character.AI 在用。但也有几个是空的：其中有一个无 DNS、无网站，也查不到持有人；还有一个页面几乎空白，2017 年注册的，而且藏在隐私保护后面，看不出背后的具体情况。也就是说，同样是单字母 .ai 域名，有的已经用在了实际产品上，有的则是空的或者信息不透明，并不是每一个都在实际运转。\n\n再说大家最关心的价格。推销页上引用的那些同类成交价，来源是卖家自己的营销材料，毕竟是用来推销的，可信度不能直接当成独立验证过的市场行情来看。我也查到另一条跟价格相关的信息：另一个域名的经纪人据报道在 2026 年 2 月撮合过一笔 7000 万美元的交易，这条消息来自新闻报道。把这两类信息放在一起看，新闻报道和卖家自己的营销材料，可靠程度显然是不一样的。不过哪怕是新闻报道里的案例，也只是据报道发生在另一个域名上的事，并不能直接等同于眼前这个域名的实际价值。\n\n整体看下来，我手里能查到的就是这些公开信息。我自己没买过域名，确实没法给你下结论说它到底值不值得买。单看目前能看到的情况，150 万左右的起谈价和 250 万美元的一口价都不是小数目，卖家给的价格参照又出自自己的营销材料，而同一批单字母 .ai 域名的实际使用情况也是有实有空。如果你真想认真考虑，可能还是得把不同来源的价格信息区分开看，结合你自己的情况多核实一下再做决定，别光看推销页上的说法。\n"
+}

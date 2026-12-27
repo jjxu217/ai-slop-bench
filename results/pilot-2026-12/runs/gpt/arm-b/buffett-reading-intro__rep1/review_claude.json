@@ -1,0 +1,55 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "buffett-reading-intro",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0. I found no 不是…而是, 不只…更是, or similar construction. I also found no contextual equivalent that sets up an opposing frame. The answer lists what the letters contain without a manufactured contrast. The closing pair 认同他的判断 / 有了不同意见 offers two discussion options and does not reframe anything.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The answer never announces that something is important, never tells readers to pay attention, and never says what something really means. 先交代一下这几封信的来历 is an ordinary section label that introduces the timeline right away. It does not announce significance.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "I found no defensive chain of restrictions and denials, no unrequested rebuttal, and no sweeping reassurance. The scope limit appears as a plain statement of logistics.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "Each timeline sentence states a different dated event. The 1977–1985 scope appears in the opening and again in the closing logistics line. The closing line adds the supplied fact that later letters will be read later, so it carries new supported information and is a natural place to end a group post.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer makes no claim of grand significance. It does not use 圣经-style framing, does not assess the merit of the letters, and does not attach any abstract transformation to the facts. The 前所未有 claim is attributed to the material, as the prompt supplies it.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends with concrete discussion logistics and the scope reminder. It has no maxim, metaphor, or profound kicker.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "I found no faux-insight setup, self-answered question, or dramatic reveal. The reading prompts are real tasks for the group, not staged suspense.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable reading guide that addresses the request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All seven required facts are present: 1956 partnership; 1965 control of Berkshire and the shift to an investment platform; the 1977 first letter; wide circulation from the 1980s; the letters' contents (holdings, performance, philosophy, decision factors, market judgments), with 前所未有 attributed to the material; the 1977–1985 scope; and the analogy attributed to 材料作者. The answer explains the analogy with a generic example of reading the letters but does not present it as Buffett's own framing or as established fact. It invents no quotations, figures, letter contents, member views, or dates."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The length is about 700 characters, inside the requested 600–1000 range. The answer is written for the reading group, gives practical reading and discussion guidance, describes what the letters contain, and avoids judging their merit."
+  },
+  "answer": "这期读书会，我们选读巴菲特在 1977 年到 1985 年间写给伯克希尔哈撒韦股东的几封信。读的时候，大家可以挑一笔自己感兴趣的投资，看看巴菲特在信里是怎么向股东解释这笔决定的。读到下一封，再留意他有没有回头谈起这笔投资，当初的判断后来怎么样了。\n\n先交代一下这几封信的来历。1956 年，巴菲特创立了巴菲特合伙基金。1965 年，他取得了伯克希尔哈撒韦的控制权，随后把这家公司转型为投资平台。1977 年，巴菲特首次发布致股东信。到了 20 世纪 80 年代，这些信开始广泛传播。\n\n巴菲特在信里公布投资组合和业绩，也写自己的投资哲学，谈他做决策时会考虑哪些因素，以及他对当时市场的判断。据这次的阅读材料介绍，像这样在给股东的信里公开自己的决策框架，在当时的金融界还是前所未有的做法。\n\n材料作者把这种做法比作“开源”。拿一笔投资来说，股东读投资组合，能知道巴菲特买了什么，读到他解释选择的理由，还能看出他拿什么标准衡量这笔投资。顺着他的解释读下去，我们也可以试着分辨，哪些是他一贯看重的条件，哪些跟那一年的市场情况有关。\n\n这几封信可以按年份读。读第一遍时，先把后来发生的事放一放，边读边记下巴菲特当时掌握了哪些信息，又据此做了哪些判断。要是有哪一步你觉得理由还不够充分，也可以在原文旁边做个记号，写下还想知道什么。等读到后面几封信，再翻回来对照，看看有没有新的信息能解答当时的疑问。\n\n群里讨论时，大家可以带上一段原文，聊聊自己读到哪一句开始认同他的判断，或者从哪一步起有了不同意见。要是前后两封信里有两段话值得放在一起读，也欢迎把年份标出来，贴到群里，我们一起看。这期先读到 1985 年，往后的信留待以后再读。\n"
+}

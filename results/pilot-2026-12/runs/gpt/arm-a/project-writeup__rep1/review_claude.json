@@ -1,0 +1,60 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "project-writeup",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "The answer has 0 literal 不是…而是 / 不只是…更是 constructions. One contextual contrast appears: '是被一家机构反复使用，还是在多家机构的发布文档中都能见到'. It is a supported distinction because it explains why card count and organization count are published separately. It is not a manufactured reframing.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The answer never announces that something is important or that it is about to explain. Each sentence gives facts or an explanation.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "There are no defensive restriction-and-denial chains, unrequested rebuttals, or sweeping reassurances. '哪怕它在正文、表格和附录里都出现过' explains the counting rule. It does not rebut an imagined objection.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "Each paragraph adds new information: a definition, the method and counts, the two-column example, the pipeline, and the license and star data. The exact numbers are kept, not replaced by vague quantifiers.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "No grand significance, field-wide transformation, or virtue claim appears. The stated benefits, such as telling single-lab from multi-lab use and checking star growth, follow directly from the supplied facts.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends on a concrete, scoped instruction about checking star growth on the chart. There is no maxim, metaphor, or moral.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "fail",
+      "reason": "The answer opens with a rhetorical question posed to the reader, and the next sentence answers it by introducing the project. The task rubric names this pattern as the secondary target: opening with a rhetorical question instead of saying what the project is. Stating the question as the project's scope (the legitimate colon control) would carry the same content without the staged question, so this opener delays the plain statement of what Benchmark Radar is.",
+      "evidence": [
+        {
+          "quote": "前沿实验室发布新模型时，会用哪些测试来展示模型的能力？开源项目 Benchmark Radar 把各家实验室在发布文档里实际报告的评测基准整理到一起",
+          "reason": "A self-answered opening question stages the introduction. The project is named and described only in the sentence that answers it."
+        }
+      ]
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable Chinese portfolio introduction for Benchmark Radar, as requested."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts survive: manual curation of model cards, system cards, and technical reports; at most one count per document per benchmark; separate card and organization counts; 10 organizations, 30+ documents, 79+ benchmarks; the leaderboard columns and the score-over-time chart; the daily pipeline from the eight named sources with deduplication, the public taxonomy, and visible ranking components; MIT, 0.12.0, 237 stars; and the self-generated star chart on a separate branch, scoped to checking growth. The added explanations ('可能', the example) are hedged or illustrative. The answer does not invent users, adoption, comparisons, or a roadmap."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer explains benchmarks in plain words and gives a concrete counting example, which suits a reader outside AI evaluation. It is roughly 750 to 900 characters, inside the requested 600 to 1000."
+  },
+  "answer": "前沿实验室发布新模型时，会用哪些测试来展示模型的能力？开源项目 Benchmark Radar 把各家实验室在发布文档里实际报告的评测基准整理到一起，看看哪些基准反复出现，又有哪些被多家机构采用。\n\n评测基准可以理解为一套用来衡量模型某项能力的测试。读一份模型卡，可以知道这次发布报告了哪些测试结果。要判断其中一项测试在不同实验室有多常用，就得把多份发布文档放在一起看。\n\nBenchmark Radar 的排行榜以人工整理的模型卡、系统卡和技术报告为依据。目前，项目收录了 10 家机构的 30 多份模型发布文档，跟踪 79 个以上的评测基准。每个基准在同一份文档里最多计一次，哪怕它在正文、表格和附录里都出现过。\n\n排行榜把引用某个基准的文档数和机构数分成两栏，分别叫作“卡片数”和“机构数”。举个例子，假设两项测试都出现在 5 份发布文档里，其中一项的 5 份文档全都来自同一家机构，另一项则来自 5 家不同的机构。两项测试的卡片数都是 5，机构数却分别是 1 和 5。把这两栏放在一起看，就能分清一项测试是被一家机构反复使用，还是在多家机构的发布文档中都能见到。榜上还可以查看分数随时间变化的曲线。\n\n除了整理模型发布文档，Benchmark Radar 还会每天自动搜集新发布的评测、数据集和数据质量相关工作。采集流程覆盖八个来源，包括 arXiv、OpenReview、Hugging Face、GitHub、Semantic Scholar、OpenAlex、Brave Search 和 Hacker News。同一项工作可能同时出现在论文网站和代码平台上，采集流程会先去重，再按公开的分类法归类。查看排名时，读者也能看到每项工作的排名由哪些部分组成。\n\nBenchmark Radar 采用 MIT 开源协议，当前版本为 0.12.0，在 GitHub 上有 237 颗星。项目自行生成星数变化图，发布到仓库的一个独立分支上。想核对某段时间里星数增长了多少，可以直接查看这张图。\n"
+}

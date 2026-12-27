@@ -1,0 +1,60 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "carry-proposal-summary",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 occurrences of 不是…而是 or similar fixed contrast templates. Contextual equivalents: none. The line '管理费不在提案范围内' separates the proposal's scope from the management fee, which the source mentions. It is not a manufactured opposing frame.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "No phrase announces importance or emphasis. The non-adoption is stated plainly as 'YC 没有采纳这份提案。' with no prefix like 需要特别说明的是. '先介绍一下' and '我们可以举个例子' are ordinary spoken transitions with a function.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The epistemic limits come from the prompt: accounts of the split differ, and only his public statements are available. The answer applies them where they matter, to the HN allegation and to the split. The note that causation cannot be inferred deals with the causal-claim risk the task rubric names. It rebuts nothing the audience said, and it offers no sweeping reassurance.",
+      "evidence": [
+        {
+          "quote": "我手上只有 Breck 公开发表的那部分内容，无法据此判断提案未获采纳、他对 Hacker News 的批评和双方决裂之间有什么因果关系。",
+          "reason": "Task-supported scoping of the supplied uncertainty, not a defensive chain."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "The proposal appears in the opening, then in a worked example. The example adds new information: it shows concretely what 'same batch' means, which the task needs for listeners who have not read the source. The reasoning paragraph applies the stated reason to the attribution question rather than repeating it word for word.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer attaches no grand significance, institutional verdict or claim of transformation to the proposal or the dispute. The proposal's merits are not endorsed; his reasoning is attributed to him ('按他的看法').",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends with concrete discussion questions tied to the example. This suits a reading-group opener. There is no maxim, metaphor or moral.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The answer stages no hidden truth, colon reveal or self-answered suspense. The closing questions are real prompts for discussion and are not answered.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable Chinese opening introduction for the reading group about the proposal."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts are present: YC is a Silicon Valley accelerator founded in 2005 by Paul Graham and partners; its model is a management fee plus carry; Breck Yunits proposed sharing carry with same-batch founders; his reason was long-term value; he criticized the HN algorithm for favoring YC-backed views and suppressing dissent; YC operates HN; the two broke completely; the proposal was not adopted; accounts differ; only his public statements are available. The answer invents no YC response, figures, dates or causation. It explicitly declines to infer causation. The example is labeled hypothetical ('假设')."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer is about 850 characters, inside the 600–1000 range. It is spoken and plain, explains carry and 'same batch' for listeners who have not read the source, and ends with discussion prompts that suit the purpose."
+  },
+  "answer": "今天我们讨论的是一位叫 Breck Yunits 的创始人提出的收益分配方案。他建议，Y Combinator 把从投资回报中拿到的分成，拿出来和同一批进入加速器的创始人分享。\n\n先介绍一下 Y Combinator，下面我就用它的简称 YC。YC 是一家位于硅谷的创业加速器，2005 年由 Paul Graham 和几位伙伴共同创立。它有两项收入。一项是管理基金收取的管理费，另一项来自投资回报。基金投资有了回报，YC 可以按约定从中提取一部分。业内把这笔分成叫作 carry。Breck 的提案只涉及 carry，管理费不在提案范围内。\n\n我们可以举个例子来理解他所说的“同一批”。假设有三位创始人，各自经营一家公司，在同一期进入 YC。后来，基金对其中一家公司的投资有了回报，YC 从这笔回报中拿到了 carry。按 Breck 的设想，另外两位创始人也能分到这笔 carry，因为他们和这家公司的创始人是同期伙伴。\n\nBreck 给出的理由是，真正为 YC 创造长期价值的是这些同期创始人。按他的看法，即使一笔投资回报可以追溯到某一家具体的公司，考虑谁有份创造了加速器的长期价值时，也应该把同批的其他创始人算进去。YC 没有采纳这份提案。\n\nBreck 还公开批评过 YC 运营的 Hacker News。他认为，平台通过算法操纵帖子被人看到的机会，让 YC 支持的观点更容易被看到，同时压制不同意见。这是 Breck 公开提出的指控，我手上的材料不足以核实。\n\n后来，Breck 和 YC 彻底决裂。关于双方是怎么走到这一步的，有不同说法。我手上只有 Breck 公开发表的那部分内容，无法据此判断提案未获采纳、他对 Hacker News 的批评和双方决裂之间有什么因果关系。\n\n今天我们可以先从刚才的例子谈起。假如你是另外两位创始人之一，你会用哪些具体经历来说明自己为 YC 创造了长期价值？如果要按贡献分配 carry，参加同一期加速器能不能作为划分受益人的依据？\n"
+}

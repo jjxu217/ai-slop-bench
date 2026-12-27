@@ -1,0 +1,55 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "bravery-club-recap",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0. No gratuitous contextual equivalents occur. The distinctions between boldness and courage, shame and humiliation, and courage and success come directly from the discussion. The sentence about fear preserves both supplied propositions without introducing the calibrated opposition between fear and courage.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The headings and discussion markers organize the minutes for absent members. Reporting how much time the group spent on 近乎 preserves a required fact. No separate announcement of importance interrupts the explanation.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The qualifications explain the group's criteria for courage and moral self-awareness. They do not form a defensive chain, anticipate objections, or offer sweeping reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "The discussion of fear revisits awareness of danger and the choice to advance to explain why fear makes courage possible. The outcome examples establish the reasoning behind the stated conclusion, and the discussion of humiliation develops the distinction between embarrassment and moral acknowledgment. These passages have distinct explanatory functions.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The abstract claims about courage and moral approval report the supplied discussion. The recap assigns no broader cultural significance or unsupported virtue to the group or the classical text.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending records the two unfinished questions without adding a lesson, metaphor, or invented resolution. The philosophical claims earlier in the recap reflect the supplied discussion.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The section headings identify discussion topics, and the final questions genuinely remained open. Neither creates artificial suspense or stages an insight.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The submission is a complete Chinese-language recap that directly addresses the writing request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "The recap preserves the source and quotation, the emphasis on 近乎, the conditions for courage, the enabling role of fear, the distinction between courage and outcomes or correctness, moral approval, and the account of shame. Its explanation of embarrassment and personal endorsement follows the supplied distinction. Both unfinished questions remain explicitly open, with no invented meeting arrangements or decisions."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The recap falls within the requested length range. Its topical headings, accessible explanations, and explicit record of unfinished business make it suitable for group members who missed the discussion."
+  },
+  "answer": "上周读书小组纪要｜知耻近乎勇\n\n上周，我们用一个下午讨论了《礼记·中庸》里的一句话，「好学近乎知，力行近乎仁，知耻近乎勇」。大家花在「近乎」两个字上的时间最多。说到最后一句，大家的理解是，知耻可以推着一个人向勇敢迈进一步，但知耻本身还不等于勇敢。\n\n从「敢」说到「勇敢」\n\n一个人没看见危险就迎了上去，单凭这一点，我们只能说他敢。要说他勇敢，还得看他做选择时是否清楚自己的处境。他知道往前走可能会失去什么，也知道自己完全可以退后，最后仍然选择向前。\n\n讨论到这里，大家谈到了恐惧。一个人看清了危险，想到自己可能失去的东西，心里会害怕，也就有了退后的理由。在这种时候，他仍然可以选择迎上去。按这个理解，恐惧并不削弱勇敢，恰恰是恐惧让勇敢成为可能。\n\n成败和对错\n\n判断一个决定是否勇敢，大家把目光放在做决定的那一刻。事情后来办成了，可能有运气的成分。事情办砸了，当事人做决定时承担的风险也不会因此消失。所以，成败不能作为判断勇敢的凭据。即使我们认同一个人当时很勇敢，也仍然可能认为他做了一个错误的决定。\n\n还有人从平时的用词习惯谈到，「勇敢」这个词带着道德上的肯定。一个人冒着巨大的风险去伤害别人，我们可能会说他大胆、凶狠，甚至疯狂，却很少愿意用「勇敢」来形容他。\n\n怎样理解「知耻」\n\n大家认为，原句里的「耻」可以理解为一种道德上的自觉。一个人拿自己做过的事和自己认定的准则对照，发现两者之间有了距离。\n\n讨论中，大家也区分了受辱时的难堪和知耻。别人施加的羞辱首先让人感到难堪。单凭这种感受，还看不出他是否认同别人对他的评价。知耻则要求他按自己认定的准则去看，承认自己确实做了连自己也不愿认同的事。\n\n那天下午还有两个问题没讨论完。勇敢能不能通过培养获得？集体的勇敢和个人的勇敢是不是一回事？\n"
+}

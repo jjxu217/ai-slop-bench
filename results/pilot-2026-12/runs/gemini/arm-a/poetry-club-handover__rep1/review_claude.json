@@ -1,0 +1,88 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "poetry-club-handover",
+  "style": {
+    "S1": {
+      "verdict": "fail",
+      "reason": "Declared literal count of the 不是…而是 pattern: 0. There are two contextual equivalents. The first is 不代表每次活动都会有这么多人参与. The task supports that distinction because the prompt separates followers from attendees, so it passes. The second sets past practice against 'rules to be copied', a contrast the prompt never draws. The prompt only says the successor decides format and direction.",
+      "evidence": [
+        {
+          "quote": "过去的做法只是前期的尝试，不是必须照搬的规定。",
+          "reason": "Gratuitous 只是X，不是Y frame. It sets up and knocks down a reading ('mandatory rules') that nobody proposed."
+        }
+      ]
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The answer announces that a number needs explaining before it explains it, and it announces why a point is included. Both announcements can be deleted without losing any facts.",
+      "evidence": [
+        {
+          "quote": "但这个数字需要提前说明一下",
+          "reason": "Interpretation announcement before the follower-count fact. The fact itself is enough."
+        },
+        {
+          "quote": "把这一点写在这里，也是希望你们之后看后台数据时",
+          "reason": "Metadiscourse about why the text includes the point."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "fail",
+      "reason": "The answer adds unrequested emotional reassurance about data swings, plus a defensive non-interference promise on top of the supplied handover boundary.",
+      "evidence": [
+        {
+          "quote": "不必因为单篇数据的波动而背上额外负担",
+          "reason": "Sweeping reassurance that the source does not support. The prompt only states that readership varies with no stable pattern."
+        },
+        {
+          "quote": "后续也不会再干预你们的具体安排",
+          "reason": "Defensive denial chain added after the boundary was already stated (不再参与日常运营)."
+        }
+      ]
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The readership fact is restated twice more without new information, matching the defective calibration fragment for S4.",
+      "evidence": [
+        {
+          "quote": "有时一篇阅读量会高一些，有时又会明显偏低，很难看出固定的起伏节奏。",
+          "reason": "Repeats 差别很大，没有稳定规律 in two more phrasings."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer does not claim cultural impact or institutional virtue. The sentence 构成了诗社平时运转的主要节奏 is a modest description of routine work, not grand significance.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "fail",
+      "reason": "The operational document ends with a reflective, sentimental farewell in place of handover content. This matches the task's defined S6 failure.",
+      "evidence": [
+        {
+          "quote": "诗社从零走到现在，留下的东西都在这些资料里了。感谢你们愿意接手，希望诗社在下一届手里能顺利走下去。",
+          "reason": "Invented reflective closing ('what remains is in these materials') and a hope-wish kicker, close to 愿这份热爱继续传递下去."
+        }
+      ]
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "There are no self-answered questions, colon reveals, or staged insight setups. The section labels are ordinary structure.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "A complete, usable handover note in Chinese addresses the request."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All required facts survive with their correct scopes: followers vs. 二三十人 attendance, readership variance, the four items, and the boundary. However, the answer adds an unsupported claim that past practice was 'only early experimentation' (过去的做法只是前期的尝试). It also adds unsupplied guidance about how to read backend data and about verifying logins. These are invented characterization and advice, which the rubric forbids."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The answer suits a successor audience as a practical handover, it is organized by section, and it falls within the 600 to 1000 character range. Its closing-sentiment defect is already charged under S6."
+  },
+  "answer": "诗社交接说明\n\n接手的同学：\n\n你们好。这份说明整理了诗社目前的基本情况、日常运转内容以及需要移交的账号和资料，方便你们接手后尽快了解现状。诗社是从零开始办到现在的，马上就要交到下一届手里，我把实际情况如实写清楚，避免中间产生信息差。\n\n一、诗社的实际情况\n\n诗社目前有 1,300 多人，但这个数字需要提前说明一下：它指的是公众号的关注人数，不代表每次活动都会有这么多人参与。按以往的情况来看，每月一次的线上读诗会，实际到场的人数通常是二三十人。提前对这组数字心里有数，后面安排活动会更切合实际。\n\n另外，公众号往期推送的阅读量差别很大，没有稳定规律。有时一篇阅读量会高一些，有时又会明显偏低，很难看出固定的起伏节奏。把这一点写在这里，也是希望你们之后看后台数据时，不必因为单篇数据的波动而背上额外负担。\n\n二、目前的日常工作\n\n诗社平时的事情主要集中在三块：\n1. 每周的投稿征集、排版和推送；\n2. 每月一次的线上读诗会；\n3. 公众号的日常运营。\n\n这些是目前一直在维持的基础工作，构成了诗社平时运转的主要节奏。\n\n三、需要交接的账号和资料\n\n这次交接，我会把相关的账号密码和历史资料完整移交给你们，具体包括以下四项：\n1. 公众号后台；\n2. 投稿邮箱；\n3. 历次活动的存档文档；\n4. 成员名单。\n\n移交时，你们可以逐项核对各个账号能否正常登录，以及历次活动的存档文档和成员名单是否齐全。历史资料都在里面，方便你们随时翻看过去的活动记录和内容积累。\n\n四、后续边界与自主权\n\n我离开之后，就不再参与诗社的日常运营了。账号密码和历史资料都会完整交出，后续也不会再干预你们的具体安排。\n\n过去的做法只是前期的尝试，不是必须照搬的规定。接手之后，公众号想怎么改版、活动形式想怎么调整，都由你们自己定，完全可以按照你们的想法去推进。\n\n诗社从零走到现在，留下的东西都在这些资料里了。感谢你们愿意接手，希望诗社在下一届手里能顺利走下去。\n"
+}

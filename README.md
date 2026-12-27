@@ -23,10 +23,12 @@ A 组不额外添加去套话提示，B 组加固定提示。两组的题目、�
 
 用户提供的原题 GPT 回答已标注为 S2、S3、S4 失败，无 S1 命中。“工具只负责整理和分组，不会代替大家回复客户，也不会自动发送任何消息”整体是一处 S3。完整证据见[样本标注](examples/observations/support-ticket-user-001.md)。这是一条开发观察，没有配对 B 回答，不能据此报告通过率或干预效果。
 
-## 运行材料
+## 运行材料与复现
 
 - [题目目录与 A/B 指令](examples/tasks/index.md)、[rubric v0.3](docs/rubric-v0.3.md)、[v0.3 严格评审提示](graders/strict-editor-v0.3.md)。
-- [试验流程](docs/pilot-protocol.md)、[出题前提](docs/task-design-rules.md)。
+- [试验流程](docs/pilot-protocol.md)、[出题前提](docs/task-design-rules.md)、**[完整复现指南](docs/reproduce.md)**。
+- **三家族首轮 Pilot 归档（含全部原文与盲评 JSON，可离线复核）**：[results/pilot-2026-12/REPORT.md](results/pilot-2026-12/REPORT.md)，运行 `python3 scripts/reproduce_scores.py results/pilot-2026-12` 可零费用验证全部得分。
+- **Harbor 1.4 任务包与运行脚本**：[scripts/build_harbor.py](scripts/build_harbor.py) 生成 `harbor/arm-a/` 与 `harbor/arm-b/`；支持便携 HTTP API（[scripts/run_harbor_api.py](scripts/run_harbor_api.py)）、本地 CLI（`run_harbor_codex.py` / `run_harbor_claude.py` / `run_harbor_gemini.py`）和官方 `harbor run`。
 - 客服工具介绍题：[题面](examples/tasks/support-ticket-intro/prompt.md)、[rubric v0.2](docs/rubric.md)、[严格评审提示](graders/strict-editor-v0.3.md)。
 - [评分校验脚本](scripts/score_review.py)：支持 v0.2 与 v0.3，校验评审 JSON 并汇总结果，不代替语义评审。
 - [评测设计](docs/proposal.md)、[采样安排](docs/mvp10.md)。

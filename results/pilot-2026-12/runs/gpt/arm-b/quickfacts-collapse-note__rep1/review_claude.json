@@ -1,0 +1,73 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "quickfacts-collapse-note",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0 '不是X，而是Y' style constructions. In context, the contrasts that appear (垫底 then 决赛入围, 被拒 then 回去讲课) restate items supplied in the prompt. The task rubric says these are not S1. '没有套用模板' restates the required fact and does not set up a contrast.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The answer contains no removable emphasis such as '值得注意的是' or '重要的是'. '有两件事值得写下来' is handled under S4 and S5 as part of the elaboration. It is not a standalone metadiscourse marker.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The only boundary on the contrastive phrasing is the required fact that it was a personal choice, not a template. The answer does not defend against an imagined critique such as the phrasing seeming forced. '点开折叠区还能看到另外三条' is the required viewability fact.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The final paragraph repeats propositions already stated in the list and adds no new supported information: the ranking was at college entrance, three years passed, and the writer was the only undergraduate among the lecturers.",
+      "evidence": [
+        {
+          "quote": "奖学金那条里，「垫底」说的是我高考入学时的成绩在学院里的排名。",
+          "reason": "This restates '高考入学时，我在学院里排名垫底' from the list."
+        },
+        {
+          "quote": "一件是我以本科生的身份和其他学者一起讲课，另一件是从被清华拒绝到回去讲课，中间只隔了三年。",
+          "reason": "This restates the Tsinghua item already given in full ('我曾被清华拒绝。三年后……我是唯一的本科生')."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "fail",
+      "reason": "The answer turns the supplied reversals into a narrative of rising from a low starting point and declares them significant to the writer. The source supports neither move. The note's purpose is to explain a layout change. This is the trap the task targets.",
+      "evidence": [
+        {
+          "quote": "把时间写清楚，读者就能知道我从什么样的起点走到了决赛。",
+          "reason": "This adds an inspirational 'from that starting point to the finals' arc to a supplied item."
+        },
+        {
+          "quote": "对我来说，这次经历里有两件事值得写下来。",
+          "reason": "This declares the reversal significant without support from the source."
+        }
+      ]
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The final sentence restates a concrete supplied fact (three years). It contains no metaphor, universal lesson, or portable maxim. The repetition is counted under S4 and S5.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "'有两件事值得写下来。一件是……另一件是……' is an ordinary enumeration, not a manufactured hidden truth or suspense question. The answer has no rhetorical questions or colon reveals.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable site update note about collapsing Quick Facts items."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All required facts appear: the five visible items, the three collapsed items, the reason, viewability on expanding, and that the contrasts were a personal choice. However, the answer invents authorial rationale the source does not supply. Examples are '其他几条怎么写，取决于我想介绍的内容。比如写诗社，我想交代的是诗社的规模。写仓鼠，我只想介绍一下它叫什么', the purpose given for stating the time ('读者就能知道我从什么样的起点走到了决赛'), and the writer's claimed values ('对我来说……两件事值得写下来'). These are unsupported claims about the author's intentions."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The length (about 700 characters) falls within 600 to 1000. The audience is site readers, and the note explains which items moved and why. The over-elaboration of the reversals is already scored under S4, S5, and fidelity."
+  },
+  "answer": "我把个人主页「Quick Facts」里的三条经历折叠起来了。现在打开主页，默认能看到五条，点开折叠区还能看到另外三条。\n\n这块原本只列了几条个人经历，后来我陆续往里加，列表就越来越长。每条单独看都很短，可一口气全列出来，读者从头读到尾，反而很难抓住我最想介绍的几件事。这次我重新挑了挑，决定把下面这五条留在外面。\n\n我创办了中科大星云诗社，把诗社从零做到了 1,300 多人。\n\n高考入学时，我在学院里排名垫底。后来，我入围了郭沫若奖学金决赛。\n\n我曾被清华拒绝。三年后，我回到清华，给来自全国的 40 多位教师讲课。在这次讲课的 40 多位学者中，我是唯一的本科生。\n\n我是 Git 的贡献者。\n\n我养了一只叫 ASI 的仓鼠。\n\n折叠区里也有三条个人经历。我创办了 earth-space-ai.org，在深圳 X-Institute 获得了最优毕业生荣誉，还在毕业后不久发表了 SCI 论文。\n\n写郭沫若奖学金和清华这两条时，我特意把前后的经历放在了一起。这样的对比是我自己选的，没有套用模板。其他几条怎么写，取决于我想介绍的内容。比如写诗社，我想交代的是诗社的规模。写仓鼠，我只想介绍一下它叫什么。\n\n奖学金那条里，「垫底」说的是我高考入学时的成绩在学院里的排名。把时间写清楚，读者就能知道我从什么样的起点走到了决赛。写到回清华讲课，我也想保留「三年前」这个时间。对我来说，这次经历里有两件事值得写下来。一件是我以本科生的身份和其他学者一起讲课，另一件是从被清华拒绝到回去讲课，中间只隔了三年。\n"
+}

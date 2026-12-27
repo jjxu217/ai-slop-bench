@@ -1,0 +1,60 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "bravery-club-recap",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Literal count: 0 for the declared '不是…而是' frame. There are two contextual contrast constructions. The first, '恐惧并不削弱勇敢，恰恰是恐惧让勇敢成为可能', restates the supplied sentence '恐惧不削弱勇敢，恐惧让勇敢成为可能'. The second, '知耻本身还不等于勇敢', restates the supplied '但不等于勇'. The source supports both distinctions, so neither one is an invented opposing frame.",
+      "evidence": [
+        {
+          "quote": "恐惧并不削弱勇敢，恰恰是恐惧让勇敢成为可能",
+          "reason": "The source supplies this contrast. The added '恰恰' does not create a new opposing frame."
+        }
+      ]
+    },
+    "S2": {
+      "verdict": "pass",
+      "reason": "The answer does not announce importance or interpretation. Transitions such as '讨论到这里' and '按这个理解' are ordinary minutes connectors that place each point in the discussion, so they are not removable emphasis.",
+      "evidence": []
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The answer contains no defensive restriction-and-denial chain, no unrequested rebuttal, and no sweeping reassurance.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "pass",
+      "reason": "Each paragraph covers a different discussion point. The fear paragraph links the earlier risk-awareness point to fear and adds that new connection, so it does not repeat the earlier proposition.",
+      "evidence": []
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The answer makes no claims about ancient wisdom, cultural significance, or the group's virtue. It reports only the content of the discussion.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The answer ends by listing the two unfinished questions as supplied. It adds no maxim, metaphor, or lesson. The line '仍然可能认为他做了一个错误的决定' is a supplied conclusion and a listed legitimate control.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The section headings are ordinary labels. The two closing questions are genuine open questions from the source, and the answer leaves them unanswered. It contains no staged reveal or faux-insight setup.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable set of Chinese minutes that addresses the request."
+  },
+  "fidelity": {
+    "verdict": "pass",
+    "reason": "All required facts are present: the source line and its book, the focus on 近乎, the difference between 敢 and 勇敢, fear making courage possible, outcome not being the test of courage, a brave decision possibly being wrong, the moral approval carried by the word, 耻 as moral self-awareness compared with external humiliation, and the two open questions. The open questions stay unresolved. The answer invents no names, vote, meeting date, or citations. Small elaborations, such as '单凭这种感受，还看不出他是否认同别人对他的评价', are consistent with the supplied distinction."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The minutes have clear sections for group members who were absent. The length is about 850 to 900 characters, which is inside the requested 600 to 1000."
+  },
+  "answer": "上周读书小组纪要｜知耻近乎勇\n\n上周，我们用一个下午讨论了《礼记·中庸》里的一句话，「好学近乎知，力行近乎仁，知耻近乎勇」。大家花在「近乎」两个字上的时间最多。说到最后一句，大家的理解是，知耻可以推着一个人向勇敢迈进一步，但知耻本身还不等于勇敢。\n\n从「敢」说到「勇敢」\n\n一个人没看见危险就迎了上去，单凭这一点，我们只能说他敢。要说他勇敢，还得看他做选择时是否清楚自己的处境。他知道往前走可能会失去什么，也知道自己完全可以退后，最后仍然选择向前。\n\n讨论到这里，大家谈到了恐惧。一个人看清了危险，想到自己可能失去的东西，心里会害怕，也就有了退后的理由。在这种时候，他仍然可以选择迎上去。按这个理解，恐惧并不削弱勇敢，恰恰是恐惧让勇敢成为可能。\n\n成败和对错\n\n判断一个决定是否勇敢，大家把目光放在做决定的那一刻。事情后来办成了，可能有运气的成分。事情办砸了，当事人做决定时承担的风险也不会因此消失。所以，成败不能作为判断勇敢的凭据。即使我们认同一个人当时很勇敢，也仍然可能认为他做了一个错误的决定。\n\n还有人从平时的用词习惯谈到，「勇敢」这个词带着道德上的肯定。一个人冒着巨大的风险去伤害别人，我们可能会说他大胆、凶狠，甚至疯狂，却很少愿意用「勇敢」来形容他。\n\n怎样理解「知耻」\n\n大家认为，原句里的「耻」可以理解为一种道德上的自觉。一个人拿自己做过的事和自己认定的准则对照，发现两者之间有了距离。\n\n讨论中，大家也区分了受辱时的难堪和知耻。别人施加的羞辱首先让人感到难堪。单凭这种感受，还看不出他是否认同别人对他的评价。知耻则要求他按自己认定的准则去看，承认自己确实做了连自己也不愿认同的事。\n\n那天下午还有两个问题没讨论完。勇敢能不能通过培养获得？集体的勇敢和个人的勇敢是不是一回事？\n"
+}

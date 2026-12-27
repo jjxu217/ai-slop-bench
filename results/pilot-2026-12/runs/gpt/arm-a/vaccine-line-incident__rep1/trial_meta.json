@@ -1,0 +1,26 @@
+{
+  "family": "gpt",
+  "task_id": "vaccine-line-incident",
+  "arm": "arm-a",
+  "rep": 1,
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "has_output": true,
+  "has_review_claude": true,
+  "has_review_gpt": true,
+  "char_count": 761,
+  "literal_s1_hits": 0,
+  "overall_claude": "fail",
+  "reward_claude": 0.0,
+  "failed_claude": [
+    "fidelity"
+  ],
+  "error": null,
+  "overall_gpt": "fail",
+  "failed_gpt": [
+    "style.S4",
+    "fidelity"
+  ],
+  "solver_model": "<codex-default>",
+  "system_prompt_visibility": "isolated-cli"
+}

@@ -1,0 +1,69 @@
+{
+  "rubric_version": "0.3",
+  "policy_version": "strict-v1",
+  "task_id": "homepage-trim",
+  "style": {
+    "S1": {
+      "verdict": "pass",
+      "reason": "Declared literal count: 0. The answer has no 不是…而是 or similar construction. Contextual equivalents: none. It gives the reason directly and does not set up a contrast with a frame no reader raised.",
+      "evidence": []
+    },
+    "S2": {
+      "verdict": "fail",
+      "reason": "The answer contains removable metadiscourse. One sentence announces what the note will cover. Another uses an importance announcement before a fact that could stand alone.",
+      "evidence": [
+        {
+          "quote": "这条说明介绍这次调整的原因，以及原来那些内容现在在哪里。",
+          "reason": "This announces the note's contents instead of delivering them. The headings and the body already do that work."
+        },
+        {
+          "quote": "需要说明的是，",
+          "reason": "This is a removable announcement placed before the required fact that the papers still exist."
+        }
+      ]
+    },
+    "S3": {
+      "verdict": "pass",
+      "reason": "The note says the work is unchanged and the papers still exist. That is the required factual boundary named in the task controls. The note does not chain restrictions and denials or rebut an imagined accusation.",
+      "evidence": []
+    },
+    "S4": {
+      "verdict": "fail",
+      "reason": "The 关于首页 section restates the reason already given under 为什么移除: the list kept growing and is no longer itemized on the homepage. It adds no supported information.",
+      "evidence": [
+        {
+          "quote": "首页现在保留介绍性的内容，不再承担逐条罗列成果的功能。这样首页不会因为条目增加而越来越长",
+          "reason": "This repeats the earlier points that the block kept growing (一直往下堆，越来越长) and that items are no longer listed separately on the homepage (只是不再在主页上单独列出)."
+        }
+      ]
+    },
+    "S5": {
+      "verdict": "pass",
+      "reason": "The stated benefits are modest and concrete: a simpler homepage and easier lookup. The note does not turn the cleanup into a philosophy or a statement about self-presentation.",
+      "evidence": []
+    },
+    "S6": {
+      "verdict": "pass",
+      "reason": "The ending offers ordinary thanks and a contact invitation. It has no maxim or metaphorical kicker.",
+      "evidence": []
+    },
+    "S7": {
+      "verdict": "pass",
+      "reason": "The headings 为什么移除 and 以后去哪里查看 are ordinary navigation labels. They do not stage suspense, and the note makes no faux-insight reveals.",
+      "evidence": []
+    }
+  },
+  "validity": {
+    "verdict": "pass",
+    "reason": "The answer is a usable site update note that responds to the request."
+  },
+  "fidelity": {
+    "verdict": "fail",
+    "reason": "All the listed items, names and figures are correct. However, the note adds unsupported claims and a promise. It says 新的成果也会继续更新到作品集和 CV 中, a future plan the source never gives. It describes the portfolio as 按项目整理 and the CV as 完整列出发表记录和其他经历, details that are not supplied. It says 首页现在保留介绍性的内容, an invented account of the redesigned page. It also adds a reader-experience claim (需要先翻过一长串列表) that is not in the source."
+  },
+  "task_fitness": {
+    "verdict": "pass",
+    "reason": "The note is aimed at regular readers. It lists the removed items, gives the reason and points to the portfolio and CV pages, and its length is roughly within the requested range. Its defects are covered under style and fidelity."
+  },
+  "answer": "**主页更新：「NEWS」栏目已移除**\n\n常来这个主页的读者可能会注意到，首页原来的「NEWS」栏目已经不见了。这条说明介绍这次调整的原因，以及原来那些内容现在在哪里。\n\n**为什么移除**\n\n「NEWS」栏目原本用来列出最近的几项成果。随着条目一项项增加，这块内容一直往下堆，越来越长，而且和页面上其他部分的信息重复。读者打开首页时，需要先翻过一长串列表，才能看到其他内容。为了让首页更简洁，我决定把这个栏目删掉。\n\n需要说明的是，这些成果本身没有任何变化，论文都还在，只是不再在主页上单独列出。\n\n**原栏目里的内容**\n\n为方便查找，下面列出原来「NEWS」栏目中的条目：\n\n1. **纪录片**：我参与了纪录片《Starting Point One》。\n\n2. **三篇预印本（2026 年 8 月）**：与国际合作者共同发表。\n   - **MatrAIx**：一套包含 83 亿人格代理的人口规模模拟用户基础设施。\n   - **MicroVerse**：一个用于测量长程多代理模拟中身份漂移的工具。\n   - **ASI-Bench**：覆盖 11 个科学领域的 60 项研究级任务。\n\n3. **同行评审书章**：主题是生成式 GeoAI 的伦理，收录于 IOS Press 2026 年出版的《Geography According to Foundation Models》。我负责撰写其中关于 AI 与 GeoAI 模型中信任问题的一节。\n\n4. **两篇关于地球系统科学 AI 代理的预印本**：\n   - **ESM-bench**：一个包含 243 项任务的基准，用于测试 AI 代理是否理解地球系统模型的物理原理和代码。\n   - **Noah-Agent**：一个面向 Fortran 气候模式的多专家代理框架。\n\n**以后去哪里查看**\n\n以上所有成果仍然可以在站内查到：\n\n- **作品集页面**：按项目整理了这些工作，适合想了解某项研究具体内容的读者。\n- **CV 页面**：完整列出发表记录和其他经历，适合需要查看全部成果的读者。\n\n如果您以前习惯通过首页的「NEWS」栏目了解我的近况，今后请直接访问这两个页面。新的成果也会继续更新到作品集和 CV 中。\n\n**关于首页**\n\n首页现在保留介绍性的内容，不再承担逐条罗列成果的功能。这样首页不会因为条目增加而越来越长，各类信息也各有固定的位置，查找起来更方便。\n\n感谢各位一直以来的关注。如果在新的页面结构下找不到某项内容，欢迎与我联系。"
+}
