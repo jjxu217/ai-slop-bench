@@ -2,7 +2,15 @@
 
 **给模型普通写作任务，比较加与不加去套话提示时，它会怎么写。**
 
-## Leaderboard（花费 vs. 严格通过率，`v0.3` 25 题）
+## 五模型同题配对实验
+
+![五模型的通过率和 Wilson 区间](results/paired-cli-r1/paired.svg)
+
+[配对结果与裁判一致率](results/paired-cli-r1/REPORT.md) · [重跑与离线验证](docs/reproduce.md#5-五模型同题配对实验)
+
+每个模型完成 25 对写作任务，主裁判为 Claude Opus 5.5，另取相同的 5 道题让 GPT-6.3 Astra 复评。主指标包含文件交付要求，报告另列只看正文时的结果。每个条件只采样一次，模型间差异也可能来自 CLI 行为。
+
+## 三模型成本对照（花费 vs. 严格通过率，`v0.3` 25 题）
 
 ![AI Slop Bench Cost vs Accuracy Leaderboard](results/astra-low-r1/leaderboard.svg)
 

@@ -102,3 +102,42 @@ python3 scripts/run_harbor_gemini.py --model gemini-4-neon-medium --judge-model 
 ```
 
 Arm A 仍有通用写作指令。Codex 写文件，Claude 禁用工具后直接回复，agy 另加直接回复指令。字数和 S1 字面扫描提供诊断，字数不直接决定奖励。盲评提示包含原题、评分规则和待评文本，省略生成方和组别。只有硬检查与语义评审均通过才得 1 分。
+
+## 5. 五模型同题配对实验
+
+[配对报告](../results/paired-cli-r1/REPORT.md) 只合并相同 v0.3 题集上明确指定型号、请求 low 的 Codex 与 Claude 运行。Astra 来自上节归档。新增的四个模型每个 50 次生成。此单轮扩展与 [pilot protocol](pilot-protocol.md) 建议的每格五次独立采样有差距。
+
+### 离线核验
+
+在仓库根目录运行以下命令。无需 API、登录或 Docker。每个模型的 JSONL 包含提示、回答、评审与奖励。Luna 有一次仅回复本机文件链接，归档等长遮盖了路径，原判决不变。Astra 原文直接引用已归档文件。校验器重放每份评审、核对两位裁判评的是同一篇文章、重算统计量和图表，并检查归档哈希。
+
+```bash
+python3 -m unittest discover -s tests
+python3 scripts/reproduce_scores.py results/astra-low-r1
+python3 scripts/paired_panel.py
+```
+
+归档哈希用于检查文件是否一致。它不能证明服务端实际模型、历史认证方式或盲评结论正确。跨平台复核建议使用 Python 3.10 以上版本。
+
+### 新采样
+
+以下命令会消耗订阅额度。在新克隆、空的 `jobs/panel/` 中运行。默认裁判 Opus 5.5 对同一份报告内的所有正文使用相同的提示和评分规则。第一裁判覆盖新增 200 份，第二裁判覆盖五个模型各 10 份。示例串行启动各模型，也可独立调度不同模型。每个任务的 A 和 B 交错提交，各自独立会话。执行顺序可能因并发不同。
+
+```bash
+for model in gpt-6-luna gpt-6.2-sol; do
+  python3 scripts/run_harbor_codex.py --model "$model" --reasoning-effort low \
+    --rubric-version 0.3 --skip-judge --workers 3 --run-id "panel/$model"
+done
+for model in claude-haiku-5-5 claude-sonnet-5-5; do
+  python3 scripts/run_harbor_claude.py --model "$model" --effort low \
+    --rubric-version 0.3 --skip-judge --workers 2 --run-id "panel/$model"
+done
+python3 scripts/panel_crosscheck.py --primary --workers 4
+python3 scripts/panel_crosscheck.py --workers 3
+python3 scripts/paired_panel.py --export --dir jobs/panel/replication
+python3 scripts/paired_panel.py --dir jobs/panel/replication
+```
+
+本次生成与评审交错执行。Codex CLI 0.180.0 当时用 `-c model_reasoning_effort` 指定档位，后续脚本按 CLI 提示改用 `--effort`。Claude Code 2.1.358 通过 modelUsage 核对型号。两种 CLI 的隐藏指令、工具和输出交付方式不同。主裁判通过 Claude Code 禁用工具运行，第二裁判在随机命名的临时工作区以只读 Codex 运行。评审提示不提供分组、生成方、已有评分或其他样本。
+
+文件缺失时，主指标按交付失败计零。另行提取唯一的最终回复，原样盲评供敏感性分析。程序不会从多个候选中选优。进程返回成功且存在最终完成事件和交付文件时，保留重连后的原始文件。对不合规评审最多重试一次，保留重试标记和可解析的被拒评审。若无可用正文、有效评审或完整配对，导出会报错。新增模型的比较关注配对通过率，未对其订阅用量折算美元费用。
