@@ -64,7 +64,7 @@ def extract(model, arm, task):
             and judge["structured_output"] == {k: review[k] for k in judge["structured_output"]}
             and answer == review["answer"], str(verifier))
     previous = output.parent / "verifier_claude" / "review_input.json"
-    rejected = read(previous) if attempt == 2 and previous.exists() else None
+    rejected = public_review(read(previous)) if attempt == 2 and previous.exists() else None
     return dict(model=model, delivery=mode, attempt=attempt, rejected_review=rejected,
                 reported_model=reported, effort=effort, arm=arm, task=task,
                 prompt=(trial / "prompt_sent.md").read_text(encoding="utf-8"),
@@ -212,6 +212,20 @@ def rate(group):
     return f'{group["passed"]}/{group["n"]} ({group["passed"]/group["n"]:.0%}, {lo:.1%}–{hi:.1%})'
 
 
+def link_notes(rows, secondary):
+    notes = []
+    for key, row in sorted(rows.items()):
+        if row["delivery"] != "reply_only" or not row["review"]["answer"].startswith("[output.txt](</REDACTED/"):
+            continue
+        model, arm, task = key
+        verdict = "通过" if row["passed"] else "失败"
+        if key in secondary:
+            verdict += "，第二裁判判为" + ("通过" if secondary[key]["passed"] else "失败")
+        notes.append(f"{model} 的 {task}（{arm}）只返回了 output.txt 链接，未交付文件。"
+                     f"主裁判判为{verdict}。评审时原路径可能暴露分组与模型，发布时已等长遮盖路径。")
+    return notes
+
+
 def report(stats, rows, secondary):
     counts = Counter(r["delivery"] for r in rows.values())
     retries = sum(r["attempt"] == 2 for r in rows.values())
@@ -262,10 +276,7 @@ def report(stats, rows, secondary):
                      f'{a["failures"]["style.S4"]} / {b["failures"]["style.S4"]} |')
     lines.extend([
         "",
-        "Luna 的 cv-page-merge B 仅返回了不存在的 output.txt 链接。原路径含分组与模型标识，"
-        "两位裁判都看到原链接并判失败。发布时将路径等长遮盖，保留文件名、字符数与原评分。"
-        "其余 13 份未写文件的回复有正文。",
-        "",
+        *[line for note in link_notes(rows, secondary) for line in (note, "")],
         "每格分母为 25，失败项可重叠。全部 S1–S7、保真、有效性、任务适配性计数见 [summary.json](summary.json)。",
         "",
         "## 裁判敏感性",
@@ -299,8 +310,8 @@ def report(stats, rows, secondary):
         "- 生成均请求 low，裁判均请求 medium。不同厂商的推理档位、隐藏提示和工具权限不可等同。"
         "Codex CLI 0.180.0 以独立工作目录交付文件，Claude Code 2.1.358 禁用工具直接回复。"
         "Codex 型号来自显式命令参数，未获服务端型号回显。Claude 型号核对 modelUsage。",
-        "- 评审提示含原题、评分规则、校准材料（若有）和原文，不包含模型名、分组或先前评分。"
-        "主评审工作路径含模型名和组别，CLI 可能暴露路径，不能保证完全盲化。公开题可能出现在训练数据中。",
+        "- 评审提示含原题、评分规则、校准材料（若有）和原文，不额外提供模型名、分组或先前评分。"
+        "主评审工作路径可能含模型名和组别，不能保证完全盲化。公开题可能出现在训练数据中。",
         f"- 保留首次有效评审。主裁判 {retries} 篇、第二裁判 {retries2} 篇使用第二次评审。"
         "仅技术失败或格式、逐字引文校验失败可重试一次。未因分数低重新生成或重新裁判。",
         "- 原始文章保存在每个模型 JSONL 的 review.answer。命令日志、账号和会话数据不入库。"

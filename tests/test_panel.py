@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from paired_panel import exact_p, holm, load_file, strict, wilson
+from paired_panel import exact_p, holm, link_notes, load_file, public_review, strict, wilson
 from run_harbor_codex import parse_codex_jsonl
 
 
@@ -30,6 +30,20 @@ class PairedAnalysisTests(unittest.TestCase):
         for mode in ("reply", "file", "reconnected_file", "reply_only"):
             self.assertEqual(strict({"delivery": mode, "passed": 1}), int(mode != "reply_only"))
             self.assertEqual(strict({"delivery": mode, "passed": 0}), 0)
+
+    def test_link_notes_follow_archived_replies(self):
+        key = ("model", "arm-a", "example")
+        row = {"delivery": "reply_only", "review": {"answer": "plain text"}, "passed": 0}
+        self.assertEqual(link_notes({key: row}, {}), [])
+        text = "[output.txt](</Users/example/workspace/output.txt>)"
+        row["review"] = public_review({"answer": text})
+        self.assertEqual(len(row["review"]["answer"]), len(text))
+        self.assertNotIn("/Users/", row["review"]["answer"])
+        note, = link_notes({key: row}, {})
+        self.assertIn("example（arm-a）", note)
+        self.assertNotIn("第二裁判", note)
+        note, = link_notes({key: row}, {key: {"passed": 1}})
+        self.assertIn("第二裁判判为通过", note)
 
     def test_missing_and_duplicate(self):
         with tempfile.TemporaryDirectory() as tmp:
