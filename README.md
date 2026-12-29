@@ -4,9 +4,11 @@
 
 ## Leaderboard（花费 vs. 严格通过率，`v0.3` 25 题）
 
-![AI Slop Bench Cost vs Accuracy Leaderboard](results/pilot-2026-12/leaderboard.svg)
+![AI Slop Bench Cost vs Accuracy Leaderboard](results/astra-low-r1/leaderboard.svg)
 
-> 完整数据与离线复核见 [results/pilot-2026-12/REPORT.md](results/pilot-2026-12/REPORT.md) 与 [交互版网页 Leaderboard](docs/leaderboard.html)。运行 `python3 scripts/build_leaderboard.py` 可直接重绘。
+> GPT 两行来自 [GPT-6.3 Astra 复测](results/astra-low-r1/REPORT.md)，Codex 命令显式指定 `gpt-6.3-astra` 和 `low`，CLI 事件未回传实际型号。Claude 和 Gemini 沿用[首轮归档](results/pilot-2026-12/REPORT.md)。每题每组一次，统一按 Claude 评审计分。费用仅估算生成部分。
+>
+> [交互榜单](docs/leaderboard.html) · [离线验证与重跑方法](docs/reproduce.md) · 运行 `python3 scripts/build_leaderboard.py` 重绘。
 
 模型读题后直接回答。聊天界面、API 或 CLI 都能采样，无须 Harbor、Docker、写文件或调用工具。题目见[题目目录](examples/tasks/index.md)。当前有哪些题、跑没跑过，用 `python3 scripts/status.py` 查。
 
